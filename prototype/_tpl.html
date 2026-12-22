@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>郑州学区地图 · 可点击原型</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#eef1f5;color:#1f2937;height:100vh;overflow:hidden;font-size:13px}
+  .app{display:flex;flex-direction:column;height:100vh}
+
+  header{height:56px;background:#fff;border-bottom:1px solid #e3e8ef;display:flex;align-items:center;gap:14px;padding:0 16px;position:sticky;top:0;z-index:30;flex-shrink:0}
+  .logo{font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .logo i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#1E6FFF,#7B4DFF);display:inline-block}
+  .citybox{display:flex;align-items:center;gap:6px;border:1px solid #d7dee8;border-radius:15px;padding:5px 12px;font-size:13px;color:#374151;cursor:pointer}
+  .citybox:hover{border-color:#1E6FFF;color:#1E6FFF}
+  .ghost{font-size:12px;color:#1E6FFF;border:1px solid #c9dcff;background:#f2f7ff;border-radius:14px;padding:5px 11px;cursor:pointer}
+  .grow{flex:1}
+  .status{display:flex;gap:13px;font-size:12px;color:#6b7280}
+  .status span{display:flex;align-items:center;gap:5px}
+  .dot{width:7px;height:7px;border-radius:50%;background:#17A34A}
+  .btn-ai{background:#111827;color:#fff;font-size:13px;border:none;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer}
+  .btn-ai:hover{background:#000}
+
+  .body{flex:1;display:flex;min-height:0}
+  /* ---------- 左 ---------- */
+  .left{width:350px;background:#fff;border-right:1px solid #e3e8ef;display:flex;flex-direction:column;flex-shrink:0;min-height:0}
+  .lscroll{overflow:auto;padding:14px 16px}
+  .searchbox{display:flex;gap:8px}
+  .searchbox input{flex:1;height:36px;border:1px solid #d7dee8;border-radius:8px;padding:0 10px;font-size:13px;outline:none;background:#fafbfc}
+  .searchbox input:focus{border-color:#1E6FFF;background:#fff}
+  .addbtn{height:36px;min-width:74px;border-radius:8px;background:#1E6FFF;color:#fff;border:none;font-size:13px;font-weight:600;cursor:pointer}
+  .addbtn:hover{background:#1558e0}
+  .tip{font-size:11px;color:#9ca3af;margin-top:6px;min-height:15px}
+  .chips{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .chip{display:flex;align-items:center;gap:8px;background:#f4f6f9;border:1px solid #e3e8ef;border-radius:8px;padding:8px 10px}
+  .chip .lv{width:17px;height:17px;border-radius:4px;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+  .lv-p{background:#1E6FFF}.lv-j{background:#7B4DFF}
+  .chip span.nm{flex:1;font-weight:600;font-size:13px}
+  .chip button{border:none;background:#fff;border:1px solid #e3e8ef;border-radius:5px;font-size:11px;color:#6b7280;padding:2px 7px;cursor:pointer}
+  .chip .x{border:none;background:none;color:#9ca3af;font-size:15px;line-height:1;padding:0 2px}
+  .chip .x:hover{color:#ef4444}
+  .label{font-size:12px;color:#6b7280;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:center}
+  .label b{color:#374151}
+  .seg{display:flex;gap:7px}
+  .seg button{flex:1;font-size:12px;padding:7px 0;border:1px solid #d7dee8;border-radius:7px;color:#4b5563;background:#fff;cursor:pointer;font-family:inherit}
+  .seg button.on{background:#eef4ff;border-color:#1E6FFF;color:#1E6FFF;font-weight:700}
+  .checks{display:flex;gap:16px}
+  .checks label{display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+  .cb{width:15px;height:15px;border-radius:4px;border:1px solid #cbd5e1;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;background:#fff}
+  .cb.on-p{background:#1E6FFF;border-color:#1E6FFF}.cb.on-j{background:#7B4DFF;border-color:#7B4DFF}
+  .switchrow{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid #f0f2f5;gap:10px}
+  .switchrow p{font-weight:600}
+  .switchrow small{display:block;font-size:11px;color:#9ca3af;font-weight:400;margin-top:3px;line-height:1.4}
+  .sw{width:40px;height:22px;border-radius:11px;background:#d1d5db;position:relative;cursor:pointer;flex-shrink:0;transition:background .15s}
+  .sw::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:left .15s}
+  .sw.on{background:#1E6FFF}.sw.on::after{left:20px}
+  .stats{display:flex;gap:9px;margin-top:14px}
+  .stat{flex:1;background:#f7f9fc;border:1px solid #eef1f5;border-radius:8px;padding:9px 10px}
+  .stat b{font-size:18px;display:block;line-height:1.2}
+  .stat span{font-size:11px;color:#9ca3af}
+  .stat.hit b{color:#17A34A}
+  .hitlist{margin-top:12px;padding-bottom:16px}
+  .hitcard{border:1px solid #e3e8ef;border-radius:9px;padding:10px 11px;margin-bottom:9px;cursor:pointer;transition:box-shadow .12s,border-color .12s}
+  .hitcard:hover{border-color:#17A34A;box-shadow:0 2px 8px rgba(23,163,74,.12)}
+  .hitcard h4{font-size:13px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .badge{font-size:10px;padding:1px 6px;border-radius:4px;background:#e8f6ed;color:#17A34A;font-weight:600}
+  .badge.ex{background:#fff4e5;color:#d97706}
+  .dists{display:flex;gap:11px;margin-top:7px;font-size:11px;color:#6b7280;flex-wrap:wrap}
+  .dists b{color:#111827;font-size:12px}
+  .dists .dp{color:#1E6FFF}.dists .dj{color:#7B4DFF}
+  .empty{font-size:12px;color:#9ca3af;text-align:center;padding:24px 0;line-height:1.7}
+
+  /* ---------- 中：地图 ---------- */
+  .map{flex:1;position:relative;overflow:hidden;background:#e9eff5;min-width:0}
+  .layer{position:absolute;inset:0;transform-origin:50% 60%;transition:transform .5s ease}
+  .map.view3d .layer{transform:perspective(1100px) rotateX(52deg) scale(1.35) translateY(7%)}
+  .map svg{position:absolute;inset:0;width:100%;height:100%}
+  .mk{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;cursor:pointer;transition:opacity .2s}
+  .mk .pt{width:20px;height:20px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;flex-shrink:0;transition:box-shadow .2s}
+  .mk .txt{position:absolute;left:calc(100% + 3px);top:50%;transform:translateY(-50%);background:rgba(255,255,255,.95);border-radius:3px;padding:0 4px;color:#374151;font-size:9.5px;white-space:nowrap;box-shadow:0 0 0 .5px rgba(15,23,42,.07);transition:transform .5s ease}
+  .mk.lbl-l .txt{left:auto;right:calc(100% + 3px)}
+  .mk.nolbl .txt{display:none}
+  .mk.small .pt{width:12px;height:12px;border-width:2px}
+  .mk .bar{position:absolute;left:50%;bottom:50%;width:6px;background:linear-gradient(#17A34A,#0e7a35);border-radius:2px;transform:translateX(-50%);height:0;opacity:0;transition:height .4s,opacity .4s}
+  .map.view3d .mk .bar{opacity:.9}
+  .map.view3d .mk .txt{transform:translateY(-50%) rotateX(-52deg);transform-origin:left center}
+  .map.view3d .mk.lbl-l .txt{transform-origin:right center}
+  .mk.res .pt{border-radius:3px}
+  .mk.dim{opacity:.28}
+  .mk.hit .pt{box-shadow:0 0 0 6px rgba(23,163,74,.18),0 1px 4px rgba(0,0,0,.25)}
+  .mk.sel .pt{box-shadow:0 0 0 7px rgba(30,111,255,.18),0 1px 4px rgba(0,0,0,.25)}
+  .mk:hover .txt{background:#111827;color:#fff}
+  .legend{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.96);border-radius:9px;padding:9px 12px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;gap:13px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 28px)}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+  .mapctl{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+  .mbtn{background:#fff;border:1px solid #e3e8ef;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:12px;padding:7px 11px;cursor:pointer;color:#374151;font-family:inherit}
+  .mbtn:hover{border-color:#1E6FFF;color:#1E6FFF}
+  .mbtn.on{background:#111827;color:#fff;border-color:#111827}
+  .zoombox{position:absolute;right:14px;bottom:14px;background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08);width:32px;text-align:center;font-size:15px;color:#4b5563;overflow:hidden}
+  .zoombox div{line-height:31px;cursor:pointer}
+  .zoombox div+div{border-top:1px solid #eef1f5}
+  .zoombox div:hover{background:#f7f9fc}
+
+  /* ---------- 右：名单 ---------- */
+  .right{width:330px;background:#fff;border-left:1px solid #e3e8ef;display:flex;flex-direction:column;flex-shrink:0;min-height:0}
+  .tabs{display:flex;border-bottom:1px solid #e3e8ef;flex-shrink:0}
+  .tabs button{flex:1;border:none;background:none;font-size:13px;padding:12px 0;color:#6b7280;font-weight:600;cursor:pointer;font-family:inherit}
+  .tabs button.on{color:#111827;box-shadow:inset 0 -2px 0 #111827}
+  .rankhead{padding:10px 15px;background:#fafbfc;border-bottom:1px solid #eef1f5;flex-shrink:0}
+  .rankhead h3{font-size:13px}
+  .rankhead p{font-size:11px;color:#9ca3af;margin-top:4px;line-height:1.5}
+  .rankhead .warn{color:#d97706}
+  .ranklist{overflow:auto;flex:1;padding:6px 0}
+  .ritem{display:flex;align-items:center;gap:9px;padding:8px 15px;cursor:pointer}
+  .ritem:hover{background:#f7f9fc}
+  .ritem .no{width:19px;height:19px;border-radius:5px;background:#f0f2f5;color:#6b7280;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+  .ritem .no.top{background:#111827;color:#fff}
+  .ritem .nm{flex:1;font-size:13px}
+  .ritem .ds{font-size:11px;color:#9ca3af}
+  .ritem.pending .nm{color:#9ca3af}
+  .tag{font-size:10px;border-radius:4px;padding:1px 5px;font-weight:600}
+  .tag.w{background:#fef3c7;color:#b45309}
+  .tag.ok{background:#e8f6ed;color:#17A34A}
+  .rf{margin-top:auto;border-top:1px solid #eef1f5;padding:9px 15px;font-size:11px;color:#9ca3af;flex-shrink:0}
+
+  footer{height:30px;background:#fff;border-top:1px solid #e3e8ef;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:11px;color:#9ca3af;flex-shrink:0}
+  footer b{color:#d97706}
+
+  /* ---------- 弹窗 ---------- */
+  .veil{position:fixed;inset:0;background:rgba(17,24,39,.3);display:none;z-index:60}
+  .veil.show{display:block}
+  .modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:500px;max-height:86vh;background:#fff;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.25);display:none;flex-direction:column;z-index:61;overflow:hidden}
+  .modal.show{display:flex}
+  .mhead{padding:16px 20px;border-bottom:1px solid #eef1f5;display:flex;align-items:flex-start;gap:10px}
+  .mhead h2{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .mhead p{font-size:12px;color:#9ca3af;margin-top:5px}
+  .mclose{margin-left:auto;border:none;background:none;font-size:20px;color:#9ca3af;cursor:pointer;line-height:1}
+  .mbody{padding:8px 20px 18px;overflow:auto}
+  .sec{margin-top:14px}
+  .sec>h3{font-size:12px;color:#6b7280;margin-bottom:8px;display:flex;justify-content:space-between}
+  .sec>h3 span{font-size:11px;color:#9ca3af}
+  .drow{display:flex;align-items:center;gap:9px;border:1px solid #eef1f5;border-radius:9px;padding:9px 12px;margin-bottom:7px;background:#fafbfc}
+  .drow .nm{flex:1}
+  .drow .num{font-size:15px;font-weight:700}
+  .drow .unit{font-size:11px;color:#9ca3af}
+  .ok{font-size:10px;background:#e8f6ed;color:#17A34A;border-radius:4px;padding:1px 6px;font-weight:600}
+  .ok.g{background:#f0f2f5;color:#6b7280}
+  .clue{border:1px solid #e3e8ef;border-left:3px solid #17A34A;border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .clue.ex{border-left-color:#d97706;background:#fffdf7}
+  .clue .top{display:flex;gap:7px;align-items:center;margin-bottom:5px;flex-wrap:wrap}
+  .clue p{font-size:12px;color:#4b5563;line-height:1.65}
+  .clue a{font-size:11px;color:#1E6FFF;margin-top:5px;display:block;text-decoration:none}
+  .pol{background:#f7f9fc;border-radius:8px;padding:10px 12px;font-size:12px;color:#4b5563;line-height:1.7}
+  .disc{border:1px solid #fde68a;background:#fffbeb;border-radius:8px;padding:10px 12px;font-size:11px;color:#92400e;line-height:1.7}
+  .disc div+div{margin-top:5px}
+  .mfoot{padding:12px 20px;border-top:1px solid #eef1f5;display:flex;gap:9px}
+  .mfoot button{flex:1;height:36px;border-radius:8px;font-size:13px;font-weight:600;border:1px solid #d7dee8;background:#fff;color:#374151;cursor:pointer;font-family:inherit}
+  .mfoot button.primary{background:#111827;color:#fff;border-color:#111827}
+
+  /* AI 抽屉 */
+  .ai{position:fixed;right:0;top:56px;bottom:30px;width:420px;background:#fff;border-left:1px solid #e3e8ef;box-shadow:-8px 0 30px rgba(0,0,0,.10);transform:translateX(100%);transition:transform .25s;z-index:50;display:flex;flex-direction:column}
+  .ai.show{transform:translateX(0)}
+  .aihead{display:flex;align-items:center;gap:9px;padding:14px 18px;border-bottom:1px solid #eef1f5}
+  .aihead .st{margin-left:auto;font-size:10px;background:#eef4ff;color:#1E6FFF;border-radius:5px;padding:2px 7px;font-weight:600}
+  .aibody{padding:14px 18px;overflow:auto;flex:1}
+  .aibody textarea{width:100%;height:64px;border:1px solid #d7dee8;border-radius:8px;padding:9px;font-family:inherit;font-size:12px;resize:none;outline:none}
+  .aibody button.go{margin-top:8px;width:100%;height:34px;border-radius:8px;background:#1E6FFF;color:#fff;border:none;font-weight:600;cursor:pointer;font-family:inherit}
+  .sum{font-size:13px;line-height:1.8;margin-top:14px}
+  .finding{border-top:1px dashed #eef1f5;padding-top:10px;margin-top:10px;font-size:12px;line-height:1.7;color:#4b5563}
+  .ref{color:#1E6FFF;font-weight:600}
+  .aifoot{padding:10px 18px;border-top:1px solid #eef1f5;background:#fafbfc;font-size:11px;color:#9ca3af;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo"><i></i>郑州学区地图</div>
+    <div class="citybox" id="cityBox"><span>城市</span><b id="cityName">郑州</b><span>▾</span></div>
+    <div class="ghost" id="amapView">高德查看</div>
+    <div class="grow"></div>
+    <div class="status">
+      <span><i class="dot"></i>地图就绪</span>
+      <span><i class="dot"></i>检索就绪</span>
+      <span><i class="dot"></i>AI 就绪</span>
+    </div>
+    <button class="btn-ai" id="aiBtn">AI 研判</button>
+  </header>
+
+  <div class="body">
+    <!-- ===== 左：条件 ===== -->
+    <div class="left">
+      <div class="lscroll">
+        <div class="searchbox">
+          <input id="q" placeholder="输校名，回车添加，如：伊河路" autocomplete="off">
+          <button class="addbtn" id="addBtn">＋条件</button>
+        </div>
+        <div class="tip" id="tip">输入校名关键词后回车，或用右侧名单点选</div>
+        <div class="chips" id="chips"></div>
+
+        <div class="label"><b>学段</b><span style="font-size:11px">不勾则不出该类点</span></div>
+        <div class="checks">
+          <label data-lv="primary"><span class="cb on-p" id="cbP">✓</span><span>小学</span></label>
+          <label data-lv="junior"><span class="cb on-j" id="cbJ">✓</span><span>初中</span></label>
+        </div>
+
+        <div class="label"><b>距离</b><span>默认 2 公里</span></div>
+        <div class="seg" id="seg">
+          <button data-r="500">500m</button><button data-r="1000">1km</button>
+          <button data-r="2000" class="on">2km</button><button data-r="3000">3km</button>
+        </div>
+
+        <div style="margin-top:14px">
+          <div class="switchrow">
+            <div><p>双校附近</p><small>须同时靠近 ≥1 所小学 和 ≥1 所初中</small></div>
+            <div class="sw on" id="swBoth"></div>
+          </div>
+          <div class="switchrow" style="border-bottom:none">
+            <div><p>有线索</p><small>须有该年度划片/关联资料才算命中</small></div>
+            <div class="sw on" id="swClue"></div>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat hit"><b id="stHit">0</b><span>命中小区</span></div>
+          <div class="stat"><b id="stAll">0</b><span>参与计算</span></div>
+          <div class="stat"><b id="stPend">0</b><span>待核</span></div>
+        </div>
+
+        <div class="hitlist" id="hits"></div>
+      </div>
+    </div>
+
+    <!-- ===== 中：地图 ===== -->
+    <div class="map" id="map">
+      <div class="layer" id="layer">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs>
+            <pattern id="blk" width="14" height="14" patternUnits="userSpaceOnUse">
+              <rect width="14" height="14" fill="#eef3f8"/>
+              <rect x="1" y="1" width="12" height="12" fill="#f6f9fc" stroke="#e4ebf2" stroke-width=".3"/>
+            </pattern>
+          </defs>
+          <rect width="100" height="100" fill="url(#blk)"/>
+          <g stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".95">
+            <line x1="0" y1="24" x2="100" y2="24"/><line x1="0" y1="47" x2="100" y2="47"/>
+            <line x1="0" y1="70" x2="100" y2="70"/>
+            <line x1="25" y1="0" x2="25" y2="100"/><line x1="45" y1="0" x2="45" y2="100"/>
+            <line x1="69" y1="0" x2="69" y2="100"/>
+          </g>
+          <g stroke="#e6edf4" stroke-width=".6">
+            <line x1="0" y1="35" x2="100" y2="35"/><line x1="0" y1="58" x2="100" y2="58"/>
+            <line x1="14" y1="0" x2="14" y2="100"/><line x1="57" y1="0" x2="57" y2="100"/>
+            <line x1="83" y1="0" x2="83" y2="100"/>
+          </g>
+          <path d="M0,88 C18,84 32,91 49,87 C64,83 80,89 100,85" fill="none" stroke="#cfe3f5" stroke-width="2.4"/>
+          <g fill="#d9e7d8" opacity=".8"><rect x="47" y="49" width="14" height="13" rx="1"/></g>
+          <g fill="#9aa7b6" font-size="1.7" font-family="Microsoft YaHei">
+            <text x="2" y="23">黄河路</text><text x="2" y="46">金水路</text><text x="2" y="69">陇海路</text>
+            <text x="25.5" y="99">南阳路</text><text x="45.5" y="99">花园路</text><text x="69.5" y="99">中州大道</text>
+          </g>
+        </svg>
+        <div id="marks"></div>
+      </div>
+
+      <div class="mapctl">
+        <button class="mbtn" id="btn3d">3D 视角</button>
+        <button class="mbtn" id="btnFit">全览</button>
+      </div>
+      <div class="legend">
+        <span><i style="background:#1E6FFF"></i>小学</span>
+        <span><i style="background:#7B4DFF"></i>初中</span>
+        <span><i style="background:#17A34A"></i>住宅</span>
+        <span style="color:#9ca3af">半透明＝未命中</span>
+      </div>
+      <div class="zoombox"><div>＋</div><div>－</div></div>
+    </div>
+
+    <!-- ===== 右：名单 ===== -->
+    <div class="right">
+      <div class="tabs" id="tabs"></div>
+      <div class="rankhead" id="rankhead"></div>
+      <div class="ranklist" id="ranklist"></div>
+      <div class="rf">点条目 → 加入左侧条件</div>
+    </div>
+  </div>
+
+  <footer>
+    <b>数据仅供参考</b>
+    <span>划片为该年度学校公示内容，不构成入学承诺；住宅点位不代表在售房源</span>
+    <div class="grow"></div>
+    <span id="ver">原型 v1.1 · 真实坐标 / 真实距离</span>
+  </footer>
+</div>
+
+<!-- 弹窗 -->
+<div class="veil" id="veil"></div>
+<div class="modal" id="modal">
+  <div class="mhead">
+    <div>
+      <h2 id="mTitle"></h2>
+      <p id="mSub"></p>
+    </div>
+    <button class="mclose" id="mClose">×</button>
+  </div>
+  <div class="mbody" id="mBody"></div>
+  <div class="mfoot">
+    <button>在高德地图中打开</button>
+    <button class="primary" id="mOk">知道了</button>
+  </div>
+</div>
+
+<!-- AI 抽屉 -->
+<div class="ai" id="ai">
+  <div class="aihead"><b>AI 研判</b><span class="st">检索增强 · 每条带出处</span></div>
+  <div class="aibody">
+    <textarea id="aiQ">这两所学校都近的小区有哪些？为什么？</textarea>
+    <button class="go" id="aiGo">开始研判</button>
+    <div id="aiOut"></div>
+  </div>
+  <div class="aifoot">结论仅基于本地已收录的公开资料，不构成入学承诺；每条都可点回原文。</div>
+</div>
+
+<script>
+const D = __DATA__;
+
+/* ---------- 工具 ---------- */
+const R = 6371008.8;
+const hav = (a,b,c,d) => {
+  const t = Math.PI/180, dLat=(d-b)*t, dLng=(c-a)*t;
+  const x = Math.sin(dLat/2)**2 + Math.cos(b*t)*Math.cos(d*t)*Math.sin(dLng/2)**2;
+  return Math.round(2*R*Math.asin(Math.sqrt(x)));
+};
+const fmt = m => m<1000 ? m+' 米' : (m/1000).toFixed(1)+' 公里';
+
+/* ---------- 状态 ---------- */
+const S = {
+  sel: [12, 39],          // 已选学校 id
+  radius: 2000,
+  levels: {primary:true, junior:true},
+  both: true,
+  clue: true,
+  tab: 0,
+  view3d: false,
+  hits: []
+};
+
+const byId = {};
+D.schools.forEach(s => byId[s.id] = s);
+
+/* ---------- 投影 ---------- */
+const pts = [...D.schools, ...D.residences].filter(p => p.lng && p.lat);
+function bounds(list){
+  return {
+    minLng: Math.min(...list.map(p=>p.lng)), maxLng: Math.max(...list.map(p=>p.lng)),
+    minLat: Math.min(...list.map(p=>p.lat)), maxLat: Math.max(...list.map(p=>p.lat))
+  };
+}
+const bbAll = bounds(pts);
+let B = bbAll;
+let FOCUS = true;              // true=自动聚焦命中范围，false=全览
+const PAD = 12;
+const px = p => PAD + (p.lng-B.minLng)/Math.max(1e-6,(B.maxLng-B.minLng))*(100-2*PAD);
+const py = p => PAD + (B.maxLat-p.lat)/Math.max(1e-6,(B.maxLat-B.minLat))*(100-2*PAD);
+function fitTo(list){
+  if(!FOCUS || !list.length){ B = bbAll; return; }
+  const lng = list.map(p=>p.lng), lat = list.map(p=>p.lat);
+  let a = Math.min(...lng), b = Math.max(...lng), c = Math.min(...lat), d = Math.max(...lat);
+  const mx = Math.max(0.012,(b-a)*0.35), my = Math.max(0.010,(d-c)*0.35);   // 至少给一点可视范围
+  B = {minLng:a-mx, maxLng:b+mx, minLat:c-my, maxLat:d+my};
+}
+
+/* ---------- 计算 ---------- */
+function compute(){
+  const selSchools = S.sel.map(id=>byId[id]).filter(s=>s && s.lng && S.levels[s.level]);
+  const located = D.residences.filter(r=>r.lng);
+  const out = [];
+  located.forEach(r=>{
+    const ds = selSchools.map(s=>({id:s.id, name:s.name, level:s.level,
+                                   d:hav(r.lng,r.lat,s.lng,s.lat)}))
+                          .filter(x=>x.d <= S.radius);
+    if(!ds.length) return;
+    const hp = ds.some(x=>x.level==='primary'), hj = ds.some(x=>x.level==='junior');
+    let pass = S.both ? (hp && hj) : true;
+    if(S.both && !(S.levels.primary && S.levels.junior)) pass = true;   // 只勾一个学段时退化为任一
+    if(!pass) return;
+    const cl = (D.clues[r.id] || []).filter(c=>S.sel.includes(c.school_id));
+    if(S.clue && !cl.some(c=>c.conf==='high' || c.conf==='medium')) return;
+    const dAvg = ds.reduce((a,x)=>a+(1-x.d/S.radius),0)/ds.length;
+    const cW = cl.reduce((a,c)=>a+({official:1,inferred:.5,exception:.3,policy:.2}[c.type]||.2),0);
+    const score = Math.round((55*dAvg + 30*Math.min(1,cW) +
+                   15*Math.min(1,ds.length/Math.max(1,selSchools.length)))*10)/10;
+    out.push({r, ds:ds.sort((a,b)=>a.d-b.d), cl, score});
+  });
+  out.sort((a,b)=>b.score-a.score);
+  S.hits = out;
+  return {selSchools, out, located};
+}
+
+/* ---------- 渲染：地图 ---------- */
+function renderMap(){
+  const {out, located, selSchools} = compute();
+  // 视野：自动聚焦到"已选学校 + 命中小区"，避免全城缩成一团
+  const focusPts = selSchools.concat(out.map(h=>h.r));
+  fitTo(focusPts.length ? focusPts : []);
+  const hitIds = new Set(out.map(h=>h.r.id));
+  const marks = document.getElementById('marks');
+  let html = '';
+
+  // 学校：只有已选中的才显示文字，其余只留点
+  D.schools.filter(s=>s.lng && S.levels[s.level]).forEach(s=>{
+    const sel = S.sel.includes(s.id);
+    const color = s.level==='primary' ? '#1E6FFF' : '#7B4DFF';
+    const letter = s.level==='primary' ? '小' : '初';
+    html += `<div class="mk ${sel?'sel':'nolbl small'}" data-school="${s.id}" title="${s.name}" style="left:${px(s)}%;top:${py(s)}%">
+      <span class="pt" style="background:${color}">${letter}</span>
+      <span class="txt">${s.short}</span></div>`;
+  });
+
+  // 住宅：命中且排前 8 的才显示名字，避免叠字
+  const order = new Map(out.map((h,i)=>[h.r.id, i]));
+  D.residences.filter(r=>r.lng).forEach(r=>{
+    const h = out.find(x=>x.r.id===r.id);
+    const i0 = order.get(r.id);
+    const showName = h && i0 !== undefined && i0 < 8;
+    const cls = h ? ('mk res hit' + (showName?'':' nolbl') + (showName && i0%2===1 ? ' lbl-l':''))
+                  : 'mk res dim nolbl small';
+    html += `<div class="${cls}" data-res="${r.id}" title="${r.name}" style="left:${px(r)}%;top:${py(r)}%">
+      ${h?`<span class="bar" style="height:${Math.min(60,h.score)}px"></span>`:''}
+      <span class="pt" style="background:#17A34A;width:${h?15:12}px;height:${h?15:12}px"></span>
+      <span class="txt">${r.name}</span></div>`;
+  });
+  marks.innerHTML = html;
+
+  marks.querySelectorAll('[data-res]').forEach(el=>{
+    el.onclick = () => openDetail(+el.dataset.res);
+  });
+  marks.querySelectorAll('[data-school]').forEach(el=>{
+    el.onclick = () => toggleSchool(+el.dataset.school);
+  });
+
+  // 统计
+  document.getElementById('stHit').textContent = out.length;
+  document.getElementById('stAll').textContent = located.length;
+  document.getElementById('stPend').textContent = D.residences.filter(r=>!r.lng).length;
+
+  // 命中列表
+  const hits = document.getElementById('hits');
+  if(!out.length){
+    hits.innerHTML = `<div class="empty">当前条件下没有命中<br>试着放宽距离、关闭「有线索」或减少条件</div>`;
+  } else {
+    hits.innerHTML = out.map(h=>{
+      const dp = h.ds.find(x=>x.level==='primary');
+      const dj = h.ds.find(x=>x.level==='junior');
+      const ex = h.cl.some(c=>c.exc);
+      return `<div class="hitcard" data-res="${h.r.id}">
+        <h4>${h.r.name}
+          <span class="badge ${ex?'ex':''}">${ex?'楼号例外':(dp&&dj?'双校命中':'单校命中')}</span></h4>
+        <div class="dists">
+          ${dp?`<span class="dp">小学 <b>${dp.d}</b> 米</span>`:''}
+          ${dj?`<span class="dj">初中 <b>${dj.d}</b> 米</span>`:''}
+          <span>${h.cl.length?h.cl[0].year+' 线索':'无线索'}</span>
+        </div></div>`;
+    }).join('');
+    hits.querySelectorAll('[data-res]').forEach(el=>{
+      el.onclick = () => openDetail(+el.dataset.res);
+    });
+  }
+}
+
+/* ---------- 渲染：左栏条件 ---------- */
+function renderChips(){
+  const box = document.getElementById('chips');
+  if(!S.sel.length){ box.innerHTML = `<div class="empty" style="padding:8px 0">还没选学校</div>`; return; }
+  box.innerHTML = S.sel.map(id=>{
+    const s = byId[id];
+    const lv = s.level==='primary'?'小':'初';
+    return `<div class="chip">
+      <span class="lv lv-${s.level==='primary'?'p':'j'}">${lv}</span>
+      <span class="nm">${s.short}</span>
+      <button data-r="${id}">${S.radius/1000}km</button>
+      <button class="x" data-x="${id}">×</button></div>`;
+  }).join('');
+  box.querySelectorAll('[data-x]').forEach(el=>{
+    el.onclick = () => { S.sel = S.sel.filter(i=>i!==+el.dataset.x); paint(); };
+  });
+}
+
+/* ---------- 渲染：名单 ---------- */
+function renderRank(){
+  const lists = D.rankings;
+  const tabs = document.getElementById('tabs');
+  tabs.innerHTML = lists.map((l,i)=>
+    `<button data-i="${i}" class="${i===S.tab?'on':''}">${l.level==='primary'?'小学':(l.level==='junior'?'初中':'高中')}榜 ${l.items.length}</button>`
+  ).join('');
+  tabs.querySelectorAll('button').forEach(b=>{
+    b.onclick = () => { S.tab = +b.dataset.i; renderRank(); };
+  });
+
+  const l = lists[S.tab];
+  const isRanking = l.kind === 'ranking';
+  document.getElementById('rankhead').innerHTML = `
+    <h3>${l.title}</h3>
+    <p>年份 <b>${l.year}</b> · 来源 <span style="color:#1E6FFF">${l.publisher||'—'}</span></p>
+    <p class="${isRanking?'warn':''}">${isRanking?'民间榜单，非官方排名，仅供参考':'官方招生计划名单，按计划班数排列，不是排名'}</p>`;
+
+  document.getElementById('ranklist').innerHTML = l.items.map(it=>{
+    const s = it.sid ? byId[it.sid] : null;
+    const pending = !s || !s.lng;
+    return `<div class="ritem ${pending?'pending':''}" data-sid="${it.sid||''}">
+      <span class="no ${it.no<=2?'top':''}">${it.no}</span>
+      <span class="nm">${it.name}</span>
+      <span class="ds">${s&&s.district?s.district:''}</span>
+      <span class="tag ${pending?'w':'ok'}">${pending?'待核':'已定位'}</span></div>`;
+  }).join('');
+
+  document.getElementById('ranklist').querySelectorAll('[data-sid]').forEach(el=>{
+    el.onclick = () => { if(el.dataset.sid) toggleSchool(+el.dataset.sid); };
+  });
+}
+
+/* ---------- 交互 ---------- */
+function toggleSchool(id){
+  if(S.sel.includes(id)) S.sel = S.sel.filter(x=>x!==id);
+  else S.sel.push(id);
+  paint();
+}
+function paint(){ renderChips(); renderMap(); }
+
+document.getElementById('seg').querySelectorAll('button').forEach(b=>{
+  b.onclick = () => {
+    S.radius = +b.dataset.r;
+    document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on', x===b));
+    renderChips(); renderMap();
+  };
+});
+
+document.querySelectorAll('.checks label').forEach(l=>{
+  l.onclick = () => {
+    const lv = l.dataset.lv;
+    S.levels[lv] = !S.levels[lv];
+    document.getElementById('cbP').classList.toggle('on-p', S.levels.primary);
+    document.getElementById('cbJ').classList.toggle('on-j', S.levels.junior);
+    document.getElementById('cbP').textContent = S.levels.primary ? '✓' : '';
+    document.getElementById('cbJ').textContent = S.levels.junior ? '✓' : '';
+    renderMap();
+  };
+});
+
+const swBoth = document.getElementById('swBoth');
+swBoth.onclick = () => { S.both = !S.both; swBoth.classList.toggle('on', S.both); renderMap(); };
+const swClue = document.getElementById('swClue');
+swClue.onclick = () => { S.clue = !S.clue; swClue.classList.toggle('on', S.clue); renderMap(); };
+
+document.getElementById('btn3d').onclick = e => {
+  S.view3d = !S.view3d;
+  document.getElementById('map').classList.toggle('view3d', S.view3d);
+  e.target.classList.toggle('on', S.view3d);
+  e.target.textContent = S.view3d ? '2D 视角' : '3D 视角';
+};
+document.getElementById('btnFit').onclick = () => {
+  FOCUS = !FOCUS;
+  const b = document.getElementById('btnFit');
+  b.textContent = FOCUS ? '全览' : '聚焦命中';
+  b.classList.toggle('on', !FOCUS);
+  renderMap();
+};
+
+/* 输入添加 */
+function addFromInput(){
+  const q = document.getElementById('q').value.trim();
+  if(!q) return;
+  const hit = D.schools.find(s=>s.name.includes(q) || (s.short||'').includes(q));
+  const tip = document.getElementById('tip');
+  if(!hit){ tip.textContent = `没找到「${q}」，换个关键词试试`; return; }
+  if(!S.sel.includes(hit.id)) S.sel.push(hit.id);
+  tip.textContent = `已加入：${hit.name}${hit.lng?'':'（缺坐标，暂不上图）'}`;
+  document.getElementById('q').value = '';
+  paint();
+}
+document.getElementById('addBtn').onclick = addFromInput;
+document.getElementById('q').addEventListener('keydown', e=>{ if(e.key==='Enter') addFromInput(); });
+
+/* 详情弹窗 */
+function openDetail(rid){
+  const r = D.residences.find(x=>x.id===rid);
+  const h = S.hits.find(x=>x.r.id===rid);
+  const ds = h ? h.ds : S.sel.map(id=>{
+    const s = byId[id];
+    return s && s.lng ? {id, name:s.name, level:s.level, d:hav(r.lng,r.lat,s.lng,s.lat)} : null;
+  }).filter(Boolean).sort((a,b)=>a.d-b.d);
+  const cl = (D.clues[rid]||[]).filter(c=>S.sel.includes(c.school_id));
+
+  document.getElementById('mTitle').innerHTML =
+    `${r.name} ${h?'<span class="badge">'+(h.ds.some(x=>x.level==='primary')&&h.ds.some(x=>x.level==='junior')?'双校命中':'单校命中')+'</span>':''}`;
+  document.getElementById('mSub').textContent =
+    `${r.district||''} · ${r.geo==='ok'?'已定位':(r.geo==='ambiguous'?'坐标待核（匹配度低）':'缺坐标')}`;
+
+  let html = `<div class="sec"><h3>到已选学校的距离 <span>直线距离，非步行</span></h3>`;
+  if(!ds.length) html += `<div class="empty" style="padding:10px 0">该校没有坐标，无法算距离</div>`;
+  ds.forEach(x=>{
+    const inR = x.d <= S.radius;
+    html += `<div class="drow">
+      <span class="lv lv-${x.level==='primary'?'p':'j'}">${x.level==='primary'?'小':'初'}</span>
+      <span class="nm">${x.name}</span>
+      <span class="num" style="color:${x.level==='primary'?'#1E6FFF':'#7B4DFF'}">${x.d}</span>
+      <span class="unit">米</span>
+      <span class="ok ${inR?'':'g'}">${inR?'半径内':'超出'}</span></div>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="sec"><h3>学区线索 <span>年份 + 出处</span></h3>`;
+  if(!cl.length) html += `<div class="empty" style="padding:10px 0">这所小区暂无可追溯的学区线索</div>`;
+  cl.forEach(c=>{
+    html += `<div class="clue ${c.exc?'ex':''}">
+      <div class="top"><b>${c.year} 年${c.type==='official'?'划片':(c.type==='exception'?'楼号例外':(c.type==='inferred'?'弱关联':'政策'))}</b>
+        <span class="tag ${c.exc?'w':'ok'}">${c.conf==='high'?'可信度高':(c.conf==='medium'?'中等':'待核')}</span>
+        <span class="tag" style="background:#f0f2f5;color:#6b7280">${c.school_name}</span></div>
+      <p>${c.evidence||''}${c.exc_desc?'　'+c.exc_desc:''}</p>
+      ${c.src_url?`<a href="${c.src_url}" target="_blank" rel="noopener">来源：${c.src_title} ↗</a>`:''}
+    </div>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="sec"><h3>政策提醒 <span>不参与命中计算</span></h3>
+    <div class="pol"><b>公办初中：</b>小学毕业生在毕业小学集中报名，以家庭实际住址为准，由区中招办统一分配，<b>没有公开的“小区对口初中”清单</b>。<br>
+    <b>分配生：</b>未按划片入学或自行择校，中考不享受分配生待遇。</div></div>`;
+
+  html += `<div class="sec"><h3>必须知道的两件事</h3>
+    <div class="disc">
+      <div>· 划片为该年度学校公示内容，仅作历史参考，<b>不构成入学承诺</b>。</div>
+      <div>· 点位为小区位置示意，<b>不代表在售房源</b>，不含价格与交易信息。</div>
+    </div></div>`;
+
+  document.getElementById('mBody').innerHTML = html;
+  document.getElementById('veil').classList.add('show');
+  document.getElementById('modal').classList.add('show');
+}
+function closeModal(){
+  document.getElementById('veil').classList.remove('show');
+  document.getElementById('modal').classList.remove('show');
+}
+document.getElementById('mClose').onclick = closeModal;
+document.getElementById('mOk').onclick = closeModal;
+document.getElementById('veil').onclick = closeModal;
+
+/* AI 抽屉 */
+document.getElementById('aiBtn').onclick = () => document.getElementById('ai').classList.toggle('show');
+document.getElementById('aiGo').onclick = () => {
+  const out = document.getElementById('aiOut');
+  const sel = S.sel.map(id=>byId[id]).filter(Boolean);
+  const top = S.hits.slice(0,3);
+  if(!sel.length){ out.innerHTML = `<div class="sum" style="color:#9ca3af">先选至少一所学校</div>`; return; }
+  out.innerHTML = `
+    <div class="sum">${S.radius/1000} 公里内${S.both?'同时靠近':'靠近'}「${sel.map(s=>s.short).join('」「')}」的小区共 <b>${S.hits.length}</b> 个${
+      top.length?'，最近的是「'+top[0].r.name+'」（'+fmt(top[0].ds[0].d)+'）':''}。${
+      S.clue?'以上均已附学区线索，无线索的已排除。':'以上仅按距离筛选，未校验学区线索。'}</div>
+    <div class="finding">${top.map(h=>`${h.r.name}：${h.ds.map(x=>x.name+' '+x.d+' 米').join('，')}`).join('<br>')||'—'}<span class="ref">　[本地库]</span></div>
+    <div class="finding">划片每年 8 月由各校公示，次年可能调整，请以当年公告为准。<span class="ref">[${D.sources[0]?'来源 1':'来源'}]</span></div>`;
+};
+
+/* 城市切换 */
+document.getElementById('cityBox').onclick = () => {
+  const name = prompt('输入城市名（原型仅演示交互）：', '洛阳');
+  if(!name) return;
+  document.getElementById('cityName').textContent = name;
+  document.getElementById('tip').textContent = `${name} 暂无已收录榜单与线索，仅可按公开地点检索`;
+  document.getElementById('tabs').innerHTML =
+    `<button class="on" style="flex:1">${name} · 检索模式</button>`;
+  document.getElementById('rankhead').innerHTML =
+    `<h3>${name}</h3><p class="warn">该城市暂无已收录名单，切换城市不沿用郑州数据</p>`;
+  document.getElementById('ranklist').innerHTML =
+    `<div class="empty">条件已保留，切回郑州可恢复名单<br><br><button class="mbtn" onclick="location.reload()">切回郑州</button></div>`;
+  renderMap();
+};
+document.getElementById('amapView').onclick = () => {
+  document.getElementById('tip').textContent = '正式版：跳转高德地图查看该点周边（原型仅示意）';
+};
+
+/* 启动 */
+renderChips(); renderRank(); renderMap();
+
+/* 演示/校验用参数：?view=3d 开三维视角；?modal=住宅id 直接开详情 */
+if(location.search.includes('view=3d')) document.getElementById('btn3d').click();
+const _m = location.search.match(/modal=(\d+)/);
+if(_m) setTimeout(()=>openDetail(+_m[1]), 260);
+</script>
+</body>
+</html>

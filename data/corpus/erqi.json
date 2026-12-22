@@ -1,0 +1,1550 @@
+{
+ "district": "二七区",
+ "adcode": "410103",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑州市二七区陇西小学",
+   "short_name": "陇西小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "庆丰街以西；大学路以东；淮河路以北；陇海路以南",
+     "east": {
+      "name": "庆丰街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "大学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "淮河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "三、招生范围 庆丰街以西，大学路以东，淮河路以北 ，陇海路以南。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "庆丰街以西，大学路以东，淮河路以北 ，陇海路以南。",
+     "west": {
+      "name": "庆丰街",
+      "dir": "west"
+     },
+     "east": {
+      "name": "大学路",
+      "dir": "east"
+     },
+     "south": {
+      "name": "淮河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "现场报名地点为陇西小学北校区；本页未单列南校区招生范围。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区漓江路小学",
+   "short_name": "漓江路小学",
+   "campus": null,
+   "address": "河南省郑州市二七区碧云路129号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边:连云路及其向南延线以西;西边:京广路以东;南边:运河以北;北边:丹枫路及其向西延伸线以南。",
+     "east": {
+      "name": "连云路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "运河",
+      "dir": "south"
+     },
+     "north": {
+      "name": "丹枫路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "东边完整写法：连云路及其向南延线以西；北边完整写法：丹枫路及其向西延伸线以南。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144697.shtm",
+    "publisher": "二七区漓江路小学（本地宝转载）",
+    "title": "2025年郑州二七区漓江路小学招生范围及报名指南",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "东边:连云路及其向南延线以西;西边:京广路以东;南边:运河以北;北边:丹枫路及其向西延伸线以南。",
+   "notes": "页面另附辖区示意图。"
+  },
+  {
+   "name": "郑州市二七区袁河小学",
+   "short_name": "袁河小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "袁河社区常住人口的适龄儿童，和社区内进城务工人口的随迁子女，以及周边村庄其他符合条件的适龄儿童。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "袁河社区"
+     ],
+     "extra": "社区内进城务工人口的随迁子女，以及周边村庄其他符合条件的适龄儿童。报名咨询点：袁河小学村委会、全垌村委会、靳顶、郭小寨菜市场。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144698.shtm",
+    "publisher": "二七区袁河小学（本地宝转载）",
+    "title": "2025年郑州二七区袁河小学报名范围及招生简章",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "04报名范围 袁河社区常住人口的适龄儿童，和社区内进城务工人口的随迁子女，以及周边村庄其他符合条件的适龄儿童。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区杏园路第三小学",
+   "short_name": "杏园路第三小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：大学路以西。西边：嵩山南路及郑尧高速以东。南边：二七区界。北边：南四环以南。另含红花寺社区一组。",
+     "east": {
+      "name": "大学路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "嵩山南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "二七区界",
+      "dir": "south"
+     },
+     "north": {
+      "name": "南四环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "红花寺社区一组"
+     ],
+     "extra": "西边完整写法：嵩山南路及郑尧高速以东；南边为非路名边界“二七区界”。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144699.shtm",
+    "publisher": "郑州杏园路第三小学（本地宝转载）",
+    "title": "2025年郑州杏园路第三小学新生招生范围及报名指南",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "东边：大学路以西。 西边：嵩山南路及郑尧高速以东。 南边：二七区界。 北边：南四环以南。 另含红花寺社区一组。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区培育小学",
+   "short_name": "培育小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.杨寨、坟上两个社区适龄儿童。2.杨寨社区、坟上社区范围内的外来务工人员子女(备注：二七区居住证需在本范围内)。3. 已在其他学校办理过学籍的学生，一律不在本校招生范围。4.根据学校招生计划及报名实际情况，如果学校学位紧张，外来务工人员子女报区教体局统 一协调，相对就近安排入学。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [
+      "已在其他学校办理过学籍的学生"
+     ],
+     "units": [
+      "杨寨社区",
+      "坟上社区"
+     ],
+     "extra": "外来务工人员子女备注：二七区居住证需在本范围内；学位紧张时由区教体局统一协调、相对就近安排入学。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144700.shtm",
+    "publisher": "二七区培育小学（本地宝转载）",
+    "title": "2025年郑州市二七区培育小学招生范围及报名指南",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "四、招生范围 1.杨寨、坟上两个社区适龄儿童。2.杨寨社区、坟上社区范围内的外来务工人员子女(备注：二七区居住证需在本范围内)。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区佛岗小学",
+   "short_name": "佛岗小学",
+   "campus": null,
+   "address": "贺江路126号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "1.具有市区常住户口适龄儿童连云路以西；京广路以东；南三环以南；丹枫路及其向西延伸线以北区域；2.进城务工人员随迁子女京广路以东；南三环以南；漓江路以北区域的进城务工随迁子女到二七区佛岗小学报名点报名；京广路以东；南三环以南；漓江路以北区域的进城务工随迁子女到二七区佛岗小学报名点报名",
+     "east": {
+      "name": "连云路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "丹枫路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "南三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "连云路以东、南三环以南二七区域"
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "1.具有市区常住户口适龄儿童 连云路以西，京广路以东，南三环以南，丹枫路及其向西延伸线以北区域;另含连云路以东、南三环以南二七区域。 2.进城务工人员随迁子女 京广路以东，南三环以南，漓江路以北区域的进城务工随迁子女到二七区佛岗小学报名点报名。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "连云路以西，京广路以东，南三环以南，丹枫路及其向西延伸线以北区域;另含连云路以东、南三环以南二七区域。",
+     "west": {
+      "name": "连云路",
+      "dir": "west"
+     },
+     "east": {
+      "name": "京广路",
+      "dir": "east"
+     },
+     "south": {
+      "name": "南三环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "丹枫路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "北边完整写法：丹枫路及其向西延伸线以北；另含连云路以东、南三环以南二七区域。"
+    },
+    {
+     "type": "other",
+     "raw_text": "京广路以东，南三环以南，漓江路以北区域的进城务工随迁子女到二七区佛岗小学报名点报名。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片；报名学校不一定是就读学校。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区先锋路小学",
+   "short_name": "先锋路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "具有马寨、程炉、张河常住户口的适龄儿童",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "具有马寨"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "1.辖区内人员子女：2019年8月31日前出生的具有马寨、程炉、张河常住户口的适龄儿童。2.进城务工人员随迁子女：2019年6月30日前出生的、居住证为马寨、程炉、张河三个社区的进城务工随迁人员子女。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.辖区内人员子女：2019年8月31日前出生的具有马寨、程炉、张河常住户口的适龄儿童。2.进城务工人员随迁子女：2019年6月30日前出生的、居住证为马寨、程炉、张河三个社区的进城务工随迁人员子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "马寨",
+      "程炉",
+      "张河"
+     ],
+     "extra": "户籍生报名点为马寨、程炉、张河社区党群服务中心；随迁子女报名点为先锋路小学。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区大学路小学",
+   "short_name": "大学路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "（一）具有市区常住户口的适龄儿童招生范围：京广南路以西、大学路以东；长江路以北、航海路以南。",
+     "west": {
+      "name": "京广南路",
+      "dir": "west"
+     },
+     "east": {
+      "name": "大学路",
+      "dir": "east"
+     },
+     "north": {
+      "name": "长江路",
+      "dir": "north"
+     },
+     "south": {
+      "name": "航海路",
+      "dir": "south"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    },
+    {
+     "type": "other",
+     "raw_text": "（二）进城务工人员随迁子女适龄儿童报名范围：航海路以南、长江路以北，京广路以西。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144703.shtm",
+    "publisher": "二七区大学路小学（本地宝转载）",
+    "title": "2025年郑州二七区大学路小学招生范围及招生简章",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "（一）具有市区常住户口的适龄儿童招生范围：京广南路以西、大学路以东；长江路以北、航海路以南。（二）进城务工人员随迁子女适龄儿童报名范围：航海路以南、长江路以北，京广路以西。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区兴华小学(含南校区)",
+   "short_name": "兴华小学",
+   "campus": "含南校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：淮南街以西；西边：郑密路以东；南边：汉江路以北；北边：航海路以南",
+     "east": {
+      "name": "淮南街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "郑密路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "汉江路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "航海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "二、招生范围 东边：淮南街以西 西边：嵩山路以东 南边：郑航街以北 北边：汉江路以南",
+   "notes": "本地宝镜像：https://m.zz.bendibao.com/edu/144718.shtm",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：淮南街以西\n西边：嵩山路以东\n南边：郑航街以北\n北边：汉江路以南",
+     "east": {
+      "name": "淮南街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "嵩山路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑航街",
+      "dir": "south"
+     },
+     "north": {
+      "name": "汉江路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "现场报名地点：兴华小学南校区。"
+    }
+   ],
+   "year_2026": true,
+   "alias_names": [
+    "郑州市二七区兴华小学（含南校区）"
+   ]
+  },
+  {
+   "name": "郑州市二七区苗圃小学",
+   "short_name": "苗圃小学",
+   "campus": null,
+   "address": "河南省郑州市二七区苗圃街5号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "(一)市区常住户口：东边：二七区区界以西;西边：熊耳河以东;南边：航海路以北;北边： 熊耳河以南",
+     "east": {
+      "name": "二七区区界",
+      "dir": "east"
+     },
+     "west": {
+      "name": "熊耳河",
+      "dir": "west"
+     },
+     "south": {
+      "name": "航海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "熊耳河",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "东边为非路名边界“二七区区界”。"
+    },
+    {
+     "type": "other",
+     "raw_text": "(二)进城务工随迁子女(苗圃小学报名点)：东边：二七区区界以西;西边：大学路以东 ;南边：航海路以北 ;北边：陇海路以南",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144764.shtm",
+    "publisher": "二七区苗圃小学（本地宝转载）",
+    "title": "2025年郑州市二七区苗圃小学招生范围及新生报名公告",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "(一)市区常住户口：东边：二七区区界以西;西边：熊耳河以东;南边：航海路以北;北边： 熊耳河以南 (二)进城务工随迁子女(苗圃小学报名点)：东边：二七区区界以西;西边：大学路以东 ;南边：航海路以北 ;北边：陇海路以南",
+   "notes": "苗圃小学原郑铁三小。"
+  },
+  {
+   "name": "郑州市二七区运河城实验小学",
+   "short_name": "运河城实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "(一)市区常住户口适龄儿童 东边：二七区界;西边：京广路以东;南边：南四环以北;北边：运河以南。另含京广路以西，灵山路以东，运河以南，高铁线以北区域(不包括荆胡八号院)。",
+     "east": {
+      "name": "二七区界",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "南四环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "运河",
+      "dir": "north"
+     },
+     "exclude": [
+      "荆胡八号院"
+     ],
+     "units": [],
+     "extra": "另含区域：京广路以西，灵山路以东，运河以南，高铁线以北区域(不包括荆胡八号院)。"
+    },
+    {
+     "type": "other",
+     "raw_text": "(二)进城务工人员随迁子女 京广路以东，漓江路以南",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144766.shtm",
+    "publisher": "郑州市二七区运河城实验小学（本地宝转载）",
+    "title": "2025年郑州市二七区运河城实验小学秋季招生简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "(一)市区常住户口适龄儿童 东边：二七区界;西边：京广路以东;南边：南四环以北;北边：运河以南。另含京广路以西，灵山路以东，运河以南，高铁线以北区域(不包括荆胡八号院)。 (二)进城务工人员随迁子女 京广路以东，漓江路以南",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区工人南路小学",
+   "short_name": "工人南路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "other",
+     "raw_text": "长江路以南、南三环以北、嵩山路以西。",
+     "east": {
+      "name": "嵩山路",
+      "dir": "east"
+     },
+     "west": null,
+     "south": {
+      "name": "长江路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "南三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "原文仅写明东、南、北三侧，西侧边界未在公示中写明；涉及黄岗寺安置小区。"
+    },
+    {
+     "type": "other",
+     "raw_text": "工人南路小学报名点接受报名服务范围：长江路以南、南三环以北、嵩山路以西。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144770.shtm",
+    "publisher": "二七区工人南路小学（本地宝转载）",
+    "title": "2025年郑州二七区工人南路小学招生范围及招生简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "报名范围：长江路以南、南三环以北、嵩山路以西。 工人南路小学报名点接受报名服务范围：长江路以南、南三环以北、嵩山路以西。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区陇西国际城小学",
+   "short_name": "陇西国际城小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "1.具有市区常住户口子女：望桥路以西、嵩山路以东、高铁以北、运河以南；2.进城务工人员随迁子女：京广路以西、嵩山路以东、南三环以南、高铁以北",
+     "east": {
+      "name": "望桥路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "嵩山路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "高铁",
+      "dir": "south"
+     },
+     "north": {
+      "name": "运河",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "1.具有市区常住户口子女：望桥路以西、嵩山路以东、高铁以北、运河以南。 2.进城务工人员随迁子女：京广路以西、嵩山路以东、南三环以南、高铁以北。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "1.具有市区常住户口子女：望桥路以西、嵩山路以东、高铁以北、运河以南。",
+     "west": {
+      "name": "望桥路",
+      "dir": "west"
+     },
+     "east": {
+      "name": "嵩山路",
+      "dir": "east"
+     },
+     "north": {
+      "name": "高铁",
+      "dir": "north"
+     },
+     "south": {
+      "name": "运河",
+      "dir": "south"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    },
+    {
+     "type": "other",
+     "raw_text": "2.进城务工人员随迁子女：京广路以西、嵩山路以东、南三环以南、高铁以北。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州龙岗实验小学",
+   "short_name": "龙岗实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.杨垛村、闫垛村、东胡垌社区、黄龙岗社区辖区内的适龄儿童；2.居住在以上辖区内符合条件的进城务工人员随迁子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "杨垛村",
+      "闫垛村",
+      "东胡垌社区",
+      "黄龙岗社区"
+     ],
+     "extra": "随迁子女为居住在以上辖区内符合条件者。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144772.shtm",
+    "publisher": "郑州龙岗实验小学（本地宝转载）",
+    "title": "2025年郑州龙岗实验小学招生范围及招生简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "1.杨垛村、闫垛村、东胡垌社区、黄龙岗社区辖区内的适龄儿童；2.居住在以上辖区内符合条件的进城务工人员随迁子女。",
+   "notes": ""
+  },
+  {
+   "name": "郑州凤鸣路小学",
+   "short_name": "凤鸣路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "侯寨乡刘庄村、尖岗村、八卦庙社区、上闫垌社区内的适龄儿童",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "侯寨乡刘庄村",
+      "尖岗村",
+      "八卦庙社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "1、侯寨乡刘庄村、尖岗村、八卦庙社区、上闫垌社区内的适龄儿童;2、居住在以上辖区内符合条件的进城务工人员随迁子女。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1、侯寨乡刘庄村、尖岗村、八卦庙社区、上闫垌社区内的适龄儿童;2、居住在以上辖区内符合条件的进城务工人员随迁子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "刘庄村",
+      "尖岗村",
+      "八卦庙社区",
+      "上闫垌社区"
+     ],
+     "extra": "随迁子女为居住在以上辖区内符合条件者。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区王庄小学",
+   "short_name": "王庄小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "王庄社区、申河社区常住人口的适龄儿童，和王庄社区内进城务工人口的随迁子女适龄儿童。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "王庄社区",
+      "申河社区"
+     ],
+     "extra": "随迁子女为王庄社区内进城务工人口的随迁子女适龄儿童。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144774.shtm",
+    "publisher": "二七区王庄小学（本地宝转载）",
+    "title": "2025年郑州二七区王庄小学一年级招生简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "王庄社区、申河社区常住人口的适龄儿童，和王庄社区内进城务工人口的随迁子女适龄儿童。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区人和路小学",
+   "short_name": "人和路小学",
+   "campus": null,
+   "address": "政通路40号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：交通路以西；西边：大学路以东（含大学路以西、人和路以东、政通路以南、航海路以北区域）；南边：政通路以北；北边：淮河路以南",
+     "east": {
+      "name": "交通路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "大学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "政通路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "交通路以东小李庄城中村改造新建小区"
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "东边：交通路以西。西边：大学路以东(含大学路以西、人和路以东、政通路以南、航海路以北区域)。南边：政通路以北。北边：淮河路以南。另含交通路以东小李庄城中村改造新建小区。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：交通路以西。西边：大学路以东(含大学路以西、人和路以东、政通路以南、航海路以北区域)。南边：政通路以北。北边：淮河路以南。另含交通路以东小李庄城中村改造新建小区。",
+     "east": {
+      "name": "交通路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "大学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "政通路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "小李庄城中村改造新建小区"
+     ],
+     "extra": "西边括号内：含大学路以西、人和路以东、政通路以南、航海路以北区域；另含交通路以东小李庄城中村改造新建小区。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区淮河东路小学",
+   "short_name": "淮河东路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：京广路以西\n西边：交通路以东（小李庄城中村改造小区属于人和路小学）\n南边：政通路以北\n北边：淮河路以南",
+     "east": {
+      "name": "京广路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "交通路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "政通路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [
+      "小李庄城中村改造小区（属于人和路小学）"
+     ],
+     "units": [],
+     "extra": "小李庄城中村改造小区属于人和路小学。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144776.shtm",
+    "publisher": "郑州市二七区淮河东路小学（本地宝转载）",
+    "title": "2025年郑州市二七区淮河东路小学招生范围及招生简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "东边：京广路以西 西边：交通路以东（小李庄城中村改造小区属于人和路小学） 南边：政通路以北 北边：淮河路以南",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区陇海中路小学",
+   "short_name": "陇海中路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东：熊耳河以西区域\n西：京广路南路以东(不含京广路以东小李庄城中村改造新建小区)\n南：熊耳河以北\n北：马寨街及陇海路以南",
+     "east": {
+      "name": "熊耳河",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广路南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "熊耳河",
+      "dir": "south"
+     },
+     "north": {
+      "name": "马寨街及陇海路",
+      "dir": "north"
+     },
+     "exclude": [
+      "京广路以东小李庄城中村改造新建小区"
+     ],
+     "units": [],
+     "extra": "北边完整写法：马寨街及陇海路以南。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144777.shtm",
+    "publisher": "二七区陇海中路小学（本地宝转载）",
+    "title": "2025郑州二七区陇海中路小学招生范围及招生简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "东：熊耳河以西区域 西：京广路南路以东(不含京广路以东小李庄城中村改造新建小区) 南：熊耳河以北 北：马寨街及陇海路以南",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区政通路小学",
+   "short_name": "政通路小学",
+   "campus": null,
+   "address": "政通路82号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东：大学路以西；西：兴华南街以东；北：淮河路以南；南：航海路以北（",
+     "east": {
+      "name": "大学路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "兴华南街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "航海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [
+      "人和路以东、大学路以西、航海路以北、政通路以南区域）"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "东：大学路以西 西：兴华南街以东 北：淮河路以南 南：航海路以北（不含人和路以东、大学路以西、航海路以北、政通路以南区域）",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "东：大学路以西\n西：兴华南街以东\n北：淮河路以南\n南：航海路以北（不含人和路以东、大学路以西、航海路以北、政通路以南区域）",
+     "east": {
+      "name": "大学路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "兴华南街",
+      "dir": "west"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "south": {
+      "name": "航海路",
+      "dir": "south"
+     },
+     "exclude": [
+      "人和路以东、大学路以西、航海路以北、政通路以南区域"
+     ],
+     "units": [],
+     "extra": "不含人和路以东、大学路以西、航海路以北、政通路以南区域。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区铭功路小学",
+   "short_name": "铭功路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "(一)市区常住户口招生区域：东边：二七路以西及铭功路北段以西。西边：铁路以东。南边：西段，西陈庄前街(含该街两侧);东段，自由路以北。北边：金水河及西太康路以南。",
+     "east": {
+      "name": "二七路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "铁路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "西陈庄前街/自由路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金水河及西太康路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "东边完整写法：二七路以西及铭功路北段以西；南边西段为西陈庄前街(含该街两侧)，东段为自由路以北；北边完整写法：金水河及西太康路以南。"
+    },
+    {
+     "type": "other",
+     "raw_text": "按照以居住证为主要依据的随迁子女入学政策，铭功路小学作为二七区设置的20个进城务工人员随迁子女报名点之一，接受居住证为京广铁路以东、陇海路以北区域内的随迁子女登记报名。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片；报名点不一定是入学学校。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144779.shtm",
+    "publisher": "郑州市二七区铭功路小学（本地宝转载）",
+    "title": "2025年郑州市二七区铭功路小学招生范围及报名须知",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "东边：二七路以西及铭功路北段以西。 西边：铁路以东。 南边：西段，西陈庄前街(含该街两侧);东段，自由路以北。 北边：金水河及西太康路以南。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区祥云路小学",
+   "short_name": "祥云路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：连云路以西；西边：京广路南路以东；南边：冯庄路以北（碧云路以东）、华中路以北（碧云路以西）；北边：航海路以南的市区常住户口的适龄儿童",
+     "east": {
+      "name": "连云路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广路南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "冯庄路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "航海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "冯庄村安置小区"
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "东边：连云路以西;西边：京广路南路以东;南边：冯庄路以北(碧云路以东)、华中路以北(碧云路以西);北边：航海路以南的市区常住户口的适龄儿童。另含冯庄村安置小区。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：连云路以西;西边：京广路南路以东;南边：冯庄路以北(碧云路以东)、华中路以北(碧云路以西);北边：航海路以南的市区常住户口的适龄儿童。另含冯庄村安置小区。",
+     "east": {
+      "name": "连云路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广路南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "冯庄路/华中路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "航海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "冯庄村安置小区"
+     ],
+     "extra": "南边：碧云路以东为冯庄路以北，碧云路以西为华中路以北；另含冯庄村安置小区。"
+    },
+    {
+     "type": "other",
+     "raw_text": "航海路以南、长江路以北、京广路以东的二七区域到祥云路小学报名点报名。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "此为进城务工人员随迁子女报名点服务范围，非户籍生划片。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市二七区幸福路小学华侨城校区",
+   "short_name": "幸福路小学华侨城校区",
+   "campus": "华侨城校区",
+   "address": "二七区桂江路与夏至路交叉口西南角",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东边：金水河以西\n西边：南四环以东\n南边：南四环以北\n北边：郑密路以南",
+     "east": {
+      "name": "金水河",
+      "dir": "east"
+     },
+     "west": {
+      "name": "南四环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "南四环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "郑密路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144782.shtm",
+    "publisher": "二七区幸福路小学华侨城校（本地宝转载）",
+    "title": "2025年郑州二七区幸福路小学华侨城校区招生范围及报名指南",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "东边：金水河以西 西边：南四环以东 南边：南四环以北 北边：郑密路以南",
+   "notes": ""
+  },
+  {
+   "name": "郑州市二七区汝河路小学南溪路校区(南溪路小学)",
+   "short_name": "汝河路小学南溪路校区",
+   "campus": "南溪路校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "招生服务范围：京广路以西，大学路以东，运河以北，南三环以南",
+     "west": {
+      "name": "京广路",
+      "dir": "west"
+     },
+     "east": {
+      "name": "大学路",
+      "dir": "east"
+     },
+     "south": {
+      "name": "运河",
+      "dir": "south"
+     },
+     "north": {
+      "name": "南三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "美篇学校号“二七区南溪路小学”发布，落款郑州市二七区汝河路小学南溪路校区，2025年8月21日。"
+    }
+   ],
+   "source": {
+    "url": "https://www.meipian.cn/5fmlqswa",
+    "publisher": "二七区南溪路小学（美篇）",
+    "title": "2025年汝河路小学南溪路校区招生简章",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生服务范围： 京广路以西，大学路以东，运河以北，南三环以南",
+   "notes": "页面另附辖区示意图。",
+   "alias_names": [
+    "郑州市二七区汝河路小学南溪路校区（南溪路小学）"
+   ]
+  },
+  {
+   "name": "郑州市二七区侯寨中心小学",
+   "short_name": "侯寨中心小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "侯寨社区、曹洼社区、盆刘社区常住户口的适龄儿童及进城务工人员随迁子女的适龄儿童，到郑州市二七区侯寨中心小学报名。台郭社区、全垌社区常住户口的适龄儿童如有意愿可到郑州市二七区侯寨中心小学报名。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "侯寨社区",
+      "曹洼社区",
+      "盆刘社区",
+      "台郭社区",
+      "全垌社区"
+     ],
+     "extra": "台郭社区、全垌社区为“如有意愿可到本校报名”。"
+    }
+   ],
+   "source": {
+    "url": "https://www.meipian.cn/5fm32lt4",
+    "publisher": "侯寨中心小学（美篇）",
+    "title": "2025年侯寨中心小学招生简章",
+    "published": "2025-08-20",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "侯寨社区、曹洼社区、盆刘社区常住户口的适龄儿童及进城务工人员随迁子女的适龄儿童，到郑州市二七区侯寨中心小学报名 。台郭社区、全垌社区常住户口的适龄儿童如有意愿可到郑州市二七区侯寨中心小学报名 。",
+   "notes": ""
+  },
+  {
+   "name": "京广路小学",
+   "short_name": "京广路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "铁路以西、大学路以东、马寨街及中原路以北、建设东路及北闸口(金水河)以南",
+     "east": {
+      "name": "铁路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "大学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "马寨街及中原路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "建设东路及北闸口",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "二七区京广路小学"
+   ]
+  },
+  {
+   "name": "四季路第二小学",
+   "short_name": "四季路第二小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "1、郑州市户籍儿童招生范围东边:京广南路以西、西边:四季路以东、南边:南四环以北、北边:高铁以南2、作为接受进城务工人员随迁子女报名点服务范围:东边:京广南路以西、西边:嵩山路以东、南边:南四环以北、北边:高铁以南",
+     "east": {
+      "name": "京广南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "四季路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "南四环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "高铁",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "二七区四季路第二小学"
+   ]
+  },
+  {
+   "name": "滨河花园实验小学",
+   "short_name": "滨河花园实验小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "郑密路以西；恒春路以东；南四环以北；运河以南",
+     "east": {
+      "name": "郑密路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "恒春路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "南四环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "运河",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "二七区滨河花园实验小学"
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "name": "建新街小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；仅在区政策随迁子女报名点表中见服务范围“京广铁路以西、建设路以北”（媒体转载大河报），不能作为本校划片。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "京广路小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“京广铁路以西，建设路以南、陇海路以北”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "齐礼闫小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“陇海路以南、航海路以北，大学路以西”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "长江东路第二小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“长江路以南、南三环以北，京广路以东”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "大学路第二小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“长江路以南、南三环以北，京广路以西、大学路以东”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "兴华小学东校区",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“长江路以南、南三环以北，大学路以西、嵩山路以东”仅见于媒体转载的区政策表。注意与已采集的兴华小学（含南校区）为不同校区。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "四季路第二小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“京广路以西、嵩山路以东，高铁以南、南四环以北”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "嵩山路学校",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“嵩山路以西、郑密路以东，南三环以南、高铁以北”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "滨河花园实验小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“嵩山路以西、郑密路以东，高铁以南、南四环以北”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "树人外国语学校附属小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“郑密路以西、启福大道以东，南三环以南、南四环以北”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "大学路第四小学",
+   "reason": "未检索到本校2025年招生简章或户籍生划片公示原文；报名点服务范围“南四环以南、大学路以东”仅见于媒体转载的区政策表。",
+   "source": {
+    "url": "http://news.qq.com/rain/a/20250805A05V8900"
+   }
+  },
+  {
+   "name": "解放路小学",
+   "reason": "公开网络未检索到2025年招生范围公示原文；第三方学区库内容不可作为来源。",
+   "source": {
+    "url": ""
+   }
+  },
+  {
+   "name": "永安街小学",
+   "reason": "公开网络未检索到2025年招生范围公示原文（仅见2024年划片记录）。",
+   "source": {
+    "url": ""
+   }
+  },
+  {
+   "name": "春晖小学（含南校区）",
+   "reason": "公开网络未检索到2025年招生范围公示原文（仅见2024年划片记录及2025年入学报到通知）。",
+   "source": {
+    "url": ""
+   }
+  },
+  {
+   "name": "汝河路小学（本部）",
+   "reason": "公开网络未检索到2025年本部招生范围公示原文；本次仅采集到南溪路校区（南溪路小学）。",
+   "source": {
+    "url": ""
+   }
+  },
+  {
+   "name": "幸福路小学（本部）",
+   "reason": "公开网络未检索到2025年本部招生范围公示原文；本次仅采集到华侨城校区。",
+   "source": {
+    "url": ""
+   }
+  },
+  {
+   "name": "庆泰路小学",
+   "reason": "2025年新启用学校，公开网络仅见开学典礼报道，未检索到招生范围/划片公示原文。",
+   "source": {
+    "url": ""
+   }
+  },
+  {
+   "name": "马寨镇、侯寨乡其余村小/教学点",
+   "reason": "除已采集的侯寨中心小学、袁河小学、王庄小学、龙岗实验小学、凤鸣路小学、先锋路小学、杏园路第三小学外，其余乡村/镇区学校未在公开网络检索到2025年逐校招生范围公示原文；随迁子女由马寨镇、侯寨乡中心校指定报名点报名。",
+   "source": {
+    "url": ""
+   }
+  }
+ ],
+ "coverage": {
+  "public_primary_total": 0,
+  "with_text": 25,
+  "four_side_full": 17,
+  "image_only": 0,
+  "note": "2025年二七区公办小学计划招收307个班，区教育局未在公开页面公布公办小学逐校总数；本次实际打开并照抄原文的学校共25所（其中户籍生范围为完整四至17所，其余为社区/村清单或三侧边界/报名点服务范围）。未发现仅有示意图的学校。进城务工人员随迁子女报名点服务范围不等同于户籍生划片，已在各条 extra/notes 标注。乡村/镇区村小及部分城区老校未在公开网络检索到2025年逐校公示，详见 unresolved。来源优先级：学校公众号原文 > 本地宝单校页（学校公告镜像）> 媒体汇总。"
+ },
+ "unresolved_names": [
+  "二七区鑫苑小学",
+  "二七区长江西路小学"
+ ]
+}

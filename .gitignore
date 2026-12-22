@@ -1,0 +1,29 @@
+# 依赖与缓存
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+
+# 环境变量：绝不入库（内含数据库口令、高德与模型 Key）
+.env
+backend/.env
+*.env.local
+
+# 本机运行产物
+backend/uvicorn*.log
+data/reports/**/tmp_*
+*.log
+
+# 体积大、可重建的本机缓存与验收证据
+# OSM 路网缓存可用 scripts/fetch_osm_roads.py 重新拉取
+data/osm/
+# 验收截图与报告属本机证据，不入库
+data/reports/
+验证截图/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

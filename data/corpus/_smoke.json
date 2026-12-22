@@ -1,0 +1,49 @@
+{
+ "district": "郑东新区",
+ "adcode": "410100",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑州市郑东新区蒲公英小学",
+   "short_name": "蒲公英小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "农业南路以东，东风南路以西，商都路以南，陇海路以北",
+     "east": {"name": "农业南路", "dir": "east"},
+     "west": {"name": "东风南路", "dir": "west"},
+     "south": {"name": "商都路", "dir": "south"},
+     "north": {"name": "陇海路", "dir": "north"},
+     "exclude": [], "units": [], "extra": ""
+    }
+   ],
+   "source": {"url": "https://new.qq.com/rain/a/20250821A03BZQ00", "publisher": "郑州本地宝", "title": "smoke", "published": "2025-08-21", "kind": "media"},
+   "evidence_quote": "农业南路以东，东风南路以西，商都路以南，陇海路以北；绿地新里花园二期6号楼",
+   "notes": "smoke"
+  },
+  {
+   "name": "郑州市郑东新区康平小学",
+   "short_name": "康平小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "农业南路以东、东风南路以西、康宁街以南、商都路以北",
+     "east": {"name": "农业南路", "dir": "east"},
+     "west": {"name": "东风南路", "dir": "west"},
+     "south": {"name": "康宁街", "dir": "south"},
+     "north": {"name": "商都路", "dir": "north"},
+     "exclude": [], "units": [], "extra": ""
+    }
+   ],
+   "source": {"url": "https://new.qq.com/rain/a/20250821A03BZQ00", "publisher": "郑州本地宝", "title": "smoke", "published": "2025-08-21", "kind": "media"},
+   "evidence_quote": "农业南路以东、东风南路以西、康宁街以南、商都路以北的范围区域",
+   "notes": "smoke"
+  }
+ ],
+ "unresolved": [],
+ "coverage": {}
+}

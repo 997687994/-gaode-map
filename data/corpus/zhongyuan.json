@@ -1,0 +1,1454 @@
+{
+ "district": "中原区",
+ "adcode": "410102",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑州市中原区建设路小学",
+   "short_name": "建设路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "工农路以东；秦岭路以西；陇海铁路以南；建设西路以北；环境优雅",
+     "east": {
+      "name": "秦岭路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "工农路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "建设西路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "环境优雅"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "郑州市中原区建设路小学2026年招生简章",
+    "publisher": "郑州市中原区建设路小学",
+    "url": "",
+    "published": "2026-08-19",
+    "kind": "official",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\郑州市中原区建设路小学2026年招生简章.txt"
+   },
+   "evidence_quote": "工农路以东，秦岭路以西，陇海铁路以南，建设西路以北。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "工农路以东，秦岭路以西，陇海铁路以南，建设西路以北。",
+     "east": {
+      "name": "工农路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "秦岭路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海铁路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "建设西路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区向阳小学",
+   "short_name": "向阳小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "财院街(冠云路)以东、华山路以西、岗坡路以南、陇海路以北（",
+     "east": {
+      "name": "华山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "财院街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "岗坡路",
+      "dir": "north"
+     },
+     "exclude": [
+      "山河道小学、颍河路小学招生范围） 的适龄儿童"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "财院街(冠云路)以东、华山路以西、岗坡路以南、陇海路以北(不含山河道小学、颍河路小学招生范围) 的适龄儿童。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "财院街(冠云路)以东、华山路以西、岗坡路以南、陇海路以北(不含山河道小学、颍河路小学招生范围) 的适龄儿童。",
+     "east": {
+      "name": "财院街(冠云路)",
+      "dir": "east"
+     },
+     "west": {
+      "name": "华山路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "岗坡路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [
+      "山河道小学招生范围",
+      "颍河路小学招生范围"
+     ],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区闫垌小学",
+   "short_name": "闫垌小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "闫垌社区、聚龙花园、民安西上一号院的适龄儿童。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "闫垌社区",
+      "聚龙花园",
+      "民安西上一号院"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144694.shtm",
+    "publisher": "郑州市中原区闫垌小学",
+    "title": "2025年郑州市中原区闫垌小学一年级新生报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "闫垌社区、聚龙花园、民安西上一号院的适龄儿童。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区新街坊小学",
+   "short_name": "新街坊小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "西三环以东、工农路以西、陇海铁路以南、建设路以北",
+     "east": {
+      "name": "工农路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "西三环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "建设路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "郑州市中原区新街坊小学2026年招生简章",
+    "publisher": "郑州市中原区新街坊小学",
+    "url": "",
+    "published": "2026-08-19",
+    "kind": "official",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\郑州市中原区新街坊小学2026年招生简章.txt"
+   },
+   "evidence_quote": "西三环以东、工农路以西、陇海铁路以南、建设路以北",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "西三环以东、工农路以西、陇海铁路以南、建设路以北",
+     "east": {
+      "name": "西三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "工农路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海铁路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "建设路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市实验小学",
+   "short_name": "实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "啟福尚都小区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "啟福尚都小区"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144712.shtm",
+    "publisher": "郑州市实验小学",
+    "title": "2025年郑州市实验小学招生范围及线下报名通知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "啟福尚都小区",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区锦江小学",
+   "short_name": "锦江小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "中原区百花路229号院宏江瀚苑小区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "中原区百花路229号院宏江瀚苑小区"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144720.shtm",
+    "publisher": "中原区锦江小学",
+    "title": "2025郑州市中原区锦江小学招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "中原区百花路229号院宏江瀚苑小区",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区西郡第一小学",
+   "short_name": "西郡一小",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中原区玉祥路以东、泉州路以西、金轩路以北、中原路以南。",
+     "east": {
+      "name": "玉祥路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "泉州路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "中原路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金轩路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144721.shtm",
+    "publisher": "中原区西郡一小",
+    "title": "2025年郑州中原区西郡一小招生范围及招生简章",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "中原区玉祥路以东、泉州路以西、金轩路以北、中原路以南。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区澜景小学",
+   "short_name": "澜景小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "西三环以东、李江沟路以西、陇海路以南、淮河路以北。",
+     "east": {
+      "name": "西三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "李江沟路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144722.shtm",
+    "publisher": "中原区澜景小学",
+    "title": "2025郑州中原区澜景小学招生范围及线下报名通知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "西三环以东、李江沟路以西、陇海路以南、淮河路以北。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区须水镇中心小学",
+   "short_name": "须水镇中心小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "杭州路以东，西四环以西，中原路以北，一直到高新地界。",
+     "east": {
+      "name": "杭州路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "西四环",
+      "dir": "west"
+     },
+     "south": null,
+     "north": {
+      "name": "中原路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "北界“一直到高新地界”，原文未给出北侧道路名；页面另附招生简章示意图。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144723.shtm",
+    "publisher": "中原区须水镇中心小学",
+    "title": "2025郑州市中原区须水镇中心小学招生范围及招生简章",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "杭州路以东，西四环以西，中原路以北，一直到高新地界。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区百花艺术小学",
+   "short_name": "百花艺术小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "1.辖区范围：四六〇医院生活区中心小路以东，友爱路以南，嵩山路以西，互助路以北。",
+     "east": {
+      "name": "四六〇医院生活区中心小路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "嵩山路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "友爱路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "互助路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "页面另载：完成辖区内招生计划后如有多余学位，可面向中原区（市区户口）招收具有艺术特长的适龄儿童，属非划片补充范围。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144724.shtm",
+    "publisher": "郑州市中原区百花艺术小学",
+    "title": "2025年郑州市中原区百花艺术小学招生范围及报名指南",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "1.辖区范围：四六〇医院生活区中心小路以东，友爱路以南，嵩山路以西，互助路以北。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区景悦城第一小学",
+   "short_name": "景悦城第一小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "长城路以南；颍河西路以北；杏湾路以西；环翠路以东；颍河西路以南；郑湾路以北；石羊路以西；环翠路以东",
+     "east": {
+      "name": "杏湾路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "环翠路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "颍河西路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "长城路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "01长城路以南，颍河西路以北，杏湾路以西，环翠路以东。02颍河西路以南，郑湾路以北，石羊路以西，环翠路以东。",
+   "notes": "两个招生区域分别拆条，未合并。",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "01长城路以南，颍河西路以北，杏湾路以西，环翠路以东。",
+     "east": {
+      "name": "环翠路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "杏湾路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "长城路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "颍河西路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "招生区域一。"
+    },
+    {
+     "type": "four_side",
+     "raw_text": "02颍河西路以南，郑湾路以北，石羊路以西，环翠路以东。",
+     "east": {
+      "name": "环翠路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "石羊路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "颍河西路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "郑湾路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "招生区域二；页面另附招生范围示意图。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区育红小学(西站路学校)",
+   "short_name": "育红小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "农业路以南；桐柏路以东；陇海铁路以北；中原区区界以西",
+     "east": {
+      "name": "区界",
+      "dir": "east"
+     },
+     "west": {
+      "name": "桐柏路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海铁路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "农业路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "农业路以南，桐柏路以东，陇海铁路以北，中原区区界以西",
+   "notes": "页面标题与导语中校名均为“中原区育红小学（西站路学校）”。",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "农业路以南，桐柏路以东，陇海铁路以北，中原区区界以西",
+     "east": {
+      "name": "桐柏路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "中原区区界",
+      "dir": "west"
+     },
+     "south": {
+      "name": "农业路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true,
+   "alias_names": [
+    "郑州市中原区育红小学（西站路学校）"
+   ]
+  },
+  {
+   "name": "郑州市中原区西郡第二小学",
+   "short_name": "西郡第二小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "永威西郡金桂苑、永威西郡泰和璟苑、三王庄滨河花园A区、三王庄滨河花园B区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "永威西郡金桂苑",
+      "永威西郡泰和璟苑",
+      "三王庄滨河花园A区",
+      "三王庄滨河花园B区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "永威西郡金桂苑、永威西郡泰和璟苑、三王庄滨河花园A区、三王庄滨河花园B区。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "永威西郡金桂苑、永威西郡泰和璟苑、三王庄滨河花园A区、三王庄滨河花园B区。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "永威西郡金桂苑",
+      "永威西郡泰和璟苑",
+      "三王庄滨河花园A区",
+      "三王庄滨河花园B区"
+     ],
+     "extra": "页面另附招生范围示意图。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州外国语小学",
+   "short_name": "郑州外国语小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "other",
+     "raw_text": "汇文路、星海路、长椿路、陇海路、西四环、金兰路围合区域。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "六条道路围合区域，原文未按东/西/南/北四至表述，故未拆分四至。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144747.shtm",
+    "publisher": "郑州外国语小学",
+    "title": "2025年郑州外国语小学一年级新生现场报名通知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "汇文路、星海路、长椿路、陇海路、西四环、金兰路围合区域。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区汝河新区小学",
+   "short_name": "汝河新区小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "陇海路以南、桐柏路以西、淮河路以北、华山路以东",
+     "east": {
+      "name": "桐柏路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "华山路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "淮河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [
+      "伏牛路以西汝河路以南"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "陇海路以南、桐柏路以西、淮河路以北、华山路以东，不含伏牛路以西汝河路以南。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "陇海路以南、桐柏路以西、淮河路以北、华山路以东，不含伏牛路以西汝河路以南。",
+     "east": {
+      "name": "华山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "桐柏路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [
+      "伏牛路以西汝河路以南"
+     ],
+     "units": [],
+     "extra": "页面另附招生范围示意图及分时段报名区域图。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区伏牛路第二小学",
+   "short_name": "伏牛路第二小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "伊河路以南，陇海路以北，华山路以东，桐柏路以西。",
+     "east": {
+      "name": "华山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "桐柏路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "伊河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144817.shtm",
+    "publisher": "中原区伏牛路第二小学",
+    "title": "2025年郑州中原区伏牛路第二小学招生简章",
+    "published": "2025-08-25",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "伊河路以南，陇海路以北，华山路以东，桐柏路以西。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区特色实验小学",
+   "short_name": "特色实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "万达社区、周新社区、白鸽社区、博雅西城、阳光四季园",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "万达社区",
+      "周新社区",
+      "白鸽社区",
+      "博雅西城",
+      "阳光四季园"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "万达社区、周新社区、白鸽社区、博雅西城、阳光四季园。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "万达社区、周新社区、白鸽社区、博雅西城、阳光四季园。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "万达社区",
+      "周新社区",
+      "白鸽社区",
+      "博雅西城",
+      "阳光四季园"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区伊河路小学教育集团毓秀路校区",
+   "short_name": "毓秀路校区（伊河路小学）",
+   "campus": "毓秀路校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "财院街(冠云路)以东、华山路以西、岗坡路以南、陇海路以北（",
+     "east": {
+      "name": "华山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "财院街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "岗坡路",
+      "dir": "north"
+     },
+     "exclude": [
+      "山河道小学、颍河路小学招生范围） 的适龄儿童"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "陇海路以南、毓秀路以西、雪松路以东、星海路以北。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "陇海路以南、毓秀路以西、雪松路以东、星海路以北。",
+     "east": {
+      "name": "雪松路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "毓秀路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "星海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "报名地点为中原区毓秀路小学；页面另附招生范围示意图。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区锦绣小学",
+   "short_name": "锦绣小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "锦绣城(小公馆除外)，方圆经纬一期。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [
+      "锦绣城小公馆"
+     ],
+     "units": [
+      "锦绣城",
+      "方圆经纬一期"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144820.shtm",
+    "publisher": "郑州市中原区锦绣小学",
+    "title": "2025年郑州市中原区锦绣小学招生公告",
+    "published": "2025-08-25",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "锦绣城(小公馆除外)，方圆经纬一期。",
+   "notes": ""
+  },
+  {
+   "name": "郑州市中原区航海西路小学",
+   "short_name": "航海西路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "1.桐柏路以西的招生范围是：航海西路以北；欧丽街以东（；淮河路以南；2.桐柏路以东的招生范围是：航海西路以北；沁河路以南；郑密路以西",
+     "east": {
+      "name": "桐柏路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "欧丽街",
+      "dir": "west"
+     },
+     "south": null,
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "金苑小区）"
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "1.桐柏路以西的招生范围是：航海西路以北，欧丽街以东(包含金苑小区)，淮河路以南; 2.桐柏路以东的招生范围是：航海西路以北，沁河路以南，郑密路以西。",
+   "notes": "桐柏路以西、以东两个范围分别拆条，未合并。",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "1.桐柏路以西的招生范围是：航海西路以北，欧丽街以东(包含金苑小区)，淮河路以南;",
+     "east": {
+      "name": "欧丽街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "桐柏路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "淮河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "航海西路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "金苑小区"
+     ],
+     "extra": "本范围位于桐柏路以西；包含金苑小区。"
+    },
+    {
+     "type": "four_side",
+     "raw_text": "2.桐柏路以东的招生范围是：航海西路以北，沁河路以南，郑密路以西。",
+     "east": {
+      "name": "桐柏路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "郑密路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "沁河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "航海西路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "本范围位于桐柏路以东；页面另附学校招生范围及示意图。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区西悦城第二小学",
+   "short_name": "西悦城第二小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "金桐路以南；金花（笛）路以北；玉瑞路以东；玉轩路以西",
+     "east": {
+      "name": "玉轩路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "玉瑞路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金花路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金桐路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "金桐路以南，金花(笛)路以北；玉瑞路以东，玉轩路以西",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "金桐路以南，金花(笛)路以北；玉瑞路以东，玉轩路以西",
+     "east": {
+      "name": "玉瑞路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "玉轩路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金桐路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金花(笛)路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "页面另附招生范围示意图。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市中原区伏牛路第四小学",
+   "short_name": "伏牛路第四小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "1.华山路以东，伏牛路以西，汝河路以南，淮河路以北。",
+     "east": {
+      "name": "华山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "伏牛路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "汝河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "淮河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "招生区域一。"
+    },
+    {
+     "type": "four_side",
+     "raw_text": "2.西三环以东，欧丽路以西，淮河路以南，沁河路以北。",
+     "east": {
+      "name": "西三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "欧丽路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "淮河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "沁河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "招生区域二。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144823.shtm",
+    "publisher": "郑州市中原区伏牛路第四小学",
+    "title": "2025年郑州市中原区伏牛路第四小学招生范围及简章",
+    "published": "2025-08-25",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "1.华山路以东，伏牛路以西，汝河路以南，淮河路以北。2.西三环以东，欧丽路以西，淮河路以南，沁河路以北。",
+   "notes": "两个招生区域分别拆条，未合并。"
+  },
+  {
+   "name": "郑州市中原区西悦城第三小学",
+   "short_name": "西悦城第三小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "豫桐花园1号院、汇泉城8号院、汇泉城9号院、汇泉城10号院。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "豫桐花园1号院",
+      "汇泉城8号院",
+      "汇泉城9号院",
+      "汇泉城10号院"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144825.shtm",
+    "publisher": "中原区西悦城第三小学",
+    "title": "2025年郑州中原区西悦城第三小学招生简章",
+    "published": "2025-08-25",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "豫桐花园1号院、汇泉城8号院、汇泉城9号院、汇泉城10号院。",
+   "notes": ""
+  }
+ ],
+ "unresolved": [
+  {
+   "name": "郑州市中原区伊河路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区互助路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区育才小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区锦艺小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本；第三方学区站转述不作为原文来源。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区淮河路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区工人路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区建设路第二小学校",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区伏牛路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区外国语小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区互助路小学北校区",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区郑上路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区华山路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区阳光小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区秦岭路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区育华学校",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区帝湖小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区桐淮小区小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区郑上路第二小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本；该列为随迁子女报名点之一。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区绿都城小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区桐柏路小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区西悦城第一小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区西岗小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市秦岭中学暨育才小学西校区",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区建设路第三小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本；该列为随迁子女报名点之一。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区须水镇第六小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区育红南校区（原68中）",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录；该列为随迁子女报名点之一，未见独立划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区须水镇第七小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区一五三小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区须水镇第八小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区山河道小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  },
+  {
+   "name": "郑州市中原区建设路第六小学",
+   "reason": "未检索到2025年划片公示原文：本地宝中原区索引未收录，公开网页未见其招生简章划片文本。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144692.shtm"
+   }
+  }
+ ],
+ "coverage": {
+  "public_primary_total": 55,
+  "with_text": 23,
+  "four_side_full": 15,
+  "image_only": 0,
+  "note": "分母55所依据2025年郑州市区小学入学政策通报（中原区公办小学55所）。本次仅从本地宝中原区索引（https://m.zz.bendibao.com/edu/144692.shtm）及其收录的23所学校单页取得2025划片原文；其余学校多通过学校微信公众号发布，公开网页未检索到划片文本，故列入 unresolved。23所中四至表述学校15所（其中须水镇中心小学南界原文未给道路名，仅记北界到高新地界）、楼院/社区清单7所、多道路围合（other）1所；纯示意图（image_only）0所。未收录学校的第三方学区站转述内容未作为原文采集。名录PDF原始短链已失效，unresolved 名单以可检索到的公开学校名录片段为准，可能存在遗漏。"
+ },
+ "unresolved_names": [
+  "中原区西流湖小学"
+ ]
+}

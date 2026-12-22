@@ -1,0 +1,1299 @@
+{
+ "district": "金水区",
+ "adcode": "410105",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑州市金水区工人第一新村小学",
+   "short_name": "工人第一新村小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "金水河以南、城北路以北、城东路以西、二七路以东",
+     "east": {
+      "name": "二七路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "城东路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金水河",
+      "dir": "south"
+     },
+     "north": {
+      "name": "城北路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144704.shtm",
+    "publisher": "金水区工人第一新村小学",
+    "title": "2025郑州金水区工人第一新村小学招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "金水河以南、城北路以北、城东路以西、二七路以东",
+   "notes": "四至原文另附辖区图；腾讯/本地宝汇总页同句转引。"
+  },
+  {
+   "name": "郑州市金水区第二实验小学",
+   "short_name": "金水区第二实验小学",
+   "campus": null,
+   "address": "鸿博路与杨金路交叉口南50米路东金水区第二实验小学",
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144367.shtm",
+    "publisher": "郑州市金水区第二实验小学",
+    "title": "2025年郑州市金水区第二实验小学秋季招生公告",
+    "published": "2025-08-11",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生范围（页面仅附图：楼院清单图、入学服务区域示意图）",
+   "notes": "仅图：两张附图，一张为楼院清单（鸿园玫瑰园、鸿宝总部园、鸿园玉兰苑、鸿园梧桐苑、鸿园银杏苑、清水苑、秀水苑），一张为入学服务区域示意图；图内文字未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市金水区新柳路小学",
+   "short_name": "新柳路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "香山路以东，郑花路以西，柳林村北环路以南，宏明路以北。",
+     "east": {
+      "name": "香山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "郑花路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "柳林村北环路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "宏明路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144706.shtm",
+    "publisher": "金水区新柳路小学",
+    "title": "2025年郑州市金水区新柳路小学招生范围及现场报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "香山路以东，郑花路以西，柳林村北环路以南，宏明路以北。",
+   "notes": "示意图图注自标“大致招生范围”；媒体汇总页同句转引。"
+  },
+  {
+   "name": "郑州市金水区纬三路小学",
+   "short_name": "纬三路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "经八路以东经五路以西;黄河路以南金水路以北。",
+     "east": {
+      "name": "经八路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "经五路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "黄河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金水路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144707.shtm",
+    "publisher": "金水区纬三路小学",
+    "title": "2025郑州市金水区纬三路小学招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "经八路以东经五路以西;黄河路以南金水路以北。",
+   "notes": "媒体汇总页标注“大致范围：经八路以东经五路以西；黄河路以南金水路以北”。"
+  },
+  {
+   "name": "郑州市金水区外国语小学",
+   "short_name": "金水区外国语小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144708.shtm",
+    "publisher": "郑州市金水区外国语小学",
+    "title": "2025年郑州市金水区外国语小学招生范围及入学报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生范围（页面仅附招生辖区图）",
+   "notes": "仅图：招生辖区图，按南丰社区、郑纺机社区、丰乐社区分区列楼院；图内文字未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市金水区纬一路小学",
+   "short_name": "纬一路小学",
+   "campus": null,
+   "address": "金水区纬一路14号",
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144709.shtm",
+    "publisher": "金水区纬一路小学",
+    "title": "2025年郑州市金水区纬一路小学招生范围及新生入学报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生范围（页面仅附招生范围示意图）",
+   "notes": "仅图：招生范围示意图（按省委社区、省广电社区、花园路社区、甲院社区分区）；本地宝移动页未渲染图内文字，媒体汇总页亦仅标图源。"
+  },
+  {
+   "name": "郑州市金水区农科路小学",
+   "short_name": "农科路小学",
+   "campus": null,
+   "address": "农科路28号",
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "21世纪小区、家和万事、碧桂园天麓、御府三号、枫苑小区、美景花郡、省委党校家属院、北文雅小区、消防队家属院、苗木厂、省林业规划院、国基公司家属院、公安局家属院、农行印刷厂职工宿舍区、琥珀名城一二三四期、一处庭院、国宾中心、金印阳光城、瀚海晴洲、嘉秀园、美景美境、碧桂园华府、沙门村、杨君刘、沙门西安置小区、沙门东安置小区、柳林中心校家属院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "21世纪小区",
+      "碧桂园天麓",
+      "御府三号",
+      "枫苑小区",
+      "美景花郡",
+      "省委党校家属院",
+      "北文雅小区",
+      "消防队家属院",
+      "国基公司家属院",
+      "公安局家属院",
+      "琥珀名城一二三四期",
+      "一处庭院",
+      "金印阳光城",
+      "嘉秀园",
+      "美景美境",
+      "碧桂园华府",
+      "沙门村",
+      "沙门西安置小区",
+      "沙门东安置小区",
+      "柳林中心校家属院"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "东风路 28 号(蓝堡湾⼀期 1—10 号楼、三期 30—32 号楼)",
+   "notes": "页面未给四至，仅按社区/楼院清单公示；楼栋号与括号说明均照抄原文。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "辖区各社区现场报名时间具体安排\n（一）8⽉22日 上午8：30——12：00\n郑花路社区\n农业路东 2 号(锦绣正弘国际公寓)、东 4 号(公交公司家属院)、东 6 号(动物园家属院);\n农科路25 号(⾮常 SOHO)、28 号(农科路小学家属院)、 32 号(奥林匹克⼩区及11号楼)\n农科院社区\n花园路 117 号(郑花路 8 号，抽纱公司家属院)、125 号(郑花路 10 号，⼯商局家属院);\n农科路 26 号(郑花路 4 号，农科院东家属院);\n花园路 116 号(郑花路 34 号，农科院西家属院);\n东风路 25 号(科新花园 A 区)，26 号(科新花园 B 区);\n政七街 21号(科新花园 C 区)\n蓝堡湾社区\n东风路 28 号(蓝堡湾⼀期 1—10 号楼、三期 30—32 号楼)\n天骄华庭社区\n科源路 5 号(万达公馆)\n博物院社区\n农科路 9 号(鑫苑世家)\n（二）8⽉22日 下午 2：30——6：00\n郑花路社区\n政七街 22 号(金港小区);\n东风路 19 号(关虎屯新区)、20 号(胜岗新区、河畔⼈家)\n农科路社区\n农业路东 8 号(⼆七建筑家属院)、东 12 号(豫新公寓);\n农业路 20 号(外商公寓);\n经三路 54 号(柳林乡家属院)、56 号(绿洲银郡⼩区);\n德亿路 4 号(林科路 4 号或郑花路 5 号，林科院家属院);\n农科路33 号(嘉辰时代公寓)、34 号(都市名座)、38 号(金城国际⼴场);\n农业路东 8 号(东关虎屯小区);\n政七街 19 号(关虎屯小区)\n（三）8 ⽉ 23 日 集中受理遗留问题",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "农业路东 2 号(锦绣正弘国际公寓)、东 4 号(公交公司家属院)、东 6 号(动物园家属院)",
+      "农科路25 号(⾮常 SOHO)、28 号(农科路小学家属院)、 32 号(奥林匹克⼩区及11号楼)",
+      "花园路 117 号(郑花路 8 号，抽纱公司家属院)、125 号(郑花路 10 号，⼯商局家属院)",
+      "农科路 26 号(郑花路 4 号，农科院东家属院)",
+      "花园路 116 号(郑花路 34 号，农科院西家属院)",
+      "东风路 25 号(科新花园 A 区)，26 号(科新花园 B 区)",
+      "政七街 21号(科新花园 C 区)",
+      "东风路 28 号(蓝堡湾⼀期 1—10 号楼、三期 30—32 号楼)",
+      "科源路 5 号(万达公馆)",
+      "农科路 9 号(鑫苑世家)",
+      "政七街 22 号(金港小区)",
+      "东风路 19 号(关虎屯新区)、20 号(胜岗新区、河畔⼈家)",
+      "农业路东 8 号(⼆七建筑家属院)、东 12 号(豫新公寓)",
+      "农业路 20 号(外商公寓)",
+      "经三路 54 号(柳林乡家属院)、56 号(绿洲银郡⼩区)",
+      "德亿路 4 号(林科路 4 号或郑花路 5 号，林科院家属院)",
+      "农科路33 号(嘉辰时代公寓)、34 号(都市名座)、38 号(金城国际⼴场)",
+      "农业路东 8 号(东关虎屯小区)",
+      "政七街 19 号(关虎屯小区)"
+     ],
+     "extra": "按社区分组：郑花路社区、农科院社区、蓝堡湾社区、天骄华庭社区、博物院社区、农科路社区；8月23日集中受理遗留问题。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市金水区文化绿城小学",
+   "short_name": "文化绿城小学",
+   "campus": "北校区",
+   "address": "丰庆路校门（丰庆路与博颂路交叉口向南100米）",
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "同乐花园社区、森林半岛社区、十二里屯社区、群英社区、文化绿城社区、豫教社区、农西社区、信息社区、轻院社区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "同乐花园社区",
+      "森林半岛社区",
+      "十二里屯社区",
+      "群英社区",
+      "文化绿城社区",
+      "豫教社区",
+      "农西社区",
+      "信息社区",
+      "轻院社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "8月23日下午 豫教社区 园田社区",
+   "notes": "集团两校区分设；本条目为北校区，社区清单另见南校区条目。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "金水区文化绿城小学北校区：\n8月22日上午 六合苑社区\n8月22日下午 文化绿城社区\n8月23日上午 明天花园社区\n8月23日下午 豫教社区 园田社区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "六合苑社区",
+      "文化绿城社区",
+      "明天花园社区",
+      "豫教社区",
+      "园田社区"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市金水区银河路小学",
+   "short_name": "银河路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "我校服务辖区为：丰庆路街道办事处普罗旺世小区、青年城小区、西史赵村、九锦台B区(二期)、和昌优地小区。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "普罗旺世小区",
+      "青年城小区",
+      "西史赵村",
+      "九锦台B区(二期)",
+      "和昌优地小区"
+     ],
+     "extra": "丰庆路街道办事处。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144731.shtm",
+    "publisher": "郑州金水区银河路小学",
+    "title": "2025年郑州金水区银河路小学新生入学现场报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "我校服务辖区为：丰庆路街道办事处普罗旺世小区、青年城小区、西史赵村、九锦台B区(二期)、和昌优地小区。",
+   "notes": "页面未给四至，仅小区/村清单。"
+  },
+  {
+   "name": "郑州市金水区金燕小学",
+   "short_name": "金燕小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生辖区示意图",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144732.shtm",
+    "publisher": "郑州市金水区金燕小学",
+    "title": "2025年郑州市金水区金燕小学招生范围及新生入学报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生辖区示意图（页面仅附图）",
+   "notes": "仅图：郑州市金水区金燕小学招生辖区图，按社区分色；图内文字未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市金水区农科路小学北辰校区",
+   "short_name": "农科路小学北辰校区",
+   "campus": "北辰校区",
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "广电社区、融元社区、文雅社区、马李庄村委会",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "广电社区",
+      "融元社区",
+      "文雅社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "广电南路6号(省电台家属院)、8号(豫剧一团家属院)、10号(北云鹤)、16号(47中家属院)",
+   "notes": "页面未给四至，仅社区/楼院清单；另附报名时段表（图）。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "广电社区\n广电南路6号(省电台家属院)、8号(豫剧一团家属院)、10号(北云鹤)、16号(47中家属院)金明路18号(黄河河务局干部学校家属院)、20号(47中住宅楼)、21号(省教育厅家属院)、23号(省教育学院家属院)\n融元社区\n郑花路(朝阳路)12号(花园新村)花园路139号(融元广场)、花园路145号(农业干部学校家属院)149号(河南卫生干部学院)151号(省建材公司、省一建家属院)朝阳路15号(牧专一区)、19号(恒升家园)金明路17号(专二区)广电南路9号(嘉和园小区)\n文雅社区\n经三路84号(东文雅小区、文馨花园)经三路86号(金印现代城)鑫苑路3号(侨光医院、机电家属院)、5号(统计学校家属院)、8号(烟草学校家属院)金明路10号院(姚桥乡政府家属院、国基公司家属院)金明路13号院(烟草学校家属北院)朝阳路1号(绿文小区)、2号(艺家属院)6号(工艺美校家属院)\n马李庄村委会\n徐砦村、黄家庵村金明路15号(黄家庵家属院)",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "广电南路6号(省电台家属院)、8号(豫剧一团家属院)、10号(北云鹤)、16号(47中家属院)",
+      "金明路18号(黄河河务局干部学校家属院)、20号(47中住宅楼)、21号(省教育厅家属院)、23号(省教育学院家属院)",
+      "郑花路(朝阳路)12号(花园新村)",
+      "花园路139号(融元广场)、花园路145号(农业干部学校家属院)149号(河南卫生干部学院)151号(省建材公司、省一建家属院)",
+      "朝阳路15号(牧专一区)、19号(恒升家园)",
+      "金明路17号(专二区)",
+      "广电南路9号(嘉和园小区)",
+      "经三路84号(东文雅小区、文馨花园)经三路86号(金印现代城)",
+      "鑫苑路3号(侨光医院、机电家属院)、5号(统计学校家属院)、8号(烟草学校家属院)",
+      "金明路10号院(姚桥乡政府家属院、国基公司家属院)",
+      "金明路13号院(烟草学校家属北院)",
+      "朝阳路1号(绿文小区)、2号(艺家属院)6号(工艺美校家属院)",
+      "徐砦村、黄家庵村金明路15号(黄家庵家属院)"
+     ],
+     "extra": "按社区分组：广电社区、融元社区、文雅社区、马李庄村委会。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市金水区丰产路小学",
+   "short_name": "丰产路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "经三路以东；中州大道以西；黄河路以北；农业路以南",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "经三路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "黄河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "农业路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "经三路以东，中州大道以西，黄河路以北，农业路以南。",
+   "notes": null,
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "经三路以东，中州大道以西，黄河路以北，农业路以南。",
+     "east": {
+      "name": "经三路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "中州大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "农业路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "黄河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市金水区南阳路第二小学",
+   "short_name": "南阳路第二小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "农业路32、35、36、38、44、45、53、54号院;\n南阳路55、56、57、62、68号院;\n丰乐路17、18、19、20、21、22、23号院;\n天明路52、54、56、58、60号院;\n生产路6、7、8、9号院;\n群英路8、10、12号院。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "农业路32、35、36、38、44、45、53、54号院",
+      "南阳路55、56、57、62、68号院",
+      "丰乐路17、18、19、20、21、22、23号院",
+      "天明路52、54、56、58、60号院",
+      "生产路6、7、8、9号院",
+      "群英路8、10、12号院"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144737.shtm",
+    "publisher": "金水区南阳路第二小学",
+    "title": "2025年郑州金水区南阳路第二小学招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "丰乐路17、18、19、20、21、22、23号院;",
+   "notes": "页面未给四至，仅楼院号段清单。"
+  },
+  {
+   "name": "郑州市金水区黄河路第三小学",
+   "short_name": "黄河路第三小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "花园路以东\n经三路以西\n黄河路以北\n农业路以南",
+     "east": {
+      "name": "花园路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "经三路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "农业路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "黄河路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144739.shtm",
+    "publisher": "郑州市金水区黄河路第三小学",
+    "title": "2025年郑州市金水区黄河路第三小学招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "花园路以东 经三路以西 黄河路以北 农业路以南",
+   "notes": "四至分四行排版，原文无标点连接。"
+  },
+  {
+   "name": "郑州市金水区农业路小学",
+   "short_name": "农业路小学",
+   "campus": null,
+   "address": "农业路与丰乐路交叉口西南角",
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "辖区招生示意图",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144756.shtm",
+    "publisher": "郑州市金水区农业路小学",
+    "title": "2025年郑州市金水区农业路小学招生范围及入学报名指南",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "辖区招生示意图（页面仅附图）",
+   "notes": "仅图：辖区招生示意图；本地宝移动页未渲染图内文字，页面正文未公布文字四至。"
+  },
+  {
+   "name": "郑州市金水区纬五路第一小学普庆校区",
+   "short_name": "纬五路第一小学普庆校区",
+   "campus": "普庆校区",
+   "address": "学校北门（索凌路与王寨路交叉口东100米路南）",
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "庙李城中村改造项目安置区符合郑州市新生入学政策的庙李村民子女。由村委会统一登记并初审，学校审核资料报名。\n庙李城中村项目开发区符合郑州市新生入学政策的业主子女。由美盛置业统一登记初审（房屋未入住前，要求业主直系子女；房屋入住后，要求一手房且房户住一致），学校审核报名。\n北三环以北、索凌路以东、国基路以南、丰庆路以西合围区内，房产2022年8月31日前完成交易、房户住一致且符合金水区新生入学政策的适龄儿童，由学校审核资料报名。",
+     "east": {
+      "name": "索凌路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "丰庆路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "国基路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "北三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "庙李城中村改造项目安置区符合郑州市新生入学政策的庙李村民子女",
+      "庙李城中村项目开发区符合郑州市新生入学政策的业主子女"
+     ],
+     "extra": "开发区登记口径：房屋未入住前，要求业主直系子女；房屋入住后，要求一手房且房户住一致。合围区房产须2022年8月31日前完成交易、房户住一致且符合金水区新生入学政策；温馨提示：不符合以上房产交易时间的可到学校进行登记。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144757.shtm",
+    "publisher": "郑州市金水区纬五路第一小学普庆校区",
+    "title": "2025年郑州市金水区纬五路第一小学普庆校区招生范围及现场报名须知",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "北三环以北、索凌路以东、国基路以南、丰庆路以西合围区内",
+   "notes": "混合口径：前两条为城中村安置区/开发区村民与业主子女，第三条为四至合围区；四至与房产交易年限条件均照抄原文。"
+  },
+  {
+   "name": "郑州市金水区丰庆路小学",
+   "short_name": "丰庆路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "天悦城社区、北晨社区、安泰社区、瀚宇社区、水晶城社区、泰苑社区、中方园社区、丰庆佳苑社区、泰和社区、村民子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "天悦城社区",
+      "北晨社区",
+      "安泰社区",
+      "瀚宇社区",
+      "水晶城社区",
+      "泰苑社区",
+      "中方园社区",
+      "丰庆佳苑社区",
+      "泰和社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "23日上午：中方园社区、丰庆佳苑社区、泰和社区、村民子女",
+   "notes": "页面未给四至，仅社区清单；“村民子女”为原文单列类别。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "学校辖区各社区报名时间安排\n22日上午：天悦城社区、北晨社区\n22日下午：安泰社区、瀚宇社区、水晶城社区、泰苑社区\n23日上午：中方园社区、丰庆佳苑社区、泰和社区、村民子女\n23日下午：其他",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "天悦城社区",
+      "北晨社区",
+      "安泰社区",
+      "瀚宇社区",
+      "水晶城社区",
+      "泰苑社区",
+      "中方园社区",
+      "丰庆佳苑社区",
+      "泰和社区",
+      "村民子女"
+     ],
+     "extra": "23日下午为“其他”（未列明社区）；进城务工人员随迁子女8月22日—8月23日两天均可报名。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市金水区黄河路第二小学",
+   "short_name": "黄河路第二小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "8月22日上午:新同乐社区、体育局社区\n8月22日下午:晖达社区、同乐社区\n8月23日上午:北苑社区、丰乐社区\n8月23日下午:亨利社区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "新同乐社区",
+      "体育局社区",
+      "晖达社区",
+      "同乐社区",
+      "北苑社区",
+      "丰乐社区",
+      "亨利社区"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144761.shtm",
+    "publisher": "金水区黄河路第二小学",
+    "title": "2025郑州金水区黄河路第二小学招生范围及简章",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "8月23日下午:亨利社区",
+   "notes": "页面未给四至，仅社区清单。"
+  },
+  {
+   "name": "郑州市金水区文源小学",
+   "short_name": "文源小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "园田路以东；信息学院路以西；北环路以南；东风路以北",
+     "east": {
+      "name": "信息学院路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "园田路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "东风路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "北环路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "园田路以东，信息学院路以西，北环路以南，东风路以北。",
+   "notes": null,
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "园田路以东，信息学院路以西，北环路以南，东风路以北。",
+     "east": {
+      "name": "园田路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "信息学院路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "北环路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "东风路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市金水区沙口路小学",
+   "short_name": "沙口路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "北站路以东，南阳路以西，黄河路以南，金水路以北。",
+     "east": {
+      "name": "北站路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "南阳路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "黄河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金水路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144763.shtm",
+    "publisher": "沙口路小学",
+    "title": "2025年郑州市金水区沙口路小学招生范围新生入学报名须知",
+    "published": "2025-08-22",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "北站路以东，南阳路以西，黄河路以南，金水路以北。",
+   "notes": "另附招生辖区示意图（按中亨社区、金沙社区、石桥社区、市政社区、阳光社区、汉飞社区、西彩社区、福园社区分区）。"
+  },
+  {
+   "name": "郑州市金水区纬五路第一小学金湾校区",
+   "short_name": "纬五路第一小学金湾校区",
+   "campus": "金湾校区",
+   "address": "金水区渠东路55号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "北三环以北、渠东路以东、国基路以南、花园路以西合围区内",
+     "east": {
+      "name": "花园路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "渠东路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "北三环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "国基路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "北三环以北、渠东路以东、国基路以南、花园路以西合围区内",
+   "notes": null,
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "北三环以北、渠东路以东、国基路以南、花园路以西合围区内，房户住一致且符合金水区新生入学政策的适龄儿童，由学校审核资料报名。",
+     "east": {
+      "name": "渠东路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "花园路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "国基路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "北三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "房户住一致且符合金水区新生入学政策。"
+    }
+   ],
+   "year_2026": true,
+   "alias_names": [
+    "金水区纬五路一小金湾校区"
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "name": "郑州市金水区文化路第二小学",
+   "reason": "已打开本地宝单校页，页面仅公布报名条件/时间，未公布招生范围（四至或楼院清单）文字，亦未附示意图。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144736.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区纬五路第一小学大河校区",
+   "reason": "已打开本地宝单校页，页面仅公布报名条件/时间，未公布招生范围（四至或楼院清单）文字，亦未附示意图。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144760.shtm"
+   }
+  },
+  {
+   "name": "河南省实验小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文（疑为学校公众号图片或校内张贴）。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "河南省实验小学鑫苑校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州师范学院附属小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "黄河水利委员会黄河中学（小学部）",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "河南农业大学附属中学（小学部）",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州轻工业大学附属中学（小学部）",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区黄河路第一小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区文化路第一小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区文化路第一小学金桂校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区文化路第一小学翰林校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区文化路第一小学文渠校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区文化路第三小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区文化路第三小学长安校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区南阳路第三小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区纬五路第一小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区纬五路第一小学东岳校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区纬五路第一小学中州校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区纬五路第二小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区纬五路第二小学明鸿校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区经三路小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区优胜路小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区优胜路小学丰收校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区优胜路小学孟源校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区优胜路小学天伦校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区艺术小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区艺术小学金科校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区艺术小学宏康校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区农科路小学国基校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区农科路小学国泰校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区实验小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区实验小学科教园校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区金桥学校",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区金沙小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区柳林镇第八小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区凤凰双语小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区未来小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区思达外国语小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区四月天小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州龙门实验学校",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州龙门实验学校宏泰校区",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州丽水外国语学校",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市第七十五中学（小学部）",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区未来实验小学",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  },
+  {
+   "name": "郑州市金水区利智学校",
+   "reason": "2025年招生范围公示未在可索引的公开网页检索到原文。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144705.shtm"
+   }
+  }
+ ],
+ "coverage": {
+  "public_primary_total": 68,
+  "with_text": 17,
+  "four_side_full": 8,
+  "image_only": 5,
+  "note": "名册依据《2025年金水区(辖区)公办小学招生计划》共68个招生单位（含分校区、附设小学部；大河报口径为“其余67所招收6周岁2个月”，计划PDF列68行、合计460班，两处口径存在1所差异）。本次仅采集到本地宝转载的22个招生单位公示：17个有文字范围（8个四至齐全、8个楼院/社区清单、1个混合口径），5个仅示意图；另有2所单校页已打开但页面未公布范围文字，其余44所2025公示未在可索引公开网页检索到，疑为学校微信公众号图片或校内张贴，未据相邻描述推测四至。"
+ },
+ "unresolved_names": []
+}

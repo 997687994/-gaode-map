@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>郑州学区地图 · 原型</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#eef1f5;color:#1f2937;overflow:hidden}
+  .app{display:flex;flex-direction:column;height:100vh}
+
+  /* ---------- 顶栏 ---------- */
+  .topbar{height:56px;background:#fff;border-bottom:1px solid #e3e8ef;display:flex;align-items:center;padding:0 16px;gap:16px;flex-shrink:0}
+  .logo{font-size:16px;font-weight:700;letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+  .logo i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#1E6FFF,#7B4DFF);display:inline-block}
+  .city{display:flex;align-items:center;gap:6px;font-size:13px;border:1px solid #d7dee8;border-radius:15px;padding:5px 12px;color:#374151}
+  .city b{font-weight:600}
+  .btn-amap{font-size:12px;color:#1E6FFF;border:1px solid #c9dcff;background:#f2f7ff;border-radius:14px;padding:5px 11px}
+  .grow{flex:1}
+  .status{display:flex;gap:14px;font-size:12px;color:#6b7280}
+  .status span{display:flex;align-items:center;gap:5px}
+  .dot{width:7px;height:7px;border-radius:50%;background:#17A34A}
+  .dot.off{background:#d1d5db}
+  .btn-ai{background:#111827;color:#fff;font-size:13px;border:none;border-radius:8px;padding:8px 14px;font-weight:600}
+
+  /* ---------- 主体 ---------- */
+  .body{flex:1;display:flex;min-height:0}
+
+  /* 左栏 */
+  .left{width:352px;background:#fff;border-right:1px solid #e3e8ef;display:flex;flex-direction:column;flex-shrink:0}
+  .pad{padding:14px 16px}
+  .searchbox{display:flex;gap:8px}
+  .searchbox input{flex:1;height:36px;border:1px solid #d7dee8;border-radius:8px;padding:0 10px;font-size:13px;color:#374151;background:#fafbfc}
+  .addbtn{height:36px;min-width:76px;border-radius:8px;background:#1E6FFF;color:#fff;border:none;font-size:13px;font-weight:600}
+
+  .chips{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+  .chip{display:flex;align-items:center;gap:8px;background:#f4f6f9;border:1px solid #e3e8ef;border-radius:8px;padding:8px 10px;font-size:13px}
+  .chip .lv{width:16px;height:16px;border-radius:4px;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;font-weight:700}
+  .lv-p{background:#1E6FFF}.lv-j{background:#7B4DFF}
+  .chip .name{flex:1;font-weight:600}
+  .chip .r{font-size:12px;color:#6b7280;background:#fff;border:1px solid #e3e8ef;border-radius:5px;padding:2px 7px}
+  .chip .x{color:#9ca3af;font-size:14px}
+
+  .label{font-size:12px;color:#6b7280;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:center}
+  .label b{color:#374151;font-size:12px;font-weight:600}
+  .seg{display:flex;gap:8px}
+  .seg div{flex:1;text-align:center;font-size:12px;padding:7px 0;border:1px solid #d7dee8;border-radius:7px;color:#4b5563;background:#fff}
+  .seg div.on{background:#eef4ff;border-color:#1E6FFF;color:#1E6FFF;font-weight:700}
+  .checks{display:flex;gap:18px;font-size:13px;color:#374151}
+  .checks label{display:flex;align-items:center;gap:6px}
+  .box{width:15px;height:15px;border-radius:4px;background:#1E6FFF;color:#fff;font-size:11px;display:flex;align-items:center;justify-content:center}
+  .box.p{background:#7B4DFF}
+
+  .switchrow{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid #f0f2f5}
+  .switchrow p{font-size:13px;font-weight:600}
+  .switchrow small{display:block;font-size:11px;color:#9ca3af;font-weight:400;margin-top:3px}
+  .sw{width:40px;height:22px;border-radius:11px;background:#d1d5db;position:relative;flex-shrink:0}
+  .sw.on{background:#1E6FFF}
+  .sw::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+  .sw.on::after{left:20px}
+
+  .stats{display:flex;gap:10px;margin-top:14px}
+  .stat{flex:1;background:#f7f9fc;border:1px solid #eef1f5;border-radius:8px;padding:9px 10px}
+  .stat b{font-size:18px;display:block;line-height:1.2}
+  .stat span{font-size:11px;color:#9ca3af}
+  .stat.hit b{color:#17A34A}
+
+  .hitlist{margin-top:12px;overflow:auto;flex:1}
+  .hitcard{border:1px solid #e3e8ef;border-radius:9px;padding:10px 11px;margin-bottom:9px;background:#fff}
+  .hitcard.first{border-color:#17A34A;background:#f6fdf8;box-shadow:0 1px 4px rgba(23,163,74,.10)}
+  .hitcard h4{font-size:13px;display:flex;align-items:center;gap:7px}
+  .badge{font-size:10px;padding:1px 6px;border-radius:4px;background:#e8f6ed;color:#17A34A;font-weight:600}
+  .badge.ex{background:#fff4e5;color:#d97706}
+  .dists{display:flex;gap:12px;margin-top:7px;font-size:11px;color:#6b7280}
+  .dists b{color:#111827;font-size:12px}
+  .dists .p{color:#1E6FFF}.dists .j{color:#7B4DFF}
+
+  /* 地图 */
+  .map{flex:1;position:relative;background:#e8eef4;overflow:hidden}
+  .map svg{position:absolute;inset:0;width:100%;height:100%}
+  .legend{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);border-radius:9px;padding:10px 12px;font-size:12px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;gap:14px}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+  .zoombox{position:absolute;right:14px;bottom:14px;background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:15px;color:#4b5563;width:32px;text-align:center;line-height:32px}
+  .zoombox div+div{border-top:1px solid #eef1f5}
+  .mk{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:5px;font-size:11px;white-space:nowrap}
+  .mk .pt{width:20px;height:20px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700}
+  .mk .txt{background:rgba(255,255,255,.9);border-radius:4px;padding:1px 5px;color:#374151;font-size:10px}
+  .mk.dim{opacity:.32}
+  .mk.hit .pt{box-shadow:0 0 0 6px rgba(23,163,74,.18),0 1px 4px rgba(0,0,0,.25)}
+  .mk.sel .pt{box-shadow:0 0 0 7px rgba(30,111,255,.20)}
+
+  /* 右栏 名单 */
+  .right{width:336px;background:#fff;border-left:1px solid #e3e8ef;display:flex;flex-direction:column;flex-shrink:0}
+  .tabs{display:flex;border-bottom:1px solid #e3e8ef}
+  .tabs div{flex:1;text-align:center;font-size:13px;padding:12px 0;color:#6b7280;font-weight:600}
+  .tabs div.on{color:#111827;box-shadow:inset 0 -2px 0 #111827}
+  .rankhead{padding:10px 15px;background:#fafbfc;border-bottom:1px solid #eef1f5}
+  .rankhead h3{font-size:13px}
+  .rankhead p{font-size:11px;color:#9ca3af;margin-top:3px;line-height:1.5}
+  .rankhead .warn{color:#d97706}
+  .ranklist{overflow:auto;flex:1;padding:6px 0}
+  .ritem{display:flex;align-items:center;gap:9px;padding:8px 15px;font-size:13px}
+  .ritem:hover{background:#f7f9fc}
+  .ritem .no{width:19px;height:19px;border-radius:5px;background:#f0f2f5;color:#6b7280;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+  .ritem .no.top{background:#111827;color:#fff}
+  .ritem .nm{flex:1;color:#1f2937}
+  .ritem .ds{font-size:11px;color:#9ca3af}
+  .ritem.pending .nm{color:#9ca3af}
+  .tag{font-size:10px;border-radius:4px;padding:1px 5px;font-weight:600}
+  .tag.w{background:#fef3c7;color:#b45309}
+  .tag.ok{background:#e8f6ed;color:#17A34A}
+
+  /* 底栏 */
+  .foot{height:30px;background:#fff;border-top:1px solid #e3e8ef;display:flex;align-items:center;padding:0 16px;font-size:11px;color:#9ca3af;gap:10px;flex-shrink:0}
+  .foot b{color:#d97706;font-weight:600}
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="logo"><i></i>郑州学区地图</div>
+    <div class="city">城市 <b>郑州</b> ▾</div>
+    <div class="btn-amap">高德查看</div>
+    <div class="grow"></div>
+    <div class="status">
+      <span><i class="dot"></i>地图就绪</span>
+      <span><i class="dot"></i>检索就绪</span>
+      <span><i class="dot"></i>AI 就绪</span>
+    </div>
+    <button class="btn-ai">AI 研判</button>
+  </div>
+
+  <div class="body">
+    <!-- 左：条件 -->
+    <div class="left">
+      <div class="pad">
+        <div class="searchbox">
+          <input value="输入校名，如：外国语小学">
+          <button class="addbtn">＋条件</button>
+        </div>
+
+        <div class="chips">
+          <div class="chip"><span class="lv lv-p">小</span><span class="name">金水区外国语小学</span><span class="r">2000m</span><span class="x">✕</span></div>
+          <div class="chip"><span class="lv lv-j">初</span><span class="name">郑州市第四初级中学</span><span class="r">2000m</span><span class="x">✕</span></div>
+        </div>
+
+        <div class="label"><b>学段</b></div>
+        <div class="checks">
+          <label><span class="box">✓</span>小学</label>
+          <label><span class="box p">✓</span>初中</label>
+          <label style="color:#9ca3af"><span class="box" style="background:#e5e7eb"></span>高中</label>
+        </div>
+
+        <div class="label"><b>距离</b><span>默认 2 公里</span></div>
+        <div class="seg">
+          <div>500m</div><div>1km</div><div class="on">2km</div><div>3km</div>
+        </div>
+
+        <div style="margin-top:16px">
+          <div class="switchrow">
+            <div><p>双校附近</p><small>须同时靠近 ≥1 所小学 和 ≥1 所初中</small></div>
+            <div class="sw on"></div>
+          </div>
+          <div class="switchrow" style="border-bottom:none">
+            <div><p>有线索</p><small>须有该年度划片/关联资料才算命中</small></div>
+            <div class="sw on"></div>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat hit"><b>2</b><span>命中小区</span></div>
+          <div class="stat"><b>36</b><span>参与计算</span></div>
+          <div class="stat"><b>13</b><span>待核</span></div>
+        </div>
+
+        <div class="hitlist">
+          <div class="hitcard first">
+            <h4>海滩街127号院 <span class="badge">双校命中</span></h4>
+            <div class="dists">
+              <span class="p">小学 <b>284</b> 米</span>
+              <span class="j">初中 <b>1670</b> 米</span>
+              <span>2025 划片</span>
+            </div>
+          </div>
+          <div class="hitcard">
+            <h4>岗杜北街6号 <span class="badge">双校命中</span></h4>
+            <div class="dists">
+              <span class="p">小学 <b>687</b> 米</span>
+              <span class="j">初中 <b>1287</b> 米</span>
+              <span>2025 划片</span>
+            </div>
+          </div>
+          <div class="hitcard">
+            <h4>南阳路38号（太极公馆） <span class="badge ex">楼号例外</span></h4>
+            <div class="dists">
+              <span class="p">小学 <b>408</b> 米</span>
+              <span class="j">初中 <b>2356</b> 米</span>
+              <span style="color:#d97706">仅部分楼在片</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 中：地图 -->
+    <div class="map">
+      <svg viewBox="0 0 760 800" preserveAspectRatio="xMidYMid slice">
+        <rect width="760" height="800" fill="#e9eff5"/>
+        <!-- 街区 -->
+        <g fill="#f4f7fa" stroke="#dfe6ee" stroke-width="1">
+          <rect x="40" y="60" width="150" height="120"/><rect x="210" y="60" width="130" height="120"/>
+          <rect x="360" y="60" width="170" height="120"/><rect x="550" y="60" width="170" height="120"/>
+          <rect x="40" y="210" width="150" height="150"/><rect x="210" y="210" width="130" height="150"/>
+          <rect x="360" y="210" width="170" height="150"/><rect x="550" y="210" width="170" height="150"/>
+          <rect x="40" y="390" width="150" height="140"/><rect x="210" y="390" width="130" height="140"/>
+          <rect x="360" y="390" width="170" height="140"/><rect x="550" y="390" width="170" height="140"/>
+          <rect x="40" y="560" width="150" height="160"/><rect x="210" y="560" width="130" height="160"/>
+          <rect x="360" y="560" width="170" height="160"/><rect x="550" y="560" width="170" height="160"/>
+        </g>
+        <!-- 主干道 -->
+        <g stroke="#fff" stroke-width="13" stroke-linecap="round">
+          <line x1="0" y1="195" x2="760" y2="195"/><line x1="0" y1="375" x2="760" y2="375"/>
+          <line x1="0" y1="545" x2="760" y2="545"/>
+          <line x1="196" y1="0" x2="196" y2="800"/><line x1="345" y1="0" x2="345" y2="800"/>
+          <line x1="538" y1="0" x2="538" y2="800"/>
+        </g>
+        <g stroke="#e8edf3" stroke-width="5">
+          <line x1="0" y1="285" x2="760" y2="285"/><line x1="0" y1="462" x2="760" y2="462"/>
+          <line x1="115" y1="0" x2="115" y2="800"/><line x1="440" y1="0" x2="440" y2="800"/>
+          <line x1="645" y1="0" x2="645" y2="800"/>
+        </g>
+        <!-- 河道 -->
+        <path d="M0,690 C140,660 250,720 380,690 C500,662 620,706 760,676" fill="none" stroke="#cfe3f5" stroke-width="22"/>
+        <!-- 公园 -->
+        <rect x="380" y="400" width="120" height="110" rx="6" fill="#dff0e2"/>
+        <!-- 道路名 -->
+        <g fill="#9aa7b6" font-size="9" font-family="Microsoft YaHei">
+          <text x="22" y="190">黄河路</text><text x="22" y="370">金水路</text><text x="22" y="540">陇海路</text>
+          <text x="200" y="792">南阳路</text><text x="350" y="792">花园路</text><text x="543" y="792">中州大道</text>
+        </g>
+      </svg>
+
+      <!-- 小学（蓝） -->
+      <div class="mk sel" style="left:47%;top:36%"><span class="pt" style="background:#1E6FFF">小</span><span class="txt">金水区外国语小学</span></div>
+      <div class="mk" style="left:26%;top:60%"><span class="pt" style="background:#1E6FFF">小</span><span class="txt">沙口路小学</span></div>
+      <div class="mk" style="left:70%;top:22%"><span class="pt" style="background:#1E6FFF">小</span><span class="txt">农科路小学</span></div>
+      <!-- 初中（紫） -->
+      <div class="mk sel" style="left:62%;top:52%"><span class="pt" style="background:#7B4DFF">初</span><span class="txt">第四初级中学</span></div>
+      <div class="mk" style="left:35%;top:71%"><span class="pt" style="background:#7B4DFF">初</span><span class="txt">省实验中学</span></div>
+      <!-- 住宅（绿） -->
+      <div class="mk hit" style="left:41%;top:44%"><span class="pt" style="background:#17A34A;width:15px;height:15px"></span><span class="txt">海滩街127号院</span></div>
+      <div class="mk hit" style="left:55%;top:45%"><span class="pt" style="background:#17A34A;width:15px;height:15px"></span><span class="txt">岗杜北街6号</span></div>
+      <div class="mk" style="left:33%;top:40%;opacity:.85"><span class="pt" style="background:#17A34A;width:13px;height:13px"></span></div>
+      <div class="mk" style="left:44%;top:53%;opacity:.85"><span class="pt" style="background:#17A34A;width:13px;height:13px"></span></div>
+      <div class="mk dim" style="left:59%;top:38%"><span class="pt" style="background:#17A34A;width:13px;height:13px"></span></div>
+      <div class="mk dim" style="left:66%;top:60%"><span class="pt" style="background:#17A34A;width:13px;height:13px"></span></div>
+      <div class="mk dim" style="left:30%;top:29%"><span class="pt" style="background:#17A34A;width:13px;height:13px"></span></div>
+      <div class="mk dim" style="left:72%;top:44%"><span class="pt" style="background:#17A34A;width:13px;height:13px"></span></div>
+
+      <div class="legend">
+        <span><i style="background:#1E6FFF"></i>小学</span>
+        <span><i style="background:#7B4DFF"></i>初中</span>
+        <span><i style="background:#17A34A"></i>住宅</span>
+        <span style="color:#9ca3af">虚线点＝未命中/待核</span>
+      </div>
+      <div class="zoombox"><div>＋</div><div>－</div></div>
+    </div>
+
+    <!-- 右：名单 -->
+    <div class="right">
+      <div class="tabs"><div class="on">小学榜 10</div><div>初中榜 10</div></div>
+      <div class="rankhead">
+        <h3>2024年河南郑州重点小学排名</h3>
+        <p>年份 <b>2024</b> · 来源 <span style="color:#1E6FFF">无忧考网</span></p>
+        <p class="warn">民间榜单，非官方排名，仅供参考</p>
+      </div>
+      <div class="ranklist">
+        <div class="ritem"><span class="no top">1</span><span class="nm">河南省实验小学</span><span class="ds">金水区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem"><span class="no top">2</span><span class="nm">文化路一小</span><span class="ds">金水区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem pending"><span class="no">3</span><span class="nm">纬五路一小</span><span class="ds">金水区</span><span class="tag w">待核</span></div>
+        <div class="ritem"><span class="no">4</span><span class="nm">伊河路小学</span><span class="ds">中原区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem"><span class="no">5</span><span class="nm">互助路小学</span><span class="ds">中原区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem pending"><span class="no">6</span><span class="nm">伏牛路小学</span><span class="ds">中原区</span><span class="tag w">待核</span></div>
+        <div class="ritem"><span class="no">7</span><span class="nm">建设路第二小学</span><span class="ds">中原区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem"><span class="no">8</span><span class="nm">聚源路小学</span><span class="ds">郑东新区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem"><span class="no">9</span><span class="nm">优胜路小学</span><span class="ds">金水区</span><span class="tag ok">已定位</span></div>
+        <div class="ritem"><span class="no">10</span><span class="nm">农科路小学</span><span class="ds">金水区</span><span class="tag ok">已定位</span></div>
+      </div>
+      <div style="border-top:1px solid #eef1f5;padding:9px 15px;font-size:11px;color:#9ca3af">
+        点任一条目 → 作为条件加入左侧搜索
+      </div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <b>数据仅供参考</b>
+    <span>划片为该年度学校公示内容，不构成入学承诺；住宅点位不代表在售房源</span>
+    <span class="grow"></span>
+    <span>v1.0 原型</span>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,1832 @@
+{
+ "district": "惠济区",
+ "adcode": "410108",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑州市惠济区实验小学",
+   "short_name": "实验小学",
+   "campus": null,
+   "address": "惠济区开元路87号（北门）",
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.弓庄社区常住户口居民子女：弓庄新社区（原波尔多小镇）、弓庄新城一号院、二号院、三号院、五号院、六号院；2.银通社区常住户口居民子女：天地湾一期、二期、三期（禧苑、晴苑、佳苑）、中原桂冠；3.乐飞街社区常住户口居民子女：正弘澜庭叙B区、正弘澜庭叙D区、正弘府；4.腾飞社区：正弘澜庭叙A区、正弘澜庭叙E区、盈家水岸、豫泰公寓；5.河畔社区常住户口居民子女：甲六院小区、尚悦居小区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "弓庄社区",
+      "弓庄新社区",
+      "弓庄新城一号院",
+      "二号院",
+      "三号院",
+      "五号院",
+      "六号院",
+      "银通社区",
+      "天地湾一期",
+      "禧苑",
+      "晴苑",
+      "佳苑",
+      "乐飞街社区",
+      "正弘澜庭叙B区",
+      "正弘澜庭叙D区",
+      "正弘府",
+      "腾飞社区",
+      "正弘澜庭叙A区",
+      "正弘澜庭叙E区",
+      "豫泰公寓",
+      "河畔社区",
+      "甲六院小区",
+      "尚悦居小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "1.毛庄村户籍生 2.金河社区常住户口居民子女：民安北郡一期、二期、鸣翠苑、房管局家属院",
+   "notes": "页面未给四至，仅村/社区小区清单；腾讯汇总页同句转引。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.毛庄村户籍生\n2.金河社区常住户口居民子女：民安北郡一期、二期、鸣翠苑、房管局家属院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "毛庄村户籍生",
+      "金河社区常住户口居民子女：民安北郡一期、二期、鸣翠苑、房管局家属院"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州师范学院第二附属小学",
+   "short_name": "师院第二附属小学",
+   "campus": null,
+   "address": "惠济区迎宾路街道核桃街",
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.杨庄村户籍生；2.龙源街社区常住户口居民子女:麟起城；3.惠弘园、惠弘新园小区常住户口居民子女；4.英才社区常住户口居民子女:学府御园、天地湾四期(祥苑)、保利海上五月花；5.田园社区常住户口居民子女:黄河美邸、新青年",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "杨庄村",
+      "龙源街社区",
+      "麟起城",
+      "惠弘园",
+      "惠弘新园小区",
+      "英才社区",
+      "学府御园",
+      "天地湾四期",
+      "祥苑",
+      "田园社区",
+      "黄河美邸"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "4.英才社区常住户口居民子女:黄河美邸、新青年、学府御园、天地湾四期(祥苑)、保利海上五月花。",
+   "notes": "图片表格内别名：惠济区文化路小学（郑州师范学院第二附属小学）；页面未给四至，仅村/社区小区清单。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.杨庄村户籍生。\n2.龙源街社区常住户口居民子女:麟起城。\n3.惠弘园、惠弘新园小区常住户口居民子女。\n4.英才社区常住户口居民子女:黄河美邸、新青年、学府御园、天地湾四期(祥苑)、保利海上五月花。\n5.以上社区(村)符合条件的进城务工人员随迁子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "杨庄村户籍生",
+      "龙源街社区常住户口居民子女:麟起城",
+      "惠弘园、惠弘新园小区常住户口居民子女",
+      "英才社区常住户口居民子女:黄河美邸、新青年、学府御园、天地湾四期(祥苑)、保利海上五月花",
+      "以上社区(村)符合条件的进城务工人员随迁子女"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区毓秀路实验小学",
+   "short_name": "毓秀路实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.岭军峪村户籍生；2.正商河峪洲绿境花园一号院、二号院户住一致的常住户口居民子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "岭军峪村",
+      "正商河峪洲绿境花园一号院"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "2.正商河峪洲绿境花园一号院、二号院户住一致的常住户口居民子女。",
+   "notes": "页面未给四至，仅村/小区清单；第2条要求户住一致。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.岭军峪村户籍生。\n2.正商河峪洲绿境花园一号院、二号院户住一致的常住户口居民子女。\n3.以上社区(村)符合条件的进城务工人员随迁子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "岭军峪村户籍生",
+      "正商河峪洲绿境花园一号院、二号院户住一致的常住户口居民子女",
+      "以上社区(村)符合条件的进城务工人员随迁子女"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区绿荫路小学",
+   "short_name": "绿荫路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.岗李村、前刘村户籍生；2.天河社区常住户口居民子女：怡丰森林湖、碧桂园天澜；3.运河社区常住户口居民子女：和昌林与城一号院、二号院、三号院、五号院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "岗李村",
+      "前刘村",
+      "天河社区",
+      "碧桂园天澜",
+      "运河社区",
+      "和昌林与城一号院",
+      "二号院",
+      "三号院",
+      "五号院"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "3.运河社区常住户口居民子女：和昌林与城一号院、二号院、三号院、五号院。",
+   "notes": "图片表格内别名：惠济区实验小学绿荫校区；页面未给四至，仅村/社区小区清单。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.岗李村、前刘村户籍生；\n2.天河社区常住户口居民子女：怡丰森林湖、碧桂园天澜；\n3.运河社区常住户口居民子女：和昌林与城一号院、二号院、三号院、五号院。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "岗李村、前刘村户籍生",
+      "天河社区常住户口居民子女：怡丰森林湖、碧桂园天澜",
+      "运河社区常住户口居民子女：和昌林与城一号院、二号院、三号院、五号院"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区金山路小学",
+   "short_name": "金山路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "文运社区常住户口居民子女：万科天伦紫台一期、二期、三期",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "文运社区",
+      "万科天伦紫台一期"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "文运社区常住户口居民子女：万科天伦紫台一期、二期、三期。",
+   "notes": "页面未给四至，仅社区小区清单。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "文运社区常住户口居民子女：万科天伦紫台一期、二期、三期。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "文运社区常住户口居民子女：万科天伦紫台一期、二期、三期"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区国基路小学",
+   "short_name": "国基路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "江山社区常住户口居民子女：万科民安璞樾苑",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "江山社区常住户口居民子女：万科民安璞樾苑"
+     ],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://new.qq.com/rain/a/20250821A03BZQ00",
+    "publisher": "郑州本地宝",
+    "title": "最新!郑州2025年小学划片范围来了!(持续更新)",
+    "published": "2025-08-21",
+    "kind": "media"
+   },
+   "evidence_quote": "江山社区常住户口居民子女：万科民安璞樾苑",
+   "notes": "页面未给四至，仅社区小区清单。"
+  },
+  {
+   "name": "郑州市惠济区开元路小学",
+   "short_name": "开元路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.木马村户籍生；2.龙源街社区常住户口居民子女：牧业经济学院家属院；3.月湖社区常住户口居民子女：碧源月湖和园、奕园、桂园、荣园；4.文创社区常住户口居民子女：碧源月湖景园、绿城银水湾；5.木马嘉苑小区常住户口居民子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "木马村",
+      "龙源街社区",
+      "牧业经济学院家属院",
+      "月湖社区",
+      "碧源月湖和园",
+      "奕园",
+      "桂园",
+      "荣园",
+      "文创社区",
+      "碧源月湖景园",
+      "绿城银水湾",
+      "木马嘉苑小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "2.龙源街社区常住户口居民子女：绿城银水湾、牧业经济学院家属院；",
+   "notes": "页面未给四至，仅村/社区小区清单。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.木马村户籍生；\n2.龙源街社区常住户口居民子女：绿城银水湾、牧业经济学院家属院；\n3.月湖社区常住户口居民子女：碧源月湖；\n4.木马嘉苑小区常住户口居民子女；\n5.以上社区（村）符合条件的进城务工人员随迁子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "木马村户籍生",
+      "龙源街社区常住户口居民子女：绿城银水湾、牧业经济学院家属院",
+      "月湖社区常住户口居民子女：碧源月湖",
+      "木马嘉苑小区常住户口居民子女",
+      "以上社区（村）符合条件的进城务工人员随迁子女"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区银山路小学",
+   "short_name": "银山路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.东赵村、常庄村、李西河村户籍生；2.东赵小区、天和人家常住户口居民子女；3.文运社区常住户口居民子女：中海湖滨世家悠然苑、怡然苑",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "东赵村",
+      "常庄村",
+      "李西河村",
+      "东赵小区",
+      "文运社区",
+      "中海湖滨世家悠然苑",
+      "怡然苑"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "3.文运社区常住户口居民子女：中海湖滨世家悠然苑、怡然苑；",
+   "notes": "页面未给四至，仅村/社区小区清单。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.东赵村、常庄村、李西河村户籍生；\n2.东赵小区、天和人家常住户口居民子女；\n3.文运社区常住户口居民子女：中海湖滨世家悠然苑、怡然苑；\n4.银山路小学报名点、金山路小学报名点范围内符合条件的进城务工人员随迁子女。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "东赵村、常庄村、李西河村户籍生",
+      "东赵小区、天和人家常住户口居民子女",
+      "文运社区常住户口居民子女：中海湖滨世家悠然苑、怡然苑",
+      "银山路小学报名点、金山路小学报名点范围内符合条件的进城务工人员随迁子女"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区薛岗小学",
+   "short_name": "薛岗小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.薛岗村户籍生；2.荣苑社区常住户口居民子女：珠江荣景、桂花苑、启盛华庭、裕华会园；3.瑞苑社区常住户口居民子女：黎阳花园、裕园小区、亿豪山水人家",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "薛岗村",
+      "荣苑社区",
+      "桂花苑",
+      "启盛华庭",
+      "裕华会园",
+      "瑞苑社区",
+      "黎阳花园",
+      "裕园小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "2.荣苑社区常住户口居民子女：珠江荣景、桂花苑、启盛华庭、裕华会园；瑞苑社区常住户口居民子女：裕园小区、黎阳花园、亿豪山水人家。",
+   "notes": "页面未给四至，仅村/社区小区清单；通道分号安排照抄原文。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.薛岗村户籍生；\n2.荣苑社区常住户口居民子女：珠江荣景、桂花苑、启盛华庭、裕华会园；瑞苑社区常住户口居民子女：裕园小区、黎阳花园、亿豪山水人家。以上两类情况请从学校西侧通道领取绿色号码。\n3.薛岗小学报名点、锦艺实验小学报名点、杜庄小学报名点范围内符合条件的进城务工人员随迁子女。本类情况请从学校东侧通道领取白色号码。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "薛岗村户籍生",
+      "荣苑社区常住户口居民子女：珠江荣景、桂花苑、启盛华庭、裕华会园；瑞苑社区常住户口居民子女：裕园小区、黎阳花园、亿豪山水人家",
+      "薛岗小学报名点、锦艺实验小学报名点、杜庄小学报名点范围内符合条件的进城务工人员随迁子女"
+     ],
+     "extra": "荣苑、瑞苑两类从学校西侧通道领取绿色号码；随迁子女类从学校东侧通道领取白色号码。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区绿源实验小学",
+   "short_name": "绿源实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.绿源社区常住户口居民子女：正商玉兰谷",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "绿源社区",
+      "正商玉兰谷"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "1.绿源社区常住户口居民子女：正商玉兰谷",
+   "notes": "页面未给四至，仅社区/村清单。",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.绿源社区常住户口居民子女：正商玉兰谷\n2.以上社区(村)符合条件的进城务工人员随迁子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "绿源社区常住户口居民子女：正商玉兰谷",
+      "以上社区(村)符合条件的进城务工人员随迁子女"
+     ],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区东风路小学",
+   "short_name": "东风路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.兴隆铺村户籍生；2.兴隆社区常住户口居民子女：谦祥兴隆城、兴隆花园（兴隆铺路9号）、中储粮家属院（粮仓路1号院）、兴隆铺路6号、兴隆铺路8号、中储花园（兴隆铺路4号）；3.祥润社区常住户口居民子女：和昌花漾里（卫材厂）；4.兴南社区常住户口居民子女：昌建誉峰",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "兴隆铺村",
+      "兴隆社区",
+      "谦祥兴隆城",
+      "兴隆花园",
+      "中储粮家属院",
+      "兴隆铺路6号",
+      "兴隆铺路8号",
+      "中储花园（兴隆铺路4号",
+      "兴隆铺路9号",
+      "粮仓路1号院",
+      "祥润社区",
+      "和昌花漾里（卫材厂",
+      "兴南社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区兴隆铺路小学",
+   "short_name": "兴隆铺路小学",
+   "campus": "兴隆校区",
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "图片表格内括号标注：惠济区东风路小学兴隆校区。 仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区实验小学纪元校区",
+   "short_name": "实验小学纪元校区",
+   "campus": "纪元校区",
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.金光社区常住户口居民子女：民安北郡三期、民安云城；2.开元社区常住户口居民子女：天伦庄园；3.金河社区常住户口居民子女：万科雲河锦上",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "金光社区",
+      "民安北郡三期",
+      "民安云城",
+      "开元社区",
+      "天伦庄园",
+      "金河社区",
+      "万科雲河锦上"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区英才街小学",
+   "short_name": "英才街小学",
+   "campus": "英才校区",
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.固城村户籍生；2.金杯社区常住户口居民子女：融创珑府一期、二期；3.祥苑社区常住户口居民子女：旭辉一江云著",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "固城村",
+      "金杯社区",
+      "融创珑府一期",
+      "祥苑社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "图片表格内括号标注：惠济区实验小学英才校区。 仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区杜庄小学",
+   "short_name": "杜庄小学",
+   "campus": "上元校区",
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "图片表格内括号标注：惠济区实验小学上元校区。 仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州四中实验学校",
+   "short_name": "四中实验学校",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.弓庄村、王岗村户籍生；2.迎宾社区常住户口居民子女:大河龙城一期二期、颐河原筑、华庭溪谷、千鹿山、花园口镇教师家属院；3.桂圆社区常住户口居民子女:迎宾路3号、水境怡园、香山公寓、德金假日御园、兰亭山庄、迎宾路办事处家属院、联通花园、永威迎宾府；4.腾飞社区常住户口居民子女:如意花园",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "弓庄村",
+      "王岗村",
+      "迎宾社区",
+      "大河龙城一期二期",
+      "华庭溪谷",
+      "桂圆社区",
+      "迎宾路3号",
+      "水境怡园",
+      "香山公寓",
+      "德金假日御园",
+      "兰亭山庄",
+      "联通花园",
+      "永威迎宾府",
+      "腾飞社区",
+      "如意花园"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区迎宾路小学",
+   "short_name": "迎宾路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "图片表格内括号标注：郑州四中实验学校小学部。 仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州四中实验学校祥云学校",
+   "short_name": "四中实验祥云学校",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.京水村、大庙村、祥云寺村户籍生",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "京水村",
+      "大庙村",
+      "祥云寺村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区艺术小学",
+   "short_name": "艺术小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.刘寨村、小杜庄村户籍生；2.清华园社区常住户口居民子女：清华园小区；3.祥润社区常住户口居民子女：169号附4号院磷肥厂、金桥美丽苑、中华园、晨光花园(嘎达梅林)、南阳路168号院7号楼情景博士园、祥和花园、商丘二建；4.兴南社区：(；5.裕华社区常住户口子女：裕华文汇、裕华文清、农机公司家属院、升龙汇金小区；6.弘润社区常住户口居民子女：台隆合园、教委西院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [
+      "昌建誉峰)常住户口子女"
+     ],
+     "units": [
+      "刘寨村",
+      "小杜庄村",
+      "清华园社区",
+      "清华园小区",
+      "祥润社区",
+      "169号附4号院磷肥厂",
+      "金桥美丽苑",
+      "中华园",
+      "晨光花园",
+      "南阳路168号院7号楼情景博士园",
+      "祥和花园",
+      "兴南社区",
+      "裕华社区",
+      "农机公司家属院",
+      "升龙汇金小区",
+      "弘润社区",
+      "台隆合园"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区长兴路实验小学",
+   "short_name": "长兴路实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.老鸦陈村户籍生；2.省体社区常住户口居民子女：新希望澳园、冠军花园、裕华美欣、郡城雅舍、北城花园、招商时代锦宸、天宸；3.常青社区常住户口居民子女：水景雅苑、常青苑、惠济一中家属院、三全食品有限公司家属院、林州九建家属院、盛煌五环村、老鸦陈乡家属院、洒水车队家属院、区质监局家属院、金桂苑、省水产研究所家属院、粮所家属院、郑大四附院家属院；4.长兴社区常住户口居民子女：裕华第九城市、惠济区医院家属院、裕华美晨、圣鼎柠檬郡、裕华广场、丰乐奥体公馆一期二期、恒大家属院、绿城苑、农机配件家属院；5.银河社区常住户口居民子女：美之上、省七建公司小区、泰力小区、宏达小区、金蓝湾、中森福娃、协和制药厂家属院；6.宏达社区常住户口居民子女：城市北岸、华联公司家属院、天和人家、省职介中心家属院、四方牧业、丹尼斯家属院、国金花园、郑百文花园（北院）、华彩名居（逸品澜香）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "老鸦陈村",
+      "省体社区",
+      "新希望澳园",
+      "冠军花园",
+      "郡城雅舍",
+      "北城花园",
+      "招商时代锦宸",
+      "常青社区",
+      "水景雅苑",
+      "常青苑",
+      "惠济一中家属院",
+      "三全食品有限公司家属院",
+      "林州九建家属院",
+      "盛煌五环村",
+      "老鸦陈乡家属院",
+      "洒水车队家属院",
+      "区质监局家属院",
+      "金桂苑",
+      "省水产研究所家属院",
+      "粮所家属院",
+      "郑大四附院家属院",
+      "长兴社区",
+      "裕华第九城市",
+      "惠济区医院家属院",
+      "圣鼎柠檬郡",
+      "恒大家属院",
+      "绿城苑",
+      "农机配件家属院",
+      "银河社区",
+      "省七建公司小区",
+      "泰力小区",
+      "宏达小区",
+      "金蓝湾",
+      "协和制药厂家属院",
+      "宏达社区",
+      "城市北岸",
+      "华联公司家属院",
+      "省职介中心家属院",
+      "丹尼斯家属院",
+      "国金花园",
+      "郑百文花园",
+      "华彩名居（逸品澜香"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区江山路第一小学",
+   "short_name": "江山路第一小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.王砦村户籍生；2.王砦东区、王砦西区、王砦新安置区、王砦佳园2号院、3号院常住户口居民子女；3.宏达社区常住户口居民子女：星海公司家属院、污水净化公司家属院、金杯家苑；4.清风社区常住户口居民子女：绿地璀璨天城（2-16号楼）5.江山社区常住户口居民子女：郑百文花园（南院）、十二中家属院、北环教职工小区、长兴大厦小区；6.星光社区常住户口居民子女：理想星光小区；7.常青社区常住户口居民子女：万科翠湾中城",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "王砦村",
+      "王砦佳园2号院",
+      "宏达社区",
+      "星海公司家属院",
+      "污水净化公司家属院",
+      "金杯家苑",
+      "清风社区",
+      "绿地璀璨天城江山社区",
+      "郑百文花园",
+      "十二中家属院",
+      "北环教职工小区",
+      "长兴大厦小区",
+      "星光社区",
+      "理想星光小区",
+      "常青社区",
+      "万科翠湾中城"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区南阳小学",
+   "short_name": "南阳小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.南阳寨村户籍生；2.西湖花园（1-58号楼）常住户口居民子女；3.彩虹社区常住户口居民子女：绿洲花园一号院、绿洲花园五号院；4.星光社区常住户口居民子女：绿洲花园二号院、绿洲花园三号院、铁道金桥家园、金富源小区、良库工舍",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "南阳寨村",
+      "西湖花园",
+      "彩虹社区",
+      "绿洲花园一号院",
+      "绿洲花园五号院",
+      "星光社区",
+      "绿洲花园二号院",
+      "绿洲花园三号院",
+      "铁道金桥家园",
+      "金富源小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区弓寨小学",
+   "short_name": "弓寨小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区新城路小学",
+   "short_name": "新城路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.贾河村户籍生；2.惠龙小区常住户口居民子女；3.家河家社区常住户口居民子女：正商华庭一号院、二号院、三号院、盛世名家",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "贾河村",
+      "惠龙小区",
+      "家河家社区",
+      "正商华庭一号院",
+      "二号院",
+      "三号院"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区胖庄小学",
+   "short_name": "胖庄小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.胖庄村户籍生；2.开元社区常住户口居民子女：田园风光；3.清北社区常住户口居民子女：中原宸院一期、二期、惠苑小区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "胖庄村",
+      "开元社区",
+      "田园风光",
+      "清北社区",
+      "惠苑小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区双桥小学",
+   "short_name": "双桥小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.双桥村户籍生2.双桥村符合条件的进城务工人员随迁子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "双桥村户籍生双桥村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区师家河小学",
+   "short_name": "师家河小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区锦艺实验小学",
+   "short_name": "锦艺实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.苏屯村户籍生；2.祥苑社区常住户口居民子女：锦艺四季城一期、二期、四期；3.瑞苑社区常住户口居民子女：锦艺四季城三期",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "苏屯村",
+      "祥苑社区",
+      "锦艺四季城一期",
+      "瑞苑社区",
+      "锦艺四季城三期"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区金洼小学",
+   "short_name": "金洼小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区香山小学",
+   "short_name": "香山小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区青寨小学",
+   "short_name": "青寨小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区古荥小学",
+   "short_name": "古荥小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区古荥镇实验小学",
+   "short_name": "古荥镇实验小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.程庄村、马村、纪公庙村户籍生；2.程庄村、马村、纪公庙村符合条件的进城务工人员随迁子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "程庄村",
+      "马村",
+      "纪公庙村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区南王村小学",
+   "short_name": "南王村小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区安澜小学",
+   "short_name": "安澜小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区大河路中心小学",
+   "short_name": "大河路中心小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "惠济桥村、新庄村、牛庄村户籍生",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "惠济桥村",
+      "新庄村",
+      "牛庄村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区保合寨小学",
+   "short_name": "保合寨小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区铁炉寨小学",
+   "short_name": "铁炉寨小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区花园口小学",
+   "short_name": "花园口小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  },
+  {
+   "name": "郑州市惠济区八堡小学",
+   "short_name": "八堡小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "1.八堡村户籍生；2.八堡村符合条件的进城务工人员随迁子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "八堡村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "2026年惠济区（幼升小）41所公办小学招生范围汇总（1）",
+    "publisher": "郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-08-11",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\2026惠济41所招生范围汇总1.txt"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市惠济区石桥小学",
+   "short_name": "石桥小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "招生范围（页面仅图片表格，无可复制文本）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": null
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144337.shtm",
+    "publisher": "惠济发布（郑州本地宝转载）",
+    "title": "2025年郑州惠济区小学入学报名点及咨询电话",
+    "published": "2025-08-08",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "页面正文为报名点×社区（村）清单图片（6张表格图），无可复制文字；图内范围未录入 units。",
+   "notes": "仅图：本地宝144337页正文为报名点×社区（村）清单图片表格（6张），页面无可复制文字；图内村/社区/小区清单未作为页面文本呈现，未录入 units。"
+  }
+ ],
+ "unresolved": [],
+ "coverage": {
+  "public_primary_total": 47,
+  "with_text": 10,
+  "four_side_full": 0,
+  "image_only": 31,
+  "note": "政策口径：惠济区2025年共47所小学招生、计划招收222个教学班（大河报·河南日报2025-08-07报道；本地宝144333报名须知）。本次在可索引公开网页识别到41个报名点：10所取得文字范围（均为村/社区/小区清单口径，无四至式），31所仅见于本地宝144337图片表格、页面无可复制文本，图内文字未录入 units。其余约6所2025公示未在可索引公开网页检索到（疑为学校公众号图片或校内张贴），因无具名可核来源，未列入 unresolved 名单。民办小学未采集。"
+ },
+ "unresolved_names": []
+}

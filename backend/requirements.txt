@@ -1,0 +1,9 @@
+fastapi>=0.110
+uvicorn>=0.29
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+requests>=2.31
+
+# 四至围合引擎（scripts/four_side_geo.py）
+shapely>=2.0
+pyproj>=3.6

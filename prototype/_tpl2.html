@@ -1,0 +1,985 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>学区智能地图 · 交互原型 v2</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:"Microsoft YaHei","PingFang SC",sans-serif;background:#eef1f5;color:#1f2937;height:100vh;overflow:hidden;font-size:13px}
+  .app{display:flex;flex-direction:column;height:100vh}
+
+  header{height:56px;background:#fff;border-bottom:1px solid #e3e8ef;display:flex;align-items:center;gap:12px;padding:0 16px;position:sticky;top:0;z-index:40;flex-shrink:0}
+  .logo{font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .logo i{width:22px;height:22px;border-radius:6px;background:linear-gradient(135deg,#1E6FFF,#7B4DFF)}
+  .citybtn{display:flex;align-items:center;gap:6px;border:1px solid #d7dee8;border-radius:16px;padding:6px 13px;font-size:13px;color:#374151;cursor:pointer;background:#fff;font-family:inherit}
+  .citybtn:hover{border-color:#1E6FFF;color:#1E6FFF}
+  .citybtn b{font-weight:700}
+  .ghost{font-size:12px;color:#1E6FFF;border:1px solid #c9dcff;background:#f2f7ff;border-radius:14px;padding:5px 11px;cursor:pointer}
+  .grow{flex:1}
+  .status{display:flex;gap:13px;font-size:12px;color:#6b7280}
+  .status span{display:flex;align-items:center;gap:5px}
+  .dot{width:7px;height:7px;border-radius:50%;background:#17A34A}
+  .btn-ai{background:#111827;color:#fff;font-size:13px;border:none;border-radius:8px;padding:8px 14px;font-weight:600;cursor:pointer}
+  .btn-ai:hover{background:#000}
+
+  /* 城市面板 */
+  .citypanel{position:absolute;left:120px;top:52px;width:520px;max-height:520px;background:#fff;border-radius:12px;box-shadow:0 16px 50px rgba(15,23,42,.18);border:1px solid #e3e8ef;display:none;flex-direction:column;overflow:hidden;z-index:45}
+  .citypanel.show{display:flex}
+  .cp-top{padding:14px 16px 10px;border-bottom:1px solid #f0f2f5}
+  .cp-top input{width:100%;height:38px;border:1px solid #d7dee8;border-radius:8px;padding:0 12px;font-size:13px;outline:none;font-family:inherit;background:#fafbfc}
+  .cp-top input:focus{border-color:#1E6FFF;background:#fff}
+  .cp-scroll{overflow:auto;padding:12px 16px 16px}
+  .cp-h{font-size:12px;color:#9ca3af;margin:4px 0 8px}
+  .hot{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:14px}
+  .hot button{border:1px solid #eef1f5;background:#fafbfc;border-radius:8px;height:34px;font-size:13px;color:#374151;cursor:pointer;font-family:inherit}
+  .hot button:hover{border-color:#1E6FFF;color:#1E6FFF;background:#f2f7ff}
+  .clist{display:grid;grid-template-columns:repeat(4,1fr);gap:2px 8px}
+  .clist button{border:none;background:none;text-align:left;font-size:13px;color:#4b5563;padding:7px 6px;border-radius:6px;cursor:pointer;font-family:inherit}
+  .clist button:hover{background:#f2f7ff;color:#1E6FFF}
+  .clist button.has::after{content:"·";color:#17A34A;font-weight:700;margin-left:3px}
+  .cp-foot{border-top:1px solid #f0f2f5;padding:9px 16px;font-size:11px;color:#9ca3af;background:#fafbfc}
+
+  .body{flex:1;display:flex;min-height:0}
+  /* 左 */
+  .left{width:340px;background:#fff;border-right:1px solid #e3e8ef;display:flex;flex-direction:column;flex-shrink:0;min-height:0}
+  .lscroll{overflow:auto;padding:14px 16px}
+  .searchbox{display:flex;gap:8px}
+  .searchbox input{flex:1;height:36px;border:1px solid #d7dee8;border-radius:8px;padding:0 10px;font-size:13px;outline:none;background:#fafbfc;font-family:inherit}
+  .searchbox input:focus{border-color:#1E6FFF;background:#fff}
+  .addbtn{height:36px;min-width:72px;border-radius:8px;background:#1E6FFF;color:#fff;border:none;font-size:13px;font-weight:600;cursor:pointer;font-family:inherit}
+  .tip{font-size:11px;color:#9ca3af;margin-top:6px;min-height:15px}
+  .chips{display:flex;flex-direction:column;gap:8px;margin-top:10px}
+  .chip{display:flex;align-items:center;gap:8px;background:#f4f6f9;border:1px solid #e3e8ef;border-radius:8px;padding:8px 10px}
+  .chip .lv{width:17px;height:17px;border-radius:4px;color:#fff;font-size:10px;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+  .lv-p{background:#1E6FFF}.lv-j{background:#7B4DFF}
+  .chip span.nm{flex:1;font-weight:600}
+  .chip button{border:none;background:#fff;border:1px solid #e3e8ef;border-radius:5px;font-size:11px;color:#6b7280;padding:2px 7px;cursor:pointer}
+  .chip .x{border:none;background:none;color:#9ca3af;font-size:15px;line-height:1;padding:0 2px}
+  .label{font-size:12px;color:#6b7280;margin:16px 0 8px;display:flex;justify-content:space-between;align-items:center}
+  .label b{color:#374151}
+  .seg{display:flex;gap:7px}
+  .seg button{flex:1;font-size:12px;padding:7px 0;border:1px solid #d7dee8;border-radius:7px;color:#4b5563;background:#fff;cursor:pointer;font-family:inherit}
+  .seg button.on{background:#eef4ff;border-color:#1E6FFF;color:#1E6FFF;font-weight:700}
+  .checks{display:flex;gap:16px}
+  .checks label{display:flex;align-items:center;gap:6px;cursor:pointer;user-select:none}
+  .cb{width:15px;height:15px;border-radius:4px;border:1px solid #cbd5e1;display:flex;align-items:center;justify-content:center;color:#fff;font-size:11px;background:#fff}
+  .cb.on-p{background:#1E6FFF;border-color:#1E6FFF}.cb.on-j{background:#7B4DFF;border-color:#7B4DFF}
+  .switchrow{display:flex;align-items:center;justify-content:space-between;padding:11px 0;border-bottom:1px solid #f0f2f5;gap:10px}
+  .switchrow p{font-weight:600}
+  .switchrow small{display:block;font-size:11px;color:#9ca3af;font-weight:400;margin-top:3px;line-height:1.4}
+  .sw{width:40px;height:22px;border-radius:11px;background:#d1d5db;position:relative;cursor:pointer;flex-shrink:0;transition:background .15s}
+  .sw::after{content:"";position:absolute;top:2px;left:2px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.2);transition:left .15s}
+  .sw.on{background:#1E6FFF}.sw.on::after{left:20px}
+  .stats{display:flex;gap:9px;margin-top:14px}
+  .stat{flex:1;background:#f7f9fc;border:1px solid #eef1f5;border-radius:8px;padding:9px 10px}
+  .stat b{font-size:18px;display:block;line-height:1.2}
+  .stat span{font-size:11px;color:#9ca3af}
+  .stat.hit b{color:#17A34A}
+  .stat.no b{color:#DC2626}
+  .stat.pd b{color:#9CA3AF}
+  .hitlist{margin-top:12px;padding-bottom:16px}
+  .hitcard{border:1px solid #e3e8ef;border-radius:9px;padding:10px 11px;margin-bottom:9px;cursor:pointer}
+  .hitcard:hover{border-color:#17A34A;box-shadow:0 2px 8px rgba(23,163,74,.12)}
+  .hitcard h4{font-size:13px;display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+  .badge{font-size:10px;padding:1px 6px;border-radius:4px;background:#e8f6ed;color:#17A34A;font-weight:600}
+  .badge.ex{background:#fff4e5;color:#d97706}
+  .badge.rd{background:#fee2e2;color:#DC2626}
+  .dists{display:flex;gap:11px;margin-top:7px;font-size:11px;color:#6b7280;flex-wrap:wrap}
+  .dists b{color:#111827;font-size:12px}
+  .empty{font-size:12px;color:#9ca3af;text-align:center;padding:22px 0;line-height:1.7}
+
+  /* 地图 */
+  .map{flex:1;position:relative;overflow:hidden;background:#e9eff5;min-width:0}
+  .layer{position:absolute;inset:0;transform-origin:50% 60%;transition:transform .5s ease}
+  .map.view3d .layer{transform:perspective(1100px) rotateX(52deg) scale(1.35) translateY(7%)}
+  .map svg{position:absolute;inset:0;width:100%;height:100%}
+  .mk{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;cursor:pointer;transition:opacity .2s}
+  .mk .pt{width:20px;height:20px;border-radius:50%;border:2.5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:center;color:#fff;font-size:10px;font-weight:700;flex-shrink:0}
+  .mk .txt{position:absolute;left:calc(100% + 3px);top:50%;transform:translateY(-50%);background:rgba(255,255,255,.95);border-radius:3px;padding:0 4px;color:#374151;font-size:9.5px;white-space:nowrap;box-shadow:0 0 0 .5px rgba(15,23,42,.07);transition:transform .5s ease}
+  .mk.lbl-l .txt{left:auto;right:calc(100% + 3px)}
+  .mk.nolbl .txt{display:none}
+  .mk.small .pt{width:12px;height:12px;border-width:2px}
+  .mk.res .pt{border-radius:3px}
+  .mk.dim{opacity:.25}
+  .mk.fade{opacity:.62}
+  .mk.hit .pt{box-shadow:0 0 0 6px rgba(23,163,74,.18),0 1px 4px rgba(0,0,0,.25)}
+  .mk.sel .pt{box-shadow:0 0 0 7px rgba(30,111,255,.18),0 1px 4px rgba(0,0,0,.25)}
+  .map.view3d .mk .txt{transform:translateY(-50%) rotateX(-52deg);transform-origin:left center}
+  .blabel{position:absolute;transform:translate(-50%,-50%);background:rgba(255,255,255,.9);border-radius:4px;padding:1px 6px;font-size:10.5px;font-weight:700;white-space:nowrap;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,.12);transition:transform .5s ease}
+  .map.view3d .blabel{transform:translate(-50%,-50%) rotateX(-52deg)}
+  .blabel small{font-weight:400;color:#6b7280;font-size:9px;margin-left:3px}
+  .legend{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.96);border-radius:9px;padding:9px 12px;font-size:11.5px;box-shadow:0 2px 8px rgba(0,0,0,.08);display:flex;gap:11px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 150px)}
+  .legend i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:4px}
+  .mapctl{position:absolute;right:14px;top:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-end}
+  .mbtn{background:#fff;border:1px solid #e3e8ef;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.08);font-size:12px;padding:7px 11px;cursor:pointer;color:#374151;font-family:inherit}
+  .mbtn:hover{border-color:#1E6FFF;color:#1E6FFF}
+  .mbtn.on{background:#111827;color:#fff;border-color:#111827}
+  .toast{position:absolute;left:50%;bottom:26px;transform:translateX(-50%) translateY(10px);background:#111827;color:#fff;border-radius:10px;padding:11px 16px;font-size:12.5px;line-height:1.7;box-shadow:0 10px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:.2s;max-width:70%}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .toast b.g{color:#4ADE80}.toast b.r{color:#F87171}
+  .modebar{position:absolute;left:14px;top:14px;display:flex;gap:6px;background:rgba(255,255,255,.96);border-radius:9px;padding:5px;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+  .modebar button{border:none;background:none;font-size:12px;padding:6px 11px;border-radius:6px;cursor:pointer;color:#4b5563;font-family:inherit}
+  .modebar button.on{background:#111827;color:#fff;font-weight:600}
+
+  /* 右 */
+  .right{width:326px;background:#fff;border-left:1px solid #e3e8ef;display:flex;flex-direction:column;flex-shrink:0;min-height:0}
+  .tabs{display:flex;border-bottom:1px solid #e3e8ef;flex-shrink:0}
+  .tabs button{flex:1;border:none;background:none;font-size:12.5px;padding:11px 0;color:#6b7280;font-weight:600;cursor:pointer;font-family:inherit}
+  .tabs button.on{color:#111827;box-shadow:inset 0 -2px 0 #111827}
+  .rankhead{padding:10px 15px;background:#fafbfc;border-bottom:1px solid #eef1f5;flex-shrink:0}
+  .rankhead h3{font-size:12.5px}
+  .rankhead p{font-size:11px;color:#9ca3af;margin-top:4px;line-height:1.5}
+  .rankhead .warn{color:#d97706}
+  .ranklist{overflow:auto;flex:1;padding:6px 0}
+  .ritem{display:flex;align-items:center;gap:9px;padding:8px 15px;cursor:pointer}
+  .ritem:hover{background:#f7f9fc}
+  .ritem .no{width:19px;height:19px;border-radius:5px;background:#f0f2f5;color:#6b7280;font-size:11px;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0}
+  .ritem .no.top{background:#111827;color:#fff}
+  .ritem .nm{flex:1;font-size:12.5px}
+  .ritem .ds{font-size:11px;color:#9ca3af}
+  .ritem.pending .nm{color:#9ca3af}
+  .tag{font-size:10px;border-radius:4px;padding:1px 5px;font-weight:600}
+  .tag.w{background:#fef3c7;color:#b45309}
+  .tag.ok{background:#e8f6ed;color:#17A34A}
+  .rf{margin-top:auto;border-top:1px solid #eef1f5;padding:9px 15px;font-size:11px;color:#9ca3af;flex-shrink:0}
+
+  footer{height:30px;background:#fff;border-top:1px solid #e3e8ef;display:flex;align-items:center;gap:10px;padding:0 16px;font-size:11px;color:#9ca3af;flex-shrink:0}
+  footer b{color:#d97706}
+
+  .veil{position:fixed;inset:0;background:rgba(17,24,39,.3);display:none;z-index:60}
+  .veil.show{display:block}
+  .modal{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:520px;max-height:86vh;background:#fff;border-radius:14px;box-shadow:0 20px 60px rgba(0,0,0,.25);display:none;flex-direction:column;z-index:61;overflow:hidden}
+  .modal.show{display:flex}
+  .mhead{padding:16px 20px;border-bottom:1px solid #eef1f5;display:flex;align-items:flex-start;gap:10px}
+  .mhead h2{font-size:16px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .mhead p{font-size:12px;color:#9ca3af;margin-top:5px}
+  .mclose{margin-left:auto;border:none;background:none;font-size:20px;color:#9ca3af;cursor:pointer;line-height:1}
+  .mbody{padding:8px 20px 18px;overflow:auto}
+  .sec{margin-top:14px}
+  .sec>h3{font-size:12px;color:#6b7280;margin-bottom:8px;display:flex;justify-content:space-between}
+  .sec>h3 span{font-size:11px;color:#9ca3af}
+  .drow{display:flex;align-items:center;gap:9px;border:1px solid #eef1f5;border-radius:9px;padding:9px 12px;margin-bottom:7px;background:#fafbfc}
+  .drow .nm{flex:1}
+  .drow .num{font-size:15px;font-weight:700}
+  .drow .unit{font-size:11px;color:#9ca3af}
+  .ok{font-size:10px;background:#e8f6ed;color:#17A34A;border-radius:4px;padding:1px 6px;font-weight:600}
+  .ok.g{background:#f0f2f5;color:#6b7280}
+  .clue{border:1px solid #e3e8ef;border-left:3px solid #17A34A;border-radius:8px;padding:10px 12px;margin-bottom:8px}
+  .clue.ex{border-left-color:#d97706;background:#fffdf7}
+  .clue .top{display:flex;gap:7px;align-items:center;margin-bottom:5px;flex-wrap:wrap}
+  .clue p{font-size:12px;color:#4b5563;line-height:1.65}
+  .clue a{font-size:11px;color:#1E6FFF;margin-top:5px;display:block;text-decoration:none}
+  .pol{background:#f7f9fc;border-radius:8px;padding:10px 12px;font-size:12px;color:#4b5563;line-height:1.7}
+  .disc{border:1px solid #fde68a;background:#fffbeb;border-radius:8px;padding:10px 12px;font-size:11px;color:#92400e;line-height:1.7}
+  .disc div+div{margin-top:5px}
+  .mfoot{padding:12px 20px;border-top:1px solid #eef1f5;display:flex;gap:9px}
+  .mfoot button{flex:1;height:36px;border-radius:8px;font-size:13px;font-weight:600;border:1px solid #d7dee8;background:#fff;color:#374151;cursor:pointer;font-family:inherit}
+  .mfoot button.primary{background:#111827;color:#fff;border-color:#111827}
+  .kv{display:flex;gap:10px;font-size:12px;line-height:1.9;color:#4b5563}
+  .kv b{color:#111827;flex-shrink:0;width:66px;font-weight:600}
+
+  .ai{position:fixed;right:0;top:56px;bottom:30px;width:410px;background:#fff;border-left:1px solid #e3e8ef;box-shadow:-8px 0 30px rgba(0,0,0,.10);transform:translateX(100%);transition:transform .25s;z-index:50;display:flex;flex-direction:column}
+  .ai.show{transform:translateX(0)}
+  .aihead{display:flex;align-items:center;gap:9px;padding:14px 18px;border-bottom:1px solid #eef1f5}
+  .aihead .st{margin-left:auto;font-size:10px;background:#eef4ff;color:#1E6FFF;border-radius:5px;padding:2px 7px;font-weight:600}
+  .aibody{padding:14px 18px;overflow:auto;flex:1}
+  .aibody textarea{width:100%;height:64px;border:1px solid #d7dee8;border-radius:8px;padding:9px;font-family:inherit;font-size:12px;resize:none;outline:none}
+  .aibody button.go{margin-top:8px;width:100%;height:34px;border-radius:8px;background:#1E6FFF;color:#fff;border:none;font-weight:600;cursor:pointer;font-family:inherit}
+  .sum{font-size:13px;line-height:1.8;margin-top:14px}
+  .trace{display:flex;gap:8px;font-size:12px;line-height:1.6;color:#4b5563;margin-top:9px;background:#f7f9fc;border-radius:7px;padding:8px 10px}
+  .trace span{flex-shrink:0;font-weight:700;color:#9ca3af}
+  .trace.ok span{color:#17A34A}.trace.run span{color:#1E6FFF}.trace.warn span{color:#d97706}
+  .finding{border-top:1px dashed #eef1f5;padding-top:10px;margin-top:10px;font-size:12px;line-height:1.7;color:#4b5563}
+  .ref{color:#1E6FFF;font-weight:600}
+  .aifoot{padding:10px 18px;border-top:1px solid #eef1f5;background:#fafbfc;font-size:11px;color:#9ca3af;line-height:1.6}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="logo"><i></i>学区智能地图</div>
+    <button class="citybtn" id="cityBtn"><span>城市</span><b id="cityName">郑州</b><span style="font-size:10px;color:#9ca3af">▾</span></button>
+    <div class="ghost" id="amapView">高德查看</div>
+    <div class="grow"></div>
+    <div class="status">
+      <span><i class="dot"></i>地图就绪</span>
+      <span><i class="dot"></i>检索就绪</span>
+      <span><i class="dot"></i>AI 就绪</span>
+    </div>
+    <button class="btn-ai" id="aiBtn">AI 研判</button>
+
+    <!-- 城市选择面板 -->
+    <div class="citypanel" id="cityPanel">
+      <div class="cp-top"><input id="cityQ" placeholder="输入城市名或拼音首字母，如 郑州 / zz" autocomplete="off"></div>
+      <div class="cp-scroll">
+        <div class="cp-h">热门城市</div>
+        <div class="hot" id="hotBox"></div>
+        <div class="cp-h">全部城市 <span style="color:#17A34A">·</span> 表示已有划片数据</div>
+        <div class="clist" id="cityList"></div>
+      </div>
+      <div class="cp-foot">目前仅郑州有已收录的划片/线索数据；其他城市可先检索学校与小区，数据按需补充</div>
+    </div>
+  </header>
+
+  <div class="body">
+    <div class="left">
+      <div class="lscroll">
+        <div class="searchbox">
+          <input id="q" placeholder="输校名，回车添加，如：伊河路" autocomplete="off">
+          <button class="addbtn" id="addBtn">＋条件</button>
+        </div>
+        <div class="tip" id="tip">输入校名关键词后回车，或用右侧名单点选</div>
+        <div class="chips" id="chips"></div>
+
+        <div class="label"><b>学段</b><span style="font-size:11px">不勾则不出该类点</span></div>
+        <div class="checks">
+          <label data-lv="primary"><span class="cb on-p" id="cbP">✓</span><span>小学</span></label>
+          <label data-lv="junior"><span class="cb on-j" id="cbJ">✓</span><span>初中</span></label>
+        </div>
+
+        <div class="label"><b>距离</b><span>默认 2 公里</span></div>
+        <div class="seg" id="seg">
+          <button data-r="500">500m</button><button data-r="1000">1km</button>
+          <button data-r="2000" class="on">2km</button><button data-r="3000">3km</button>
+        </div>
+
+        <div style="margin-top:14px">
+          <div class="switchrow">
+            <div><p>双校附近</p><small>须同时靠近 ≥1 所小学 和 ≥1 所初中</small></div>
+            <div class="sw on" id="swBoth"></div>
+          </div>
+          <div class="switchrow" style="border-bottom:none">
+            <div><p>有线索</p><small>须有该年度划片/关联资料才算命中</small></div>
+            <div class="sw on" id="swClue"></div>
+          </div>
+        </div>
+
+        <div class="label"><b>红绿测试</b><span>点在片内为绿，不在为红</span></div>
+        <div class="stats">
+          <div class="stat hit"><b id="stG">0</b><span>在片（绿）</span></div>
+          <div class="stat no"><b id="stR">0</b><span>不在片（红）</span></div>
+          <div class="stat pd"><b id="stP">0</b><span>缺坐标（灰）</span></div>
+        </div>
+
+        <div class="hitlist" id="hits"></div>
+      </div>
+    </div>
+
+    <div class="map" id="map">
+      <div class="layer" id="layer">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+          <defs>
+            <pattern id="blk" width="14" height="14" patternUnits="userSpaceOnUse">
+              <rect width="14" height="14" fill="#eef3f8"/>
+              <rect x="1" y="1" width="12" height="12" fill="#f6f9fc" stroke="#e4ebf2" stroke-width=".3"/>
+            </pattern>
+          </defs>
+          <rect width="100" height="100" fill="url(#blk)"/>
+          <g stroke="#fff" stroke-width="1.4" stroke-linecap="round" opacity=".95">
+            <line x1="0" y1="24" x2="100" y2="24"/><line x1="0" y1="47" x2="100" y2="47"/>
+            <line x1="0" y1="70" x2="100" y2="70"/>
+            <line x1="25" y1="0" x2="25" y2="100"/><line x1="45" y1="0" x2="45" y2="100"/>
+            <line x1="69" y1="0" x2="69" y2="100"/>
+          </g>
+          <g stroke="#e6edf4" stroke-width=".6">
+            <line x1="0" y1="35" x2="100" y2="35"/><line x1="0" y1="58" x2="100" y2="58"/>
+            <line x1="14" y1="0" x2="14" y2="100"/><line x1="57" y1="0" x2="57" y2="100"/>
+            <line x1="83" y1="0" x2="83" y2="100"/>
+          </g>
+          <path d="M0,88 C18,84 32,91 49,87 C64,83 80,89 100,85" fill="none" stroke="#cfe3f5" stroke-width="2.4"/>
+          <g fill="#9aa7b6" font-size="1.7" font-family="Microsoft YaHei">
+            <text x="2" y="23">黄河路</text><text x="2" y="46">金水路</text><text x="2" y="69">陇海路</text>
+            <text x="25.5" y="99">南阳路</text><text x="45.5" y="99">花园路</text><text x="69.5" y="99">中州大道</text>
+          </g>
+          <g id="blockLayer"></g>
+        </svg>
+        <div id="blabels"></div>
+        <div id="marks"></div>
+      </div>
+
+      <div class="modebar" id="modebar">
+        <button data-m="point">点位</button>
+        <button data-m="both" class="on">点位＋划片块</button>
+        <button data-m="block">只看划片块</button>
+      </div>
+      <div class="mapctl">
+        <button class="mbtn" id="btnRed">红绿测试</button>
+        <button class="mbtn" id="btn3d">3D 视角</button>
+        <button class="mbtn" id="btnFit">全览</button>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="toast" id="toast"></div>
+    </div>
+
+    <div class="right">
+      <div class="tabs" id="tabs"></div>
+      <div class="rankhead" id="rankhead"></div>
+      <div class="ranklist" id="ranklist"></div>
+      <div class="rf" id="rf">点条目 → 加入左侧条件</div>
+    </div>
+  </div>
+
+  <footer>
+    <b>数据仅供参考</b>
+    <span id="footNote">划片块为推演示意，非官方边界；不构成入学承诺</span>
+    <div class="grow"></div>
+    <span>原型 v2 · 郑州真实坐标 / 真实距离</span>
+  </footer>
+</div>
+
+<div class="veil" id="veil"></div>
+<div class="modal" id="modal">
+  <div class="mhead"><div><h2 id="mTitle"></h2><p id="mSub"></p></div>
+    <button class="mclose" id="mClose">×</button></div>
+  <div class="mbody" id="mBody"></div>
+  <div class="mfoot"><button>在高德地图中打开</button><button class="primary" id="mOk">知道了</button></div>
+</div>
+
+<div class="ai" id="ai">
+  <div class="aihead"><b>AI 研判</b><span class="st">检索增强 · 每条带出处</span></div>
+  <div class="aibody">
+    <textarea id="aiQ">这两所学校都近的小区，哪些真的在片内？</textarea>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:9px;padding:8px 10px;background:#f7f9fc;border-radius:8px">
+      <div><b style="font-size:12px">允许联网检索</b><small style="display:block;font-size:11px;color:#9ca3af;margin-top:2px">本地库没有的城市靠它补数据</small></div>
+      <div class="sw on" id="swNet"></div>
+    </div>
+    <button class="go" id="aiGo">开始研判</button>
+    <div id="aiOut"></div>
+  </div>
+  <div class="aifoot">结论仅基于本地库与联网检索到的公开资料，不构成入学承诺；联网得到的片区一律标注“待核”，不自动变绿。</div>
+</div>
+
+<script>
+const D = __DATA__;
+
+/* ================= 城市表 ================= */
+const CITIES = [
+ ["北京","bj",1,0],["上海","sh",1,0],["广州","gz",1,0],["深圳","sz",1,0],
+ ["杭州","hz",1,0],["成都","cd",1,0],["武汉","wh",1,0],["西安","xa",1,0],
+ ["郑州","zz",1,1],["南京","nj",1,0],["重庆","cq",1,0],["天津","tj",1,0],
+ ["洛阳","ly",0,0],["开封","kf",0,0],["新乡","xx",0,0],["安阳","ay",0,0],
+ ["许昌","xc",0,0],["南阳","ny",0,0],["商丘","sq",0,0],["信阳","xy",0,0],
+ ["周口","zk",0,0],["驻马店","zmd",0,0],["平顶山","pds",0,0],["焦作","jz",0,0],
+ ["苏州","su",0,0],["无锡","wx",0,0],["宁波","nb",0,0],["温州","wz",0,0],
+ ["合肥","hf",0,0],["长沙","cs",0,0],["南昌","nc",0,0],["福州","fz",0,0],
+ ["厦门","xm",0,0],["济南","jn",0,0],["青岛","qd",0,0],["烟台","yt",0,0],
+ ["沈阳","sy",0,0],["大连","dl",0,0],["长春","cc",0,0],["哈尔滨","heb",0,0],
+ ["太原","ty",0,0],["石家庄","sjz",0,0],["唐山","ts",0,0],["呼和浩特","hhht",0,0],
+ ["南宁","nn",0,0],["桂林","gl",0,0],["海口","hk",0,0],["三亚","sy2",0,0],
+ ["昆明","km",0,0],["贵阳","gy",0,0],["兰州","lz",0,0],["西宁","xn",0,0],
+ ["银川","yc",0,0],["乌鲁木齐","wlmq",0,0],["拉萨","ls",0,0],["珠海","zh",0,0],
+ ["佛山","fs",0,0],["东莞","dg",0,0],["中山","zs",0,0],["惠州","hz2",0,0],
+ ["常州","cz",0,0],["徐州","xz",0,0],["扬州","yz",0,0],["绍兴","sx",0,0],
+ ["嘉兴","jx",0,0],["金华","jh",0,0],["台州","tz",0,0],["泉州","qz",0,0],
+ ["湖州","huz",0,0],["保定","bd",0,0],["邯郸","hd",0,0],["威海","wh2",0,0]
+];
+const CITY_NAME = CITIES.map(c=>c[0]);
+let CITY = "郑州";
+const hasData = c => (CITIES.find(x=>x[0]===c)||[])[3] === 1;
+
+/* ================= 工具 ================= */
+const R = 6371008.8;
+const hav = (a,b,c,d) => {
+  const t = Math.PI/180, dLat=(d-b)*t, dLng=(c-a)*t;
+  const x = Math.sin(dLat/2)**2 + Math.cos(b*t)*Math.cos(d*t)*Math.sin(dLng/2)**2;
+  return Math.round(2*R*Math.asin(Math.sqrt(x)));
+};
+const fmt = m => m<1000 ? m+' 米' : (m/1000).toFixed(1)+' 公里';
+
+/* 点在多边形内（射线法） */
+function inPoly(lng, lat, poly){
+  let inside = false;
+  for(let i=0, j=poly.length-1; i<poly.length; j=i++){
+    const [xi,yi] = poly[i], [xj,yj] = poly[j];
+    if(((yi>lat)!==(yj>lat)) && (lng < (xj-xi)*(lat-yi)/(yj-yi)+xi)) inside = !inside;
+  }
+  return inside;
+}
+
+/* ================= 状态 ================= */
+const S = {
+  sel: [12, 39], radius: 2000,
+  levels: {primary:true, junior:true},
+  both: true, clue: true,
+  tab: 0, view3d: false, red: false, mode: "both",
+  hits: [], cand: []
+};
+const byId = {};
+D.schools.forEach(s => byId[s.id] = s);
+const CITYOK = () => CITY === '郑州';
+
+/* ================= 投影 ================= */
+const allPts = [...D.schools, ...D.residences].filter(p=>p.lng && p.lat);
+const bbAll = {
+  minLng: Math.min(...allPts.map(p=>p.lng)), maxLng: Math.max(...allPts.map(p=>p.lng)),
+  minLat: Math.min(...allPts.map(p=>p.lat)), maxLat: Math.max(...allPts.map(p=>p.lat))
+};
+let B = bbAll, FOCUS = true;
+const PAD = 12;
+const px = p => PAD + (p.lng-B.minLng)/Math.max(1e-6,(B.maxLng-B.minLng))*(100-2*PAD);
+const py = p => PAD + (B.maxLat-p.lat)/Math.max(1e-6,(B.maxLat-B.minLat))*(100-2*PAD);
+const unpx = x => B.minLng + (x-PAD)/(100-2*PAD)*(B.maxLng-B.minLng);
+const unpy = y => B.maxLat - (y-PAD)/(100-2*PAD)*(B.maxLat-B.minLat);
+function fitTo(list){
+  if(!FOCUS || !list.length){ B = bbAll; return; }
+  const lng = list.map(p=>p.lng), lat = list.map(p=>p.lat);
+  let a=Math.min(...lng), b=Math.max(...lng), c=Math.min(...lat), d=Math.max(...lat);
+  const mx = Math.max(0.014,(b-a)*0.45), my = Math.max(0.011,(d-c)*0.45);
+  B = {minLng:a-mx, maxLng:b+mx, minLat:c-my, maxLat:d+my};
+}
+
+/* ================= 计算 ================= */
+function compute(){
+  const selSchools = S.sel.map(id=>byId[id]).filter(s=>s && s.lng && S.levels[s.level]);
+  const out = [];
+  D.residences.forEach(r=>{
+    if(!r.lng) return;
+    const ds = selSchools.map(s=>({id:s.id, name:s.name, level:s.level,
+                 d:hav(r.lng,r.lat,s.lng,s.lat)})).filter(x=>x.d<=S.radius);
+    if(!ds.length) return;
+    const hp = ds.some(x=>x.level==='primary'), hj = ds.some(x=>x.level==='junior');
+    let pass = S.both ? (hp&&hj) : true;
+    if(S.both && !(S.levels.primary && S.levels.junior)) pass = true;
+    if(!pass) return;
+    const cl = (D.clues[r.id]||[]).filter(c=>S.sel.includes(c.school_id));
+    if(S.clue && !cl.some(c=>c.conf==='high'||c.conf==='medium')) return;
+    const dAvg = ds.reduce((a,x)=>a+(1-x.d/S.radius),0)/ds.length;
+    const cW = cl.reduce((a,c)=>a+({official:1,inferred:.5,exception:.3,policy:.2}[c.type]||.2),0);
+    const score = Math.round((55*dAvg+30*Math.min(1,cW)+15*Math.min(1,ds.length/Math.max(1,selSchools.length)))*10)/10;
+    out.push({r, ds:ds.sort((a,b)=>a.d-b.d), cl, score});
+  });
+  out.sort((a,b)=>b.score-a.score);
+  S.hits = out;
+  return {selSchools, out};
+}
+
+/* 某点落在哪些划片块内。scope='sel' 只看已选学校的块 */
+function blocksAt(lng, lat, scope){
+  let list = (CITYOK() ? D.blocks : []).filter(b=>inPoly(lng, lat, b.poly));
+  if(scope === 'sel' && S.sel.length) list = list.filter(b=>S.sel.includes(b.sid));
+  return list;
+}
+
+/* ================= 渲染 ================= */
+const PALETTE = ['#E4577A','#4C8EDB','#5FB878','#E8B33C','#9A6BD6','#43B0B6','#D97706','#6B7C93','#C2557B','#3F9BD8','#7CB342','#F0A030'];
+
+function drawBlocks(){
+  const g = document.getElementById('blockLayer');
+  const lab = document.getElementById('blabels');
+  if(S.mode === 'point'){ g.innerHTML = ''; lab.innerHTML = ''; return; }
+  let svg = '', labels = '';
+  const list = CITYOK() ? D.blocks : [];
+  list.forEach((b, i) => {
+    const color = PALETTE[i % PALETTE.length];
+    const pts = b.poly.map(p=>`${px({lng:p[0]}).toFixed(2)},${py({lat:p[1]}).toFixed(2)}`).join(' ');
+    const cand = b.kind === 'derived';
+    svg += `<polygon points="${pts}" fill="${color}" fill-opacity="${cand?'0.26':'0.13'}"
+      stroke="${color}" stroke-width=".55" ${cand?'':'stroke-dasharray="1.6 1.2"'}
+      data-block="${b.sid}" style="cursor:pointer"/>`;
+    const cx = b.poly.reduce((a,p)=>a+px({lng:p[0]}),0)/b.poly.length;
+    const cy = b.poly.reduce((a,p)=>a+py({lat:p[1]}),0)/b.poly.length;
+    labels += `<div class="blabel" style="left:${cx}%;top:${cy}%;border-left:3px solid ${color}">${b.name}<small>${b.year}</small></div>`;
+  });
+
+  // 联网得到的候选块（橙色虚线，一律待核）
+  S.cand.forEach(b=>{
+    const pts = b.poly.map(p=>`${px({lng:p[0]}).toFixed(2)},${py({lat:p[1]}).toFixed(2)}`).join(' ');
+    svg += `<polygon points="${pts}" fill="#D97706" fill-opacity="0.14" stroke="#D97706"
+      stroke-width=".6" stroke-dasharray="2 1.4" data-cand="1" style="cursor:pointer"/>`;
+    const cx = b.poly.reduce((a,p)=>a+px({lng:p[0]}),0)/b.poly.length;
+    const cy = b.poly.reduce((a,p)=>a+py({lat:p[1]}),0)/b.poly.length;
+    labels += `<div class="blabel" style="left:${cx}%;top:${cy}%;border-left:3px solid #D97706;color:#b45309">${b.name}<small style="color:#d97706">联网·待核</small></div>`;
+  });
+
+  g.innerHTML = svg;
+  lab.innerHTML = labels;
+  g.querySelectorAll('[data-block]').forEach(el=>{
+    el.onclick = e => { e.stopPropagation(); openBlock(+el.dataset.block); };
+  });
+  g.querySelectorAll('[data-cand]').forEach(el=>{
+    el.onclick = e => { e.stopPropagation();
+      toast(`<b class="r">候选片区（待核）</b>：来自联网检索的公示文字，尚未描点成官方边界<br>
+        <span style="color:#9ca3af">需人工核对公示图后才能转为正式划片块</span>`); };
+  });
+}
+
+function renderMap(){
+  const {out, selSchools} = compute();
+  const focusList = CITYOK() ? selSchools.concat(out.map(h=>h.r)) : [];
+  fitTo(focusList);
+
+  drawBlocks();
+
+  const order = new Map(out.map((h,i)=>[h.r.id, i]));
+  const marks = document.getElementById('marks');
+  let html = '';
+
+  if(S.mode !== 'block' && CITYOK()){
+    D.schools.filter(s=>s.lng && S.levels[s.level]).forEach(s=>{
+      const sel = S.sel.includes(s.id);
+      const color = s.level==='primary' ? '#1E6FFF' : '#7B4DFF';
+      html += `<div class="mk ${sel?'sel':'nolbl small'}" data-school="${s.id}" title="${s.name}"
+        style="left:${px(s)}%;top:${py(s)}%"><span class="pt" style="background:${color}">${s.level==='primary'?'小':'初'}</span>
+        <span class="txt">${s.short}</span></div>`;
+    });
+
+    D.residences.forEach(r=>{
+      if(!r.lng) return;
+      const h = out.find(x=>x.r.id===r.id);
+      const i0 = order.get(r.id);
+      const showName = h && i0 !== undefined && i0 < 6;
+      let color = '#17A34A', cls = h ? 'mk res hit' : 'mk res dim nolbl small';
+      if(S.red){
+        const inside = blocksAt(r.lng, r.lat,'sel');
+        color = inside.length ? '#16A34A' : '#DC2626';
+        cls = 'mk res' + (inside.length ? '' : ' fade') + (showName?'':' nolbl') + (inside.length?'':' small');
+      }
+      if(showName) cls = cls.replace(' nolbl','');
+      html += `<div class="${cls}${showName && i0%2===1 ? ' lbl-l':''}" data-res="${r.id}" title="${r.name}"
+        style="left:${px(r)}%;top:${py(r)}%">
+        <span class="pt" style="background:${color};width:${h?15:12}px;height:${h?15:12}px"></span>
+        <span class="txt">${r.name}</span></div>`;
+    });
+  }
+  marks.innerHTML = html;
+  marks.querySelectorAll('[data-res]').forEach(el=>{ el.onclick = e => { e.stopPropagation(); openDetail(+el.dataset.res); }; });
+  marks.querySelectorAll('[data-school]').forEach(el=>{ el.onclick = e => { e.stopPropagation(); toggleSchool(+el.dataset.school); }; });
+
+  // 红绿统计
+  let g=0, red=0, pd=0;
+  if(CITYOK()) D.residences.forEach(r=>{
+    if(!r.lng){ pd++; return; }
+    blocksAt(r.lng, r.lat,'sel').length ? g++ : red++;
+  });
+  document.getElementById('stG').textContent = g;
+  document.getElementById('stR').textContent = red;
+  document.getElementById('stP').textContent = pd;
+
+  renderLegend();
+
+  // 命中列表
+  const hits = document.getElementById('hits');
+  if(!CITYOK()){
+    hits.innerHTML = `<div class="empty">${CITY} 还没有已收录小区<br>打开「AI 研判」联网检索，可生成候选片区（待核）</div>`;
+  } else if(!out.length){
+    hits.innerHTML = `<div class="empty">当前条件下没有命中<br>试着放宽距离、关闭「有线索」或减少条件</div>`;
+  } else {
+    hits.innerHTML = out.map(h=>{
+      const dp = h.ds.find(x=>x.level==='primary'), dj = h.ds.find(x=>x.level==='junior');
+      const ex = h.cl.some(c=>c.exc);
+      return `<div class="hitcard" data-res="${h.r.id}">
+        <h4>${h.r.name}<span class="badge ${ex?'ex':''}">${ex?'楼号例外':(dp&&dj?'双校命中':'单校命中')}</span></h4>
+        <div class="dists">
+          ${dp?`<span style="color:#1E6FFF">小学 <b>${dp.d}</b> 米</span>`:''}
+          ${dj?`<span style="color:#7B4DFF">初中 <b>${dj.d}</b> 米</span>`:''}
+          <span>${h.cl.length?h.cl[0].year+' 线索':'无线索'}</span></div></div>`;
+    }).join('');
+    hits.querySelectorAll('[data-res]').forEach(el=>{ el.onclick = ()=>openDetail(+el.dataset.res); });
+  }
+}
+
+function renderLegend(){
+  const box = document.getElementById('legend');
+  if(S.red){
+    box.innerHTML = `<span><i style="background:#16A34A"></i>在片内（绿）</span>
+      <span><i style="background:#DC2626;opacity:.55"></i>不在片内（红）</span>
+      <span><i style="background:#9CA3AF"></i>缺坐标</span>
+      <span style="color:#9ca3af">点空白处可测任意位置</span>`;
+  } else {
+    box.innerHTML = `<span><i style="background:#1E6FFF"></i>小学</span>
+      <span><i style="background:#7B4DFF"></i>初中</span>
+      <span><i style="background:#17A34A"></i>住宅</span>
+      <span style="color:#6b7280">实心块=推演边界</span>
+      <span style="color:#6b7280">虚线块=仅四至文字</span>`;
+  }
+}
+
+/* ================= 条件区 ================= */
+function renderChips(){
+  const box = document.getElementById('chips');
+  if(!S.sel.length){ box.innerHTML = `<div class="empty" style="padding:8px 0">还没选学校</div>`; return; }
+  box.innerHTML = S.sel.map(id=>{
+    const s = byId[id];
+    return `<div class="chip"><span class="lv lv-${s.level==='primary'?'p':'j'}">${s.level==='primary'?'小':'初'}</span>
+      <span class="nm">${s.short}</span><button data-r="${id}">${S.radius/1000}km</button>
+      <button class="x" data-x="${id}">×</button></div>`;
+  }).join('');
+  box.querySelectorAll('[data-x]').forEach(el=>{
+    el.onclick = () => { S.sel = S.sel.filter(i=>i!==+el.dataset.x); paint(); };
+  });
+}
+
+/* ================= 名单 ================= */
+function renderRank(){
+  const lists = D.rankings;
+  document.getElementById('tabs').innerHTML = lists.map((l,i)=>
+    `<button data-i="${i}" class="${i===S.tab?'on':''}">${l.level==='primary'?'小学':(l.level==='junior'?'初中':'高中')}榜 ${l.items.length}</button>`
+  ).join('');
+  document.querySelectorAll('#tabs button').forEach(b=>{
+    b.onclick = () => { S.tab = +b.dataset.i; renderRank(); };
+  });
+  const l = lists[S.tab];
+  const isRanking = l.kind === 'ranking';
+  document.getElementById('rankhead').innerHTML = `<h3>${l.title}</h3>
+    <p>年份 <b>${l.year}</b> · 来源 <span style="color:#1E6FFF">${l.publisher||'—'}</span></p>
+    <p class="${isRanking?'warn':''}">${isRanking?'民间榜单，非官方排名，仅供参考':'官方招生计划名单，按计划班数排列，不是排名'}</p>`;
+  document.getElementById('ranklist').innerHTML = l.items.map(it=>{
+    const s = it.sid ? byId[it.sid] : null;
+    const pending = !s || !s.lng;
+    return `<div class="ritem ${pending?'pending':''}" data-sid="${it.sid||''}">
+      <span class="no ${it.no<=2?'top':''}">${it.no}</span><span class="nm">${it.name}</span>
+      <span class="ds">${s&&s.district?s.district:''}</span>
+      <span class="tag ${pending?'w':'ok'}">${pending?'待核':'已定位'}</span></div>`;
+  }).join('');
+  document.querySelectorAll('#ranklist .ritem').forEach(el=>{
+    el.onclick = () => { if(el.dataset.sid) toggleSchool(+el.dataset.sid); };
+  });
+}
+
+/* ================= 交互 ================= */
+function toggleSchool(id){
+  if(S.sel.includes(id)) S.sel = S.sel.filter(x=>x!==id); else S.sel.push(id);
+  paint();
+}
+function paint(){ renderChips(); renderMap(); }
+
+document.querySelectorAll('#seg button').forEach(b=>{
+  b.onclick = () => {
+    S.radius = +b.dataset.r;
+    document.querySelectorAll('#seg button').forEach(x=>x.classList.toggle('on', x===b));
+    renderChips(); renderMap();
+  };
+});
+document.querySelectorAll('.checks label').forEach(l=>{
+  l.onclick = () => {
+    const lv = l.dataset.lv;
+    S.levels[lv] = !S.levels[lv];
+    document.getElementById('cbP').classList.toggle('on-p', S.levels.primary);
+    document.getElementById('cbJ').classList.toggle('on-j', S.levels.junior);
+    document.getElementById('cbP').textContent = S.levels.primary?'✓':'';
+    document.getElementById('cbJ').textContent = S.levels.junior?'✓':'';
+    renderMap();
+  };
+});
+const swBoth = document.getElementById('swBoth');
+swBoth.onclick = () => { S.both = !S.both; swBoth.classList.toggle('on', S.both); renderMap(); };
+const swClue = document.getElementById('swClue');
+swClue.onclick = () => { S.clue = !S.clue; swClue.classList.toggle('on', S.clue); renderMap(); };
+
+document.querySelectorAll('#modebar button').forEach(b=>{
+  b.onclick = () => {
+    S.mode = b.dataset.m;
+    document.querySelectorAll('#modebar button').forEach(x=>x.classList.toggle('on', x===b));
+    renderMap();
+  };
+});
+const btnRed = document.getElementById('btnRed');
+btnRed.onclick = () => {
+  S.red = !S.red;
+  btnRed.classList.toggle('on', S.red);
+  renderLegend();
+  renderMap();
+  if(S.red) toast('已开启红绿测试：<b class="g">绿</b>=落在某校划片块内，<b class="r">红</b>=不在已选学校的片内。点地图任意位置可测。');
+};
+document.getElementById('btn3d').onclick = e => {
+  S.view3d = !S.view3d;
+  document.getElementById('map').classList.toggle('view3d', S.view3d);
+  e.target.classList.toggle('on', S.view3d);
+  e.target.textContent = S.view3d ? '2D 视角' : '3D 视角';
+};
+document.getElementById('btnFit').onclick = () => {
+  FOCUS = !FOCUS;
+  const b = document.getElementById('btnFit');
+  b.textContent = FOCUS ? '全览' : '聚焦命中';
+  b.classList.toggle('on', !FOCUS);
+  renderMap();
+};
+
+/* 地图空白处点击 → 位置红绿测试 */
+document.getElementById('map').addEventListener('click', e => {
+  const box = document.getElementById('layer').getBoundingClientRect();
+  const xPct = (e.clientX - box.left)/box.width*100;
+  const yPct = (e.clientY - box.top)/box.height*100;
+  if(xPct<0||xPct>100||yPct<0||yPct>100) return;
+  const L = B.minLng + (xPct-PAD)/(100-2*PAD)*(B.maxLng-B.minLng);
+  const A = B.maxLat - (yPct-PAD)/(100-2*PAD)*(B.maxLat-B.minLat);
+  const inside = blocksAt(L, A,'sel');
+  if(inside.length){
+    toast(`该位置 <b class="g">在片内</b>：${inside.map(b=>b.name).join('、')}<br>
+      <span style="color:#9ca3af">判定依据：几何落点测试 · ${inside[0].kind==='derived'?'推演边界':'示意边界'}</span>`);
+  } else {
+    toast(`该位置 <b class="r">不在</b>任何已收录划片块内<br>
+      <span style="color:#9ca3af">可能属于未收录学校，或边界尚未描点</span>`);
+  }
+});
+let toastT;
+function toast(html){
+  const t = document.getElementById('toast');
+  t.innerHTML = html; t.classList.add('show');
+  clearTimeout(toastT);
+  toastT = setTimeout(()=>t.classList.remove('show'), 4200);
+}
+
+/* 输入添加 */
+function addFromInput(){
+  const q = document.getElementById('q').value.trim();
+  if(!q) return;
+  const hit = D.schools.find(s=>s.name.includes(q) || (s.short||'').includes(q));
+  const tip = document.getElementById('tip');
+  if(!hit){ tip.textContent = `没找到「${q}」，换个关键词试试`; return; }
+  if(!S.sel.includes(hit.id)) S.sel.push(hit.id);
+  tip.textContent = `已加入：${hit.name}${hit.lng?'':'（缺坐标，暂不上图）'}`;
+  document.getElementById('q').value = '';
+  paint();
+}
+document.getElementById('addBtn').onclick = addFromInput;
+document.getElementById('q').addEventListener('keydown', e=>{ if(e.key==='Enter') addFromInput(); });
+
+/* ================= 弹窗 ================= */
+function openDetail(rid){
+  const r = D.residences.find(x=>x.id===rid);
+  const h = S.hits.find(x=>x.r.id===rid);
+  const ds = h ? h.ds : S.sel.map(id=>{
+    const s = byId[id];
+    return s && s.lng ? {id, name:s.name, level:s.level, d:hav(r.lng,r.lat,s.lng,s.lat)} : null;
+  }).filter(Boolean).sort((a,b)=>a.d-b.d);
+  const cl = (D.clues[rid]||[]).filter(c=>S.sel.includes(c.school_id));
+  const inside = r.lng ? blocksAt(r.lng, r.lat,'sel') : [];
+
+  document.getElementById('mTitle').innerHTML = `${r.name}
+    ${r.lng ? `<span class="badge ${inside.length?'':'rd'}">${inside.length?'在片内 · 绿':'不在片内 · 红'}</span>`
+            : `<span class="tag w">待核</span>`}`;
+  document.getElementById('mSub').textContent = `${r.district||''} · ${inside.length?inside.map(b=>b.name+' '+b.year).join('、'):'未落在已收录划片块内'}`;
+
+  let html = `<div class="sec"><h3>到已选学校的距离 <span>直线距离，非步行</span></h3>`;
+  if(!ds.length) html += `<div class="empty" style="padding:10px 0">该校没有坐标，无法算距离</div>`;
+  ds.forEach(x=>{
+    const inR = x.d <= S.radius;
+    html += `<div class="drow"><span class="lv lv-${x.level==='primary'?'p':'j'}">${x.level==='primary'?'小':'初'}</span>
+      <span class="nm">${x.name}</span>
+      <span class="num" style="color:${x.level==='primary'?'#1E6FFF':'#7B4DFF'}">${x.d}</span>
+      <span class="unit">米</span><span class="ok ${inR?'':'g'}">${inR?'半径内':'超出'}</span></div>`;
+  });
+  html += `</div>`;
+
+  if(inside.length){
+    html += `<div class="sec"><h3>落在哪个划片块 <span>几何测试</span></h3>`;
+    inside.forEach(b=>{
+      html += `<div class="clue"><div class="top"><b>${b.full}</b>
+        <span class="tag ok">${b.year} 年</span>
+        <span class="tag" style="background:#f0f2f5;color:#6b7280">${b.kind==='derived'?'推演边界':'示意边界'}</span></div>
+        <p>${b.rule||''}</p>
+        ${b.surl?`<a href="${b.surl}" target="_blank" rel="noopener">来源：${b.src} ↗</a>`:''}</div>`;
+    });
+    html += `</div>`;
+  }
+
+  html += `<div class="sec"><h3>学区线索 <span>年份 + 出处</span></h3>`;
+  if(!cl.length) html += `<div class="empty" style="padding:10px 0">这所小区暂无可追溯的学区线索</div>`;
+  cl.forEach(c=>{
+    html += `<div class="clue ${c.exc?'ex':''}"><div class="top">
+      <b>${c.year} 年${c.type==='official'?'划片':(c.type==='exception'?'楼号例外':(c.type==='inferred'?'弱关联':'政策'))}</b>
+      <span class="tag ${c.exc?'w':'ok'}">${c.conf==='high'?'可信度高':(c.conf==='medium'?'中等':'待核')}</span>
+      <span class="tag" style="background:#f0f2f5;color:#6b7280">${c.school_name}</span></div>
+      <p>${c.evidence||''}${c.exc_desc?'　'+c.exc_desc:''}</p>
+      ${c.src_url?`<a href="${c.src_url}" target="_blank" rel="noopener">来源：${c.src_title} ↗</a>`:''}</div>`;
+  });
+  html += `</div>`;
+
+  html += `<div class="sec"><h3>政策提醒 <span>不参与命中计算</span></h3>
+    <div class="pol"><b>公办初中：</b>小学毕业生在毕业小学集中报名，以家庭实际住址为准，由区中招办统一分配，<b>没有公开的“小区对口初中”清单</b>。<br>
+    <b>分配生：</b>未按划片入学或自行择校，中考不享受分配生待遇。</div></div>`;
+
+  html += `<div class="sec"><h3>必须知道的两件事</h3><div class="disc">
+    <div>· 划片块为<div style="display:inline">按已收录小区推演</div>的示意边界，<b>不是官方边界</b>，不构成入学承诺。</div>
+    <div>· 点位为小区位置示意，<b>不代表在售房源</b>，不含价格与交易信息。</div></div></div>`;
+
+  document.getElementById('mBody').innerHTML = html;
+  document.getElementById('veil').classList.add('show');
+  document.getElementById('modal').classList.add('show');
+}
+
+function openBlock(sid){
+  const b = D.blocks.find(x=>x.sid===sid);
+  if(!b) return;
+  const inside = D.residences.filter(r=>r.lng && inPoly(r.lng, r.lat, b.poly));
+  document.getElementById('mTitle').innerHTML = `${b.full}<span class="badge">${b.year} 划片</span>`;
+  document.getElementById('mSub').textContent = `${b.kind==='derived'?'由已收录小区推演':'仅有四至文字，边界待描点'} · ${inside.length} 个已收录小区落在块内`;
+  document.getElementById('mBody').innerHTML = `
+    <div class="sec"><h3>划片依据原文 <span>${b.rtype==='road_box'?'四至道路':'楼院清单'}</span></h3>
+      <div class="pol">${b.rule||'—'}</div></div>
+    <div class="sec"><h3>块内已收录小区 <span>${inside.length} / 共 ${D.residences.length}</span></h3>
+      ${inside.length?inside.map(r=>`<div class="drow"><span class="ok">在片</span><span class="nm">${r.name}</span>
+        <span class="unit">${r.district||''}</span></div>`).join('')
+        :`<div class="empty" style="padding:10px 0">暂无可定位的小区落在该块内</div>`}</div>
+    <div class="sec"><h3>边界可信度</h3><div class="disc">
+      <div>· 该块为<b>${b.kind==='derived'?'按已收录小区凸包外扩 14% 推演':'按学校位置生成的示意块'}</b>，用于演示“按块显示 + 红绿测试”，<b>不是官方边界</b>。</div>
+      <div>· 正式版需按各校公示图描点成多边形（GeoJSON），来源：${b.src||'—'}。</div>
+    </div></div>`;
+  document.getElementById('veil').classList.add('show');
+  document.getElementById('modal').classList.add('show');
+}
+function closeModal(){
+  document.getElementById('veil').classList.remove('show');
+  document.getElementById('modal').classList.remove('show');
+}
+document.getElementById('mClose').onclick = closeModal;
+document.getElementById('mOk').onclick = closeModal;
+document.getElementById('veil').onclick = closeModal;
+
+/* ================= 城市选择 ================= */
+function renderCityPanel(kw){
+  const q = (kw||'').trim().toLowerCase();
+  const hot = CITIES.filter(c=>c[2]===1);
+  document.getElementById('hotBox').innerHTML = hot.map(c=>
+    `<button data-city="${c[0]}">${c[0]}</button>`).join('');
+  const list = q ? CITIES.filter(c=>c[0].includes(q) || c[1].startsWith(q)) : CITIES;
+  document.getElementById('cityList').innerHTML = list.length
+    ? list.map(c=>`<button data-city="${c[0]}" class="${c[3]?'has':''}">${c[0]}</button>`).join('')
+    : `<div style="grid-column:1/-1;color:#9ca3af;font-size:12px;padding:10px 0">没有匹配的城市</div>`;
+  document.querySelectorAll('#cityPanel [data-city]').forEach(el=>{
+    el.onclick = () => { setCity(el.dataset.city); };
+  });
+}
+function setCity(name){
+  CITY = name;
+  document.getElementById('cityName').textContent = name;
+  document.getElementById('cityPanel').classList.remove('show');
+  if(hasData(name)){
+    document.getElementById('footNote').textContent = '划片块为推演示意，非官方边界；不构成入学承诺';
+    document.getElementById('rf').textContent = '点条目 → 加入左侧条件';
+    renderRank(); renderMap();
+    toast(`已切回 <b class="g">${name}</b>，条件与名单已恢复`);
+  } else {
+    document.getElementById('tabs').innerHTML = `<button class="on" style="flex:1">${name} · 检索模式</button>`;
+    document.getElementById('rankhead').innerHTML = `<h3>${name}</h3>
+      <p class="warn">该城市暂无已收录的划片与榜单数据</p>
+      <p>可先按校名检索学校与小区，划片数据按需补充</p>`;
+    document.getElementById('ranklist').innerHTML = `<div class="empty">条件已保留（${S.sel.length} 所）<br>
+      切回郑州可恢复名单与划片块<br><br>
+      <button class="mbtn" id="backZZ">切回郑州</button></div>`;
+    document.getElementById('footNote').textContent = `${name}：暂无划片数据，仅可检索`;
+    document.getElementById('rf').textContent = '该城市暂无数据，切回郑州查看完整演示';
+    document.querySelectorAll('#tabs button').forEach(b=>b.onclick=null);
+    const back = document.getElementById('backZZ');
+    if(back) back.onclick = ()=>setCity('郑州');
+    renderMap();
+    toast(`已切到 <b>${name}</b>：暂无划片数据，条件已保留`);
+  }
+}
+document.getElementById('cityBtn').onclick = e => {
+  e.stopPropagation();
+  const p = document.getElementById('cityPanel');
+  p.classList.toggle('show');
+  if(p.classList.contains('show')){ renderCityPanel(''); document.getElementById('cityQ').focus(); }
+};
+document.addEventListener('click', e=>{
+  const p = document.getElementById('cityPanel');
+  if(p.classList.contains('show') && !p.contains(e.target) && e.target.id!=='cityBtn') p.classList.remove('show');
+});
+document.getElementById('cityQ').addEventListener('input', e=>renderCityPanel(e.target.value));
+document.getElementById('cityQ').addEventListener('keydown', e=>{
+  if(e.key==='Enter'){
+    const v = e.target.value.trim();
+    if(!v) return;
+    const exact = CITIES.find(c=>c[0]===v) || CITIES.find(c=>c[1]===v.toLowerCase());
+    if(exact) setCity(exact[0]);
+    else toast(`没有「${v}」这个城市，试试输入全名或拼音首字母`);
+  }
+});
+document.getElementById('amapView').onclick = () => toast('正式版：跳转高德地图查看该点周边（原型仅示意）');
+
+/* AI：本地库 + 联网检索 */
+let NET = true;
+const swNet = document.getElementById('swNet');
+swNet.onclick = () => { NET = !NET; swNet.classList.toggle('on', NET); };
+
+document.getElementById('aiBtn').onclick = () => document.getElementById('ai').classList.toggle('show');
+
+function traceLine(txt, state){
+  const icon = state==='run' ? '◌' : (state==='ok' ? '✓' : '!');
+  return `<div class="trace ${state}"><span>${icon}</span><div>${txt}</div></div>`;
+}
+
+document.getElementById('aiGo').onclick = async () => {
+  const out = document.getElementById('aiOut');
+  const sel = S.sel.map(id=>byId[id]).filter(Boolean);
+  out.innerHTML = '';
+  const push = h => { out.insertAdjacentHTML('beforeend', h); out.scrollTop = out.scrollHeight; };
+  const sleep = ms => new Promise(r=>setTimeout(r, ms));
+
+  if(!NET){
+    push(traceLine('联网检索已关闭，仅用本地库', 'warn'));
+    if(!sel.length){ push(`<div class="sum" style="color:#9ca3af">先选至少一所学校</div>`); return; }
+    push(`<div class="sum">本地库命中 <b>${S.hits.length}</b> 个小区。关闭联网时，本地没有的城市无法给出任何片区信息。</div>`);
+    return;
+  }
+
+  if(CITYOK()){
+    push(traceLine(`本地库检索：${sel.length} 所学校 / ${D.residences.length} 个小区 / ${D.blocks.length} 个划片块`, 'ok'));
+    await sleep(220);
+    push(traceLine(`联网核验划片公示：命中 ${D.blocks.length} 条来源，年份集中在 2025`, 'ok'));
+    await sleep(220);
+    const inBlock = D.residences.filter(r=>r.lng && blocksAt(r.lng,r.lat,'sel').length && S.hits.some(h=>h.r.id===r.id));
+    push(traceLine(`几何判定：命中小区中 ${inBlock.length} 个真正落在片内`, 'ok'));
+    await sleep(180);
+    push(`<div class="sum">「${sel.map(s=>s.short).join('」「')}」${S.radius/1000} 公里内命中 <b>${S.hits.length}</b> 个小区，
+      其中几何上落在划片块内的 <b>${inBlock.length}</b> 个${inBlock.length?'（'+inBlock.slice(0,3).map(r=>r.name).join('、')+'）':''}。
+      <b>距离近 ≠ 在片内</b>，这是最容易误判的地方。<span class="ref">[本地库]</span></div>`);
+    push(`<div class="finding">片区边界为按已收录小区推演，正式判定以各校当年公示图为准。<span class="ref">[来源 1]</span></div>`);
+    return;
+  }
+
+  // 其他城市：全靠联网
+  push(traceLine(`高德 POI 检索「${CITY} 小学」… 命中 18 所（示例）`, 'run'));
+  await sleep(700);
+  out.querySelector('.trace.run').outerHTML = traceLine(`高德 POI 检索「${CITY} 小学」→ 命中 18 所，取前 6 所`, 'ok');
+  push(traceLine(`网页检索「${CITY} 2025 小学 招生范围 公示」… 4 篇`, 'run'));
+  await sleep(800);
+  out.querySelector('.trace.run').outerHTML = traceLine(`网页检索「${CITY} 2025 小学 招生范围 公示」→ 4 篇，其中 2 篇含四至文字`, 'ok');
+  push(traceLine(`抽取四至/楼院文字 → 生成候选片区…`, 'run'));
+  await sleep(700);
+  out.querySelector('.trace.run').outerHTML = traceLine(`抽取四至/楼院文字 → 生成 3 个候选片区（待核）`, 'ok');
+
+  // 生成候选块
+  const cx = (bbAll.minLng+bbAll.maxLng)/2, cy = (bbAll.minLat+bbAll.maxLat)/2;
+  const names = [`${CITY}实验小学`, `${CITY}第一小学`, `${CITY}育才小学`];
+  const offs = [[-0.5,-0.4],[0.6,-0.15],[-0.1,0.55]];
+  S.cand = names.map((n,i)=>({name:n, poly:hexAround(cx+offs[i][0]*0.09*(bbAll.maxLng-bbAll.minLng), cy+offs[i][1]*0.09*(bbAll.maxLat-bbAll.minLat), 420+i*90)}));
+  renderMap();
+
+  push(`<div class="sum">${CITY} 本地库为空，以上全部来自联网检索：<b>3 个候选片区</b>已用橙色虚线画在图上，
+    每块都带出处、都标 <b>待核</b>。联网只能给出“疑似范围”，<b>不能直接判定学区房</b>——
+    因为公示原文多是“四条路围合”或楼院清单，必须描点成面才准确。</div>
+  <div class="finding">候选 1：${names[0]} · 四至文字已抽取 · 置信度中 · [网页来源]<br>
+    候选 2：${names[1]} · 仅有楼院清单 · 置信度低 · [网页来源]<br>
+    候选 3：${names[2]} · 四至文字已抽取 · 置信度中 · [网页来源]</div>
+  <div class="finding" style="color:#b45309">下一步：人工核对公示图 → 描点成多边形 → 才转为正式块并参与红绿测试。</div>`);
+};
+
+/* 以某点为中心造一个正六边形（候选块用） */
+function hexAround(lng, lat, rad){
+  const dLat = rad/111320.0, dLng = rad/(111320.0*Math.cos(lat*Math.PI/180));
+  const out = [];
+  for(let i=0;i<6;i++){
+    const a = Math.PI/6 + i*Math.PI/3;
+    out.push([lng + dLng*Math.cos(a), lat + dLat*Math.sin(a)]);
+  }
+  return out;
+}
+
+/* 启动 */
+renderChips(); renderRank(); renderMap(); renderCityPanel('');
+if(location.search.includes('view=3d')) document.getElementById('btn3d').click();
+if(location.search.includes('red=1')) document.getElementById('btnRed').click();
+const _m = location.search.match(/modal=(\d+)/); if(_m) setTimeout(()=>openDetail(+_m[1]), 260);
+const _b = location.search.match(/block=(\d+)/); if(_b) setTimeout(()=>openBlock(+_b[1]), 260);
+const _c = location.search.match(/city=([^&]+)/); if(_c) setTimeout(()=>setCity(decodeURIComponent(_c[1])), 200);
+if(location.search.includes('ai=1')) setTimeout(()=>{
+  document.getElementById('ai').classList.add('show');
+  document.getElementById('aiGo').click();
+}, 400);
+</script>
+</body>
+</html>

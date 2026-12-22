@@ -1,0 +1,1530 @@
+{
+ "district": "管城回族区",
+ "adcode": "410104",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑州市管城回族区梦想路小学",
+   "short_name": "梦想路小学",
+   "campus": null,
+   "address": "郑州市管城回族区金岱路107号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "小李庄路、金岱路以南；希望路以北；祥瑞路以东；建武路以西",
+     "east": {
+      "name": "建武路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "祥瑞路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "希望路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "小李庄路、金岱路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "evidence_quote": "按照管城回族区教育局统一部署，郑州市管城回族区梦想路小学就近入学招生范围是：小李庄路、金岱路以南，希望路以北，祥瑞路以东，建武路以西，富田九鼎华府4至10号院(9号院未建)，范围内市区常住户口的适龄儿童。",
+   "notes": "一条原文同时含四至与楼院清单，四至与units均按原文填写；小李庄路标注（未建成）。",
+   "items_2025": [
+    {
+     "type": "mixed",
+     "raw_text": "小李庄路、金岱路以南，希望路以北，祥瑞路以东，建武路以西，富田九鼎华府4至10号院(9号院未建)，范围内市区常住户口的适龄儿童。",
+     "east": {
+      "name": "建武路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "祥瑞路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "希望路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "小李庄路、金岱路",
+      "dir": "north"
+     },
+     "exclude": [
+      "富田九鼎华府9号院（未建）"
+     ],
+     "units": [
+      "富田九鼎华府4至10号院"
+     ],
+     "extra": "9号院未建，不在招生范围；招生对象为范围内市区常住户口的适龄儿童。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市管城回族区五里堡小学",
+   "short_name": "五里堡小学",
+   "campus": null,
+   "address": "郑州市管城回族区玉城街52号",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "北至金城街、南至航海路、西至紫荆山路、东至豫英路",
+     "east": {
+      "name": "豫英路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "紫荆山路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "航海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金城街",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "evidence_quote": "",
+   "notes": "页面正文为招生简章照片图片，无文字版招生范围；raw_text 留空，待取得可逐字核对的原文后补录。",
+   "items_2025": [
+    {
+     "type": "image_only",
+     "raw_text": "",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "公开页面仅张贴招生简章现场照片，未提供可复制的招生范围文字；四至与楼院清单未能从页面逐字核对，故不填写四至与units。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市管城回族区腾飞路七里河小学",
+   "short_name": "七里河小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "七里河村、美景鸿城、美林河畔、美景芳邻、紫阳嘉苑、万科美景龙堂适龄儿童",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "七里河村",
+      "美景鸿城",
+      "紫阳嘉苑"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "七里河小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区东三马路小学",
+   "short_name": "东三马路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "南关街办事处陇海路沿线、东三马路社区、锦荣商贸城周边家属院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "东三马路社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "东三马路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区东关小学",
+   "short_name": "东关小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "郑汴路以北、城北路以南、商城遗址（城墙）以东的管城区区域",
+     "east": null,
+     "west": {
+      "name": "商城遗址",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑汴路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "城北路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "城墙"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "东关小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区二里岗小学",
+   "short_name": "二里岗小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "魏河以东、龙源东六街以西、龙湖外环路以南、龙湖以北区域内",
+     "east": {
+      "name": "龙源东六街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "魏河",
+      "dir": "west"
+     },
+     "south": {
+      "name": "龙湖",
+      "dir": "south"
+     },
+     "north": {
+      "name": "龙湖外环路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "二里岗小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区紫荆山南路小学",
+   "short_name": "创新街小学澜湾/霞飞校区(紫荆山南路小学)",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "宇通路以南；中州大道以西；南水北调干渠以北；紫荆山南路以东范围内的绿都澜湾小区",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "紫荆山南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "南水北调干渠",
+      "dir": "south"
+     },
+     "north": {
+      "name": "宇通路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "创新街小学澜湾/霞飞校区（紫荆山南路小学）"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区文兴路小学",
+   "short_name": "创新街文兴路校区",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "文兴路以西、太白路以北、十八里河河道以东、南三环以南（永威城1～9期、绿地公园城、鑫苑国际新城南区）",
+     "east": {
+      "name": "文兴路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "十八里河河道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "太白路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "南三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "永威城1～9期",
+      "绿地公园城",
+      "鑫苑国际新城南区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "创新街文兴路校区"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区创新街紫荆小学",
+   "short_name": "创新街紫荆小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东至紫荆山南路；西至京广铁路；南至高压走廊（长江东路东延线）；北至陇海铁路南分支线",
+     "east": {
+      "name": "紫荆山南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广铁路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "高压走廊",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路南分支线",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "创新街紫荆小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区南关小学",
+   "short_name": "南关小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "紫荆山路以西、熊耳河以东、城南路以南、陇海路以北",
+     "east": {
+      "name": "紫荆山路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "熊耳河",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "城南路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "南关小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区南十里铺小学",
+   "short_name": "南十里铺小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "京广铁路以西、南三环以北的管城区范围（博瑞盛和苑、联合家园、永丰新都、春天花园、鑫苑城一号院、三号院、五号院、六号院、十号院、十二号院、东亚京尊、正商花都港湾、城南春天）",
+     "east": {
+      "name": "京广铁路",
+      "dir": "east"
+     },
+     "west": null,
+     "south": {
+      "name": "南三环",
+      "dir": "south"
+     },
+     "north": null,
+     "exclude": [],
+     "units": [
+      "博瑞盛和苑",
+      "联合家园",
+      "永丰新都",
+      "春天花园",
+      "鑫苑城一号院",
+      "三号院",
+      "五号院",
+      "六号院",
+      "十号院",
+      "十二号院",
+      "正商花都港湾",
+      "城南春天"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "南十里铺小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区南学街小学",
+   "short_name": "南学街小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "西大街以南、城南路以北、南大街以西、南顺城街以东（含中实小区）",
+     "east": {
+      "name": "南大街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "南顺城街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "城南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "西大街",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "含中实小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "南学街小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区南曹小学",
+   "short_name": "南曹小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "南曹村、曹庄、小湖、杨庄、郎庄等村庄社区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "南曹村",
+      "曹庄",
+      "杨庄",
+      "郎庄等村庄社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "南曹小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区回民第一小学",
+   "short_name": "回民第一小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "北下街街道办事处辖区内（北下街社区、清真寺小区、星月小区等）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "清真寺小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "回民第一小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区回民第二小学",
+   "short_name": "回民第二小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "自管城西街和管城后街交叉口起；沿管城后街向东过紫荆山路；再沿硝滩后街向东至老城墙；东自硝滩后街和老城墙交叉口起；沿着城墙向南过商城路；南自城东路和东大街交叉口起；再往西至管城街；西自东大街和管城街交叉口起；沿管城街向北；过商城路；沿管城西街向北至管城后街；附加:东大街和紫荆山路处的裕鸿花园(紫荆山路72号)东大街和职工路交叉处向东200米的中建文苑；东大街路南一排\"中凯城市之光\"商品楼",
+     "east": {
+      "name": "老城墙",
+      "dir": "east"
+     },
+     "west": null,
+     "south": null,
+     "north": {
+      "name": "后街",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "自管城西街和管城后街交叉口起",
+      "沿管城后街向东过紫荆山路",
+      "东自硝滩后街和老城墙交叉口起",
+      "沿着城墙向南过商城路",
+      "南自城东路和东大街交叉口起",
+      "再往西至管城街",
+      "西自东大街和管城街交叉口起",
+      "沿管城街向北",
+      "过商城路",
+      "东大街和紫荆山路处的裕鸿花园东大街和职工路交叉处向东200米的中建文苑",
+      "紫荆山路72号",
+      "东大街路南一排\"中凯城市之光\"商品楼"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "回民第二小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区小李庄小学",
+   "short_name": "小李庄小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "小李庄、方庄、棘针林及小侯庄辖区适龄儿童",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "小李庄",
+      "方庄"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "小李庄小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区星火路小学",
+   "short_name": "星火路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "富田九鼎公馆一二三号院；小姚庄新村；中岳俪景湾",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "富田九鼎公馆一二三号院",
+      "小姚庄新村",
+      "中岳俪景湾"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "星火路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区春晓小学",
+   "short_name": "春晓小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "南三环、新郑路、漓江路、紫荆山南路、贺江路、管城区西边界合围区域内的南刘庄社区、青翠路社区及绿都紫荆华庭社区；晴园、朗园、雅园、润园、和园、畅园、悦园、佳园；南刘庄新区（1、2号院）",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "青翠路社区及绿都紫荆华庭社区",
+      "晴园",
+      "朗园",
+      "雅园",
+      "润园",
+      "和园",
+      "畅园",
+      "悦园",
+      "佳园",
+      "南刘庄新区（2号院"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "春晓小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区果园路小学",
+   "short_name": "果园路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东至豫英路；南至紫东路；西至京广铁路、紫荆山南路（规划）；北至航海东路",
+     "east": {
+      "name": "豫英路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "京广铁路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "紫东路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "航海东路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "果园路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区港湾路小学",
+   "short_name": "港湾路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "雅美新居、和生公寓、未来名家、发展南郡、航海花园、中鼎翡翠晶典、蓝钻A～F区、63中家属院、亚神家属院、芦邢庄花苑、金色港湾、老蓝钻、中鼎翡翠小区、裕康嘉园",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "雅美新居",
+      "和生公寓",
+      "发展南郡",
+      "航海花园",
+      "63中家属院",
+      "亚神家属院",
+      "芦邢庄花苑",
+      "金色港湾",
+      "中鼎翡翠小区",
+      "裕康嘉园"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "港湾路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区漓江路小学",
+   "short_name": "漓江路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "南三环以南、新洲路以北、郑新路以东、中州大道以西合围区域内的适龄儿童",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "郑新路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "新洲路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "南三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "漓江路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区商都小学",
+   "short_name": "商都小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "①杨桥村：杨桥村的适龄儿童；②金岱园区部分区域：鼎瑞街以南、机场高速以西、南四环以北、文治路以东区域内",
+     "east": {
+      "name": "机场高速",
+      "dir": "east"
+     },
+     "west": {
+      "name": "文治路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "南四环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "鼎瑞街",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "①杨桥村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "管城回族区商都小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区外国语小学",
+   "short_name": "外国语小学(含货站街校区)",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东至中州大道；南至航海路；西至未来路；北至石化路（含石化路北侧",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "未来路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "航海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "石化路",
+      "dir": "north"
+     },
+     "exclude": [
+      "凤凰苑和凤凰台南花园）"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "管城回族区外国语小学（含货站街校区）"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区实验小学",
+   "short_name": "实验小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "阳光城1-3号院、5号院、6号院、8-10号院；宏鑫家园、永恒尚东、南曹乡教室家属院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "阳光城1-3号院",
+      "宏鑫家园",
+      "南曹乡教室家属院"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "管城回族区实验小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区紫东路小学",
+   "short_name": "紫东路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中州大道以西、南三环以北、十八里河河道东南合围区域",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": null,
+     "south": {
+      "name": "南三环",
+      "dir": "south"
+     },
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "紫东路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区逸夫小学",
+   "short_name": "逸夫小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "南至陇海铁路以南、新郑路以西、陇海铁路以北、管城区与二七区交界处以东的区域",
+     "east": {
+      "name": "新郑路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "与二七区交界处",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海铁路",
+      "dir": "south"
+     },
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "最新！郑州市管城区公办小学划片范围汇总（依据26年招生政策整理，2027年幼升小参考）",
+    "publisher": "陪跑船长 郑州中小学家长陪跑船",
+    "url": "",
+    "published": "2026-09-16",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\最新!郑州市管城区公办小学划片范围汇总(依据26年招生政策整理,2027年幼升小参考).txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "逸夫小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区银莺路小学",
+   "short_name": "银莺路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "紫南花园（东、西园）、永丰新城、耿庄南苑、耿庄北苑、澜庭1～3号院、湾景1～2号院",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "紫南花园",
+      "永丰新城",
+      "耿庄南苑",
+      "耿庄北苑",
+      "澜庭1～3号院",
+      "湾景1～2号院",
+      "西园"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "银莺路小学"
+   ]
+  },
+  {
+   "name": "郑州市管城回族区青山路小学",
+   "short_name": "青山路小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中州大道、郑新路立交桥以北、郑新路以东、新州路以南、中州大道以西",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "郑新路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑新路立交桥",
+      "dir": "south"
+     },
+     "north": {
+      "name": "新州路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "管城区2026年小学划片范围",
+    "publisher": "学考君助手 汇杰工作室",
+    "url": "",
+    "published": "2026-11-25",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\管城区2026年小学划片范围.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "青山路小学"
+   ]
+  }
+ ],
+ "unresolved": [
+  {
+   "name": "郑州市扶轮外国语学校",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。该校为九年一贯制学校，含小学部。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区东关小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区南学街小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区创新街小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区工人第二新村小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区东三马路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区南关小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区逸夫小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区二里岗小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区外国语小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区实验小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区南十里铺小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区港湾路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区回民第一小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区回民第二小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区南曹小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区商都小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区小李庄小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到南曹办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区席村小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区毕河小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区张华楼小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区野曹小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区王司李小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区星火路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到金岱办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区创新街花溪小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区金盛路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区长青路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区柴郭小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区南小李庄小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区大王庄小学",
+   "reason": "未检索到2025年招生范围公示原文；乡镇校公开网页无可逐字核对的村/社区清单文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区阳光实验小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区腾飞路七里河小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区文兴路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区昌华路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区外国语牧歌小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区春晓小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区求知路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区创新街紫荆小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区银莺路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区紫东路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区漓江路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区青山路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页仅在政策表中对应到十八里河办事处，非划片原文，无可逐字核对的范围文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区外国语浔江路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区果园路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区建兴路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区第二实验小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区紫荆山南路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区和润路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  },
+  {
+   "name": "郑州市管城回族区尚德路小学",
+   "reason": "未检索到2025年招生范围公示原文；公开网页无可逐字核对的划片文字。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144717.shtm"
+   }
+  }
+ ],
+ "coverage": {
+  "public_primary_total": 54,
+  "with_text": 1,
+  "four_side_full": 0,
+  "image_only": 1,
+  "note": "官方口径：2025年管城区共54所小学招生、265个班（来源：郑州教育信息网中招直通车 https://ztc.zzedu.net.cn/zskx/08/31275388.shtml）。本次仅在公开可打开网页检索到2所：梦想路小学含可逐字核对的文字范围（mixed，四至+楼院），五里堡小学仅招生简章照片（image_only）。本地宝公办名录页枚举到51所；其余学校通知主要经微信公众号/现场公示发布，公开网页未提供可复制的招生范围文字，未能逐字核对，列入unresolved。12个进城务工人员随迁子女报名点在政策表中仅对应到办事处，不等于划片原文，未作为范围语料收录。乡镇校（南曹、席村、毕河、张华楼、野曹、王司李、柴郭、大王庄等）公开渠道未见2025年村/社区清单原文。"
+ },
+ "unresolved_names": [
+  "创新街团结路校区",
+  "十八里河中心小学",
+  "管城回族区工二村小学"
+ ]
+}

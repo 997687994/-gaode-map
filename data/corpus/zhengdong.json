@@ -1,0 +1,2134 @@
+{
+ "district": "郑东新区",
+ "adcode": "410100",
+ "year": 2025,
+ "schools": [
+  {
+   "name": "郑东新区永盛小学",
+   "short_name": "永盛小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "郑开大道以南；杨桥大道以西；郑汴物流通道以北；永顺路以东",
+     "east": {
+      "name": "杨桥大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "永顺路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑汴物流通道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "郑开大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "01招生范围：郑开大道以南，杨桥大道以西，郑汴物流通道以北，永顺路以东。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "郑开大道以南，杨桥大道以西，郑汴物流通道以北，永顺路以东。",
+     "east": {
+      "name": "永顺路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "杨桥大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑汴物流通道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "郑开大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区龙腾小学",
+   "short_name": "龙腾小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "如意西路以西，众意路以东，北三环以南，龙湖内环南路以北。",
+     "east": {
+      "name": "众意路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "如意西路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "北三环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "龙湖内环南路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144601.shtm",
+    "publisher": "郑州市郑东新区龙腾小学",
+    "title": "2025年郑州市郑东新区龙腾小学现场招生指南",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "3、招生划片范围 如意西路以西，众意路以东，北三环以南，龙湖内环南路以北。",
+   "notes": ""
+  },
+  {
+   "name": "河南省第二实验中学小学部",
+   "short_name": "二实验小学部",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东三环以东；博学路以西；薛夏南街以南；北三环以北区域的商品住宅区",
+     "east": {
+      "name": "博学路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东三环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "北三环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "薛夏南街",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "01 报名范围 按照郑东新区教育局统一部署，河南省第二实验中学小学部就近入学招生范围是：东三环以东，博学路以西，薛夏南街以南，北三环以北区域的商品住宅区。",
+   "notes": "省属公办学校，在郑东新区辖区内招生。",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "按照郑东新区教育局统一部署，河南省第二实验中学小学部就近入学招生范围是：东三环以东，博学路以西，薛夏南街以南，北三环以北区域的商品住宅区。",
+     "east": {
+      "name": "东三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "博学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "薛夏南街",
+      "dir": "south"
+     },
+     "north": {
+      "name": "北三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "限商品住宅区"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区杨桥中心小学",
+   "short_name": "杨桥中心小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "郑东新区杨桥办事处万滩村及镇上务工人员随迁子女",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "杨桥办事处万滩村",
+      "镇上务工人员随迁子女"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144612.shtm",
+    "publisher": "郑东新区杨桥中心小学",
+    "title": "2025年郑东新区杨桥中心小学一年级新生入学报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生区域 郑东新区杨桥办事处万滩村及镇上务工人员随迁子女",
+   "notes": "乡镇校，仅按村/随迁子女描述，无四至。"
+  },
+  {
+   "name": "郑东新区春华学校教育集团(商鼎校区)",
+   "short_name": "春华学校商鼎校区",
+   "campus": "商鼎校区",
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "七里河南路以南，商都路以北，东四环以西，东三环以东(所属辖区包括商都嘉园1-4号院、恒兴嘉苑、碧桂园天琴湾)",
+     "east": {
+      "name": "东三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东四环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "七里河南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商都路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "商都嘉园1-4号院",
+      "恒兴嘉苑",
+      "碧桂园天琴湾"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144613.shtm",
+    "publisher": "郑州市郑东新区春华学校教育集团商鼎校区",
+    "title": "2025年郑州市郑东新区春华学校教育集团商鼎校区一年级入学报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "二、招生区域 七里河南路以南，商都路以北，东四环以西，东三环以东(所属辖区包括商都嘉园1-4号院、恒兴嘉苑、碧桂园天琴湾)",
+   "notes": "",
+   "alias_names": [
+    "郑东新区春华学校教育集团（商鼎校区）"
+   ]
+  },
+  {
+   "name": "郑东新区永平路小学",
+   "short_name": "永平路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "农业南路以西、商都路以南、七里河南路以东、陇海铁路以北",
+     "east": {
+      "name": "农业南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "七里河南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海铁路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商都路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "05招生范围 农业南路以西、商都路以南、七里河南路以东、陇海铁路以北。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "农业南路以西、商都路以南、七里河南路以东、陇海铁路以北。",
+     "east": {
+      "name": "七里河南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "农业南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "商都路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区龙子湖小学",
+   "short_name": "龙子湖小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "报名须知中招生范围仅附片区示意图，未提取到文字边界；示意图边界涉及博学路、艺慧街、北三环东沿、贾鲁河一线。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144615.shtm",
+    "publisher": "郑东新区龙子湖小学",
+    "title": "2025年郑东新区龙子湖小学一年级新生线下招生公告",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "5、招生范围（其后仅附示意图，无文字）",
+   "notes": "只有示意图，无可核验文字四至。"
+  },
+  {
+   "name": "郑东新区美秀小学",
+   "short_name": "美秀小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "东四环以东;郑开大道以南;芦医庙大街以西;郑汴物流通道以北。包括以下小区：中建翰林苑、亚新紫藤公馆、尚景锦园、尚景佳园、尚景秀园、尚景和园、尚景华园。",
+     "east": {
+      "name": "东四环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "芦医庙大街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑开大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "郑汴物流通道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "中建翰林苑",
+      "亚新紫藤公馆",
+      "尚景锦园",
+      "尚景佳园",
+      "尚景秀园",
+      "尚景和园",
+      "尚景华园"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144617.shtm",
+    "publisher": "郑州市郑东新区美秀小学",
+    "title": "2025年郑州市郑东新区美秀小学秋季一年级新生现场报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "招生范围 东四环以东;郑开大道以南;芦医庙大街以西;郑汴物流通道以北。包括以下小区：中建翰林苑、亚新紫藤公馆、尚景锦园、尚景佳园、尚景秀园、尚景和园、尚景华园。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区龙翼小学",
+   "short_name": "龙翼小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "龙源路以东；龙源东六街以西；龙湖外环路以南；龙湖以北区域内适龄儿童",
+     "east": {
+      "name": "龙源东六街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "龙源路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "龙湖",
+      "dir": "south"
+     },
+     "north": {
+      "name": "龙湖外环路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "二、招生范围 龙源路以东，龙源东六街以西，龙湖外环路以南，龙湖以北区域内适龄儿童。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "龙源路以东，龙源东六街以西，龙湖外环路以南，龙湖以北区域内适龄儿童。",
+     "east": {
+      "name": "龙源路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "龙源东六街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "龙湖外环路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "龙湖",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "清华附中郑州学校",
+   "short_name": "清华附中郑州学校",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "龙源路以西，龙津路以东，龙湖外环北路以南，龙湖内环北路以北区域。",
+     "east": {
+      "name": "龙津路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "龙源路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "龙湖外环北路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "龙湖内环北路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144619.shtm",
+    "publisher": "清华附中郑州学校",
+    "title": "2025年清华附中郑州学校秋季小学一年级新生报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "二、招生范围 龙源路以西，龙津路以东，龙湖外环北路以南，龙湖内环北路以北区域。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区云台小学",
+   "short_name": "云台小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "凤栖街以东、郑汴物流通道以南、万三公路以西、陇海铁路以北，在此围合区域内的适龄儿童入云台小学就读;",
+     "east": {
+      "name": "凤栖街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "万三公路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑汴物流通道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "杜桥村",
+      "大陈村",
+      "小陈村",
+      "白沙村",
+      "堤刘村",
+      "赤兔马村",
+      "毕桥村"
+     ],
+     "extra": "另设协调范围：锦绣家苑、郑东新世界、雁鸣小区一期、东润城臻园、东润城璞园、商都锦城、凤栖苑本着就近入学的原则，此区域内的适龄儿童协调至云台小学就读。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144620.shtm",
+    "publisher": "郑州市郑东新区云台小学",
+    "title": "2025年郑州市郑东新区云台小学秋季一年级报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "五、招生范围 凤栖街以东、郑汴物流通道以南、万三公路以西、陇海铁路以北，在此围合区域内的适龄儿童入云台小学就读; 六、协调范围 锦绣家苑、郑东新世界、雁鸣小区一期、东润城臻园、东润城璞园、商都锦城、凤栖苑本着就近入学的原则，此区域内的适龄儿童协调至云台小学就读。",
+   "notes": "围合区域内拆迁安置村名单见报名材料部分；协调范围为非围合区域内就近协调入学。"
+  },
+  {
+   "name": "郑东新区蒲公英小学",
+   "short_name": "蒲公英小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "农业南路以东，东风南路以西，商都路以南，陇海路以北;绿地新里花园二期6号楼。",
+     "east": {
+      "name": "农业南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东风南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "商都路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "绿地新里花园二期6号楼"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144621.shtm",
+    "publisher": "郑东新区蒲公英小学",
+    "title": "2025郑州市郑东新区蒲公英小学一年级现场报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "二、招生范围 农业南路以东，东风南路以西，商都路以南，陇海路以北;绿地新里花园二期6号楼。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区鸿雁小学",
+   "short_name": "鸿雁小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "万三路以西，凤栖街以东，吉瑞路以南，郑开大道以北区域及智慧城云著(凤栖街与郑开大道交叉口向北200米路西)。",
+     "east": {
+      "name": "凤栖街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "万三路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "吉瑞路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "郑开大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "智慧城云著(凤栖街与郑开大道交叉口向北200米路西)"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144622.shtm",
+    "publisher": "郑东新区鸿雁小学",
+    "title": "2025年郑东新区鸿雁小学一年级新生线下报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "03招生区域 万三路以西，凤栖街以东，吉瑞路以南，郑开大道以北区域及智慧城云著(凤栖街与郑开大道交叉口向北200米路西)。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区昆丽河小学",
+   "short_name": "昆丽河小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "龙湖外环路东风东路以西，九如路以东，东风东路以南，龙湖外环路平安大道以北区域。",
+     "east": {
+      "name": "九如路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "龙湖外环路东风东路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "东风东路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "龙湖外环路平安大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144624.shtm",
+    "publisher": "郑州市郑东新区昆丽河小学",
+    "title": "2025年郑州市郑东新区昆丽河小学新生入学现场报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "三、招生范围 龙湖外环路东风东路以西，九如路以东，东风东路以南，龙湖外环路平安大道以北区域。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区龙翼第二小学",
+   "short_name": "龙翼第二小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "龙源东六街、龙湖中环路、明德街、龙湖外环路合围区域。",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "四条道路合围，原文未标明各边方位。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144625.shtm",
+    "publisher": "郑东新区龙翼第二小学",
+    "title": "2025年郑东新区龙翼第二小学一年级新生现场报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "学校辖区范围 龙源东六街、龙湖中环路、明德街、龙湖外环路合围区域。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区普惠路小学",
+   "short_name": "普惠路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东风南路以东，东三环以西，七里河南路以南，商都路以北。",
+     "east": {
+      "name": "东风南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东三环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "七里河南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商都路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144626.shtm",
+    "publisher": "郑东新区普惠路小学",
+    "title": "2025年郑州市郑东新区普惠路小学秋季一年级新生现场报名温馨提醒",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "三、招生范围 东风南路以东，东三环以西，七里河南路以南，商都路以北。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区康宁小学",
+   "short_name": "康宁小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "image_only",
+     "raw_text": "",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [],
+     "extra": "招生范围仅附片区示意图（原康平路第二小学），未提取到文字四至；示意图涉及农业南路、东风南路、商鼎路、康宁街、商都路、黄河南路一线。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144627.shtm",
+    "publisher": "康宁小学",
+    "title": "2025年郑州市郑东新区康宁小学新生入学现场报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "三、招生范围（其后仅附示意图，无文字）",
+   "notes": "只有示意图，无可核验文字四至。"
+  },
+  {
+   "name": "郑东新区康平小学",
+   "short_name": "康平小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "农业南路以东、东风南路以西、康宁街以南、商都路以北的范围区域。",
+     "east": {
+      "name": "农业南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东风南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "康宁街",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商都路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144628.shtm",
+    "publisher": "郑东新区康平小学",
+    "title": "2025年郑州市郑东新区康平小学一年级新生报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "二、招生范围 农业南路以东、东风南路以西、康宁街以南、商都路以北的范围区域。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区龙岗小学",
+   "short_name": "龙岗小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "贾岗社区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "贾岗社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "1.辖区范围：贾岗社区",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "units",
+     "raw_text": "1.辖区范围：贾岗社区",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "贾岗社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区永昌小学",
+   "short_name": "永昌小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "按照郑州市郑东新区教育文化体育局统一部署，郑州市郑东新区永昌小学就近入学招生范围是：郑开大道以南，永顺路以西，绿博大道以北，芦医庙大街以东。",
+     "east": {
+      "name": "芦医庙大街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "永顺路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑开大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "绿博大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144637.shtm",
+    "publisher": "郑东新区永昌小学",
+    "title": "2025年郑州市郑东新区永昌小学一年级新生入学现场报名须知",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "三、报名范围 按照郑州市郑东新区教育文化体育局统一部署，郑州市郑东新区永昌小学就近入学招生范围是：郑开大道以南，永顺路以西，绿博大道以北，芦医庙大街以东。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区河南大学附属学校",
+   "short_name": "河大附校",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "郑东新区东四环以西；明理路以东；贾鲁街以南；北三环以北区域",
+     "east": {
+      "name": "东四环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "明理路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "北三环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "贾鲁街",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "三、招生范围 郑东新区东四环以西，明理路以东，贾鲁街以南，北三环以北区域。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "郑东新区东四环以西，明理路以东，贾鲁街以南，北三环以北区域。",
+     "east": {
+      "name": "明理路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东四环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "贾鲁街",
+      "dir": "south"
+     },
+     "north": {
+      "name": "北三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区聚源路小学教育集团聚源校区",
+   "short_name": "聚源路小学聚源校区",
+   "campus": "聚源校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中州大道以东、金水东路以南、民生路客文一街以西、商鼎路以北和聚源路以东、商鼎路以南、七里河以西、商都路以北区域",
+     "east": {
+      "name": "民生路客文一街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "中州大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "商鼎路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金水东路",
+      "dir": "north"
+     },
+     "exclude": [
+      "永威翡翠城)"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "二、划片范围 中州大道以东、金水东路以南、民生路客文一街以西、商鼎路以北和聚源路以东、商鼎路以南、七里河以西、商都路以北区域。(不含永威翡翠城)",
+   "notes": "原文为两块并集，已按条拆分，未合并成单一四至；永威翡翠城排除。",
+   "items_2025": [
+    {
+     "type": "mixed",
+     "raw_text": "中州大道以东、金水东路以南、民生路客文一街以西、商鼎路以北",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "民生路客文一街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金水东路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商鼎路",
+      "dir": "north"
+     },
+     "exclude": [
+      "永威翡翠城"
+     ],
+     "units": [],
+     "extra": "多块并集（与下一条范围并为招生整体，原文以“和”连接）。"
+    },
+    {
+     "type": "mixed",
+     "raw_text": "聚源路以东、商鼎路以南、七里河以西、商都路以北区域。(不含永威翡翠城)",
+     "east": {
+      "name": "聚源路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "七里河",
+      "dir": "west"
+     },
+     "south": {
+      "name": "商鼎路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商都路",
+      "dir": "north"
+     },
+     "exclude": [
+      "永威翡翠城"
+     ],
+     "units": [],
+     "extra": "多块并集（与上一条范围并为招生整体，原文以“和”连接）。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑州市第四十七中学教育集团郑东思贤学校(小学部)",
+   "short_name": "思贤学校小学部",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "万三路以西，凤栖街以东，吉瑞路以北，金梁大道以南区域。",
+     "east": {
+      "name": "凤栖街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "万三路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金梁大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "吉瑞路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144652.shtm",
+    "publisher": "郑州四十七中学教育集团 郑东思贤学校",
+    "title": "2025年郑东思贤学校小学部招生线下报名须知",
+    "published": "2025-08-20",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "二、招生范围 万三路以西，凤栖街以东，吉瑞路以北，金梁大道以南区域。",
+   "notes": "",
+   "alias_names": [
+    "郑州市第四十七中学教育集团郑东思贤学校（小学部）"
+   ]
+  },
+  {
+   "name": "郑东新区聚源路小学通泰校区",
+   "short_name": "聚源路小学通泰校区",
+   "campus": "通泰校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "招生范围：中州大道以东；商鼎路以南；聚源路以西；商都路以北。（包含永威翡翠城）",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "聚源路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "商鼎路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "商都路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "永威翡翠城"
+     ],
+     "extra": "本校区包含永威翡翠城，与聚源校区排除项相对。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144653.shtm",
+    "publisher": "郑东新区聚源路小学通泰校区",
+    "title": "2025年郑东新区聚源路小学通泰校区新生入学现场报名须知",
+    "published": "2025-08-20",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "一、学校招生范围 招生范围：中州大道以东；商鼎路以南；聚源路以西；商都路以北。（包含永威翡翠城）",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区畅和街小学",
+   "short_name": "畅和街小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "招生划片范围：东风南路以东、东三环以西、熊儿河路以南、金水东路以北。",
+     "east": {
+      "name": "东风南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东三环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "熊儿河路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金水东路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144654.shtm",
+    "publisher": "郑东新区畅和街小学",
+    "title": "2025年郑州市郑东新区畅和街小学一年级新生入学现场报名须知",
+    "published": "2025-08-20",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "三、招生范围 招生划片范围：东风南路以东、东三环以西、熊儿河路以南、金水东路以北。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区新城小学",
+   "short_name": "新城小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "通惠路以西；物流通道以南；铁路以北；前程大道以东区域；已交房且入住的小区",
+     "east": {
+      "name": "通惠路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "前程大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "铁路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "物流通道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "已交房且入住的小区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "招生范围 通惠路以西，物流通道以南，铁路以北，前程大道以东区域，已交房且入住的小区。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "通惠路以西，物流通道以南，铁路以北，前程大道以东区域，已交房且入住的小区。",
+     "east": {
+      "name": "前程大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "通惠路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "物流通道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "铁路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "仅限已交房且入住的小区。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区外国语学校教育集团九如校区",
+   "short_name": "外国语学校九如校区",
+   "campus": "九如校区",
+   "address": "九如东路与黄河东路交叉口向西100米路北",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中州大道以东、黄河东路以南以西、金水东路以北区域。",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "黄河东路",
+      "dir": "west"
+     },
+     "south": null,
+     "north": {
+      "name": "金水东路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "原文“黄河东路以南以西”表述不完整，未擅自补全。"
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144743.shtm",
+    "publisher": "郑东新区外国语学校",
+    "title": "2025年郑州市郑东新区外国语学校九如校区招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "二、招生范围 中州大道以东、黄河东路以南以西、金水东路以北区域。",
+   "notes": "报名分社区：如意湖办事处商务区社区、祭城路办事处黄河南路社区。"
+  },
+  {
+   "name": "郑东新区外国语学校教育集团龙翔校区",
+   "short_name": "外国语学校龙翔校区",
+   "campus": "龙翔校区",
+   "address": "龙湖外环东路与陈岗街交叉口向西100米路南",
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "北三环以南；东三环以西；东风渠以北；东运河与龙湖内环东路以西区域",
+     "east": {
+      "name": "东三环",
+      "dir": "east"
+     },
+     "west": null,
+     "south": {
+      "name": "东风渠",
+      "dir": "south"
+     },
+     "north": {
+      "name": "北三环",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "二、招生范围 北三环以南，东三环以西，东风渠以北，东运河与龙湖内环东路以西区域。",
+   "notes": "",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "北三环以南，东三环以西，东风渠以北，东运河与龙湖内环东路以西区域。",
+     "east": null,
+     "west": {
+      "name": "东三环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "北三环",
+      "dir": "south"
+     },
+     "north": {
+      "name": "东风渠",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": "原文东边界为“东运河与龙湖内环东路以西”，未拆成单边道路。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区龙源小学",
+   "short_name": "龙源小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "龙津路以西，中州大道以东，连霍高速以南，魏河以北的区域(龙文嘉苑社区)。",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "龙津路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "连霍高速",
+      "dir": "south"
+     },
+     "north": {
+      "name": "魏河",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "龙文嘉苑社区"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144745.shtm",
+    "publisher": "郑东新区龙源小学",
+    "title": "2025年郑州市郑东新区龙源小学招生范围及报名须知",
+    "published": "2025-08-21",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "02招生范围 龙津路以西，中州大道以东，连霍高速以南，魏河以北的区域(龙文嘉苑社区)。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区艺术小学",
+   "short_name": "艺术小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中州大道以东、七里河以西、商都路以南、陇海铁路线以北。",
+     "east": {
+      "name": "中州大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "七里河",
+      "dir": "west"
+     },
+     "south": {
+      "name": "商都路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海铁路线",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144606.shtm",
+    "publisher": "郑州市郑东新区艺术小学",
+    "title": "2025年郑州市郑东新区艺术小学一年级新生现场报名指南",
+    "published": "2025-08-19",
+    "kind": "school_notice"
+   },
+   "evidence_quote": "辖区范围 中州大道以东、七里河以西、商都路以南、陇海铁路线以北。",
+   "notes": ""
+  },
+  {
+   "name": "郑东新区文苑学校教育集团(小学部)文苑校区",
+   "short_name": "文苑学校文苑校区",
+   "campus": "文苑校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东三环以东，东四环以西，文苑北路（魏河）以南，平安大道以北区域。",
+     "east": {
+      "name": "东三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东四环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "文苑北路（魏河）",
+      "dir": "south"
+     },
+     "north": {
+      "name": "平安大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://m.sohu.com/a/925725831_121118947/",
+    "publisher": "顶端新闻·考学君（据学校公示整理）",
+    "title": "最新，2025郑州市区小学划片范围公布(持续更新中)",
+    "published": "2025-08-19",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "郑东新区文苑学校教育集团（小学部）文苑校区 划片范围：东三环以东，东四环以西，文苑北路（魏河）以南，平安大道以北区域。",
+   "notes": "聚合站转引学校公示，未取得学校公众号/本地宝单校页原文链接。",
+   "alias_names": [
+    "郑东新区文苑学校教育集团（小学部）文苑校区"
+   ]
+  },
+  {
+   "name": "郑东新区春华学校教育集团(春华校区)",
+   "short_name": "春华学校春华校区",
+   "campus": "春华校区",
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东四环以西；东三环-金水东路-博学路以东；平安大道以南；七里河南路-文苑南路以北；正商铂钻、新芒果和郡、未来华庭、安和小区、瀚海晴宇、晖达新天地",
+     "east": {
+      "name": "东四环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东三环-金水东路-博学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "七里河南路-文苑南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "平安大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "新芒果和郡",
+      "未来华庭",
+      "安和小区"
+     ],
+     "extra": "：河南中医药大学、河南司法警官职业学院、河南财经政法大学、河南警察学院"
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "郑东新区春华学校教育集团（春华校区）划片范围：东四环以西，东三环-金水东路-博学路以东，平安大道以南，七里河南路-文苑南路以北，具体包括：河南中医药大学、河南司法警官职业学院、河南财经政法大学、河南警察学院；正商铂钻、新芒果和郡、未来华庭、安和小区、瀚海晴宇、晖达新天地。",
+   "notes": "聚合站转引学校公示。",
+   "items_2025": [
+    {
+     "type": "mixed",
+     "raw_text": "东四环以西，东三环-金水东路-博学路以东，平安大道以南，七里河南路-文苑南路以北，具体包括：河南中医药大学、河南司法警官职业学院、河南财经政法大学、河南警察学院；正商铂钻、新芒果和郡、未来华庭、安和小区、瀚海晴宇、晖达新天地。",
+     "east": {
+      "name": "东三环-金水东路-博学路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东四环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "平安大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "七里河南路-文苑南路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "河南中医药大学",
+      "河南司法警官职业学院",
+      "河南财经政法大学",
+      "河南警察学院",
+      "正商铂钻",
+      "新芒果和郡",
+      "未来华庭",
+      "安和小区",
+      "瀚海晴宇",
+      "晖达新天地"
+     ],
+     "extra": ""
+    }
+   ],
+   "year_2026": true,
+   "alias_names": [
+    "郑东新区春华学校教育集团（春华校区）"
+   ]
+  },
+  {
+   "name": "郑东新区春华学校教育集团(华水校区)",
+   "short_name": "春华学校华水校区",
+   "campus": "华水校区",
+   "address": null,
+   "items": [
+    {
+     "type": "mixed",
+     "raw_text": "博学路以西，东三环以东，平安大道以南，东风渠以北区域。（华北水利水电大学和郑州航空工业管理学院两所高校的教职工子女）",
+     "east": {
+      "name": "东三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "博学路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "平安大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "东风渠",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "华北水利水电大学教职工子女",
+      "郑州航空工业管理学院教职工子女"
+     ],
+     "extra": "限两所高校教职工子女。"
+    }
+   ],
+   "source": {
+    "url": "https://m.sohu.com/a/925725831_121118947/",
+    "publisher": "顶端新闻·考学君（据学校公示整理）",
+    "title": "最新，2025郑州市区小学划片范围公布(持续更新中)",
+    "published": "2025-08-19",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "春华学校教育集团（华水校区）划片范围：博学路以西，东三环以东，平安大道以南，东风渠以北区域。（华北水利水电大学和郑州航空工业管理学院两所高校的教职工子女）",
+   "notes": "聚合站转引学校公示。",
+   "alias_names": [
+    "郑东新区春华学校教育集团（华水校区）"
+   ]
+  },
+  {
+   "name": "郑东新区众意路小学",
+   "short_name": "众意路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东至九如路以西；西至中州大道以东；南到龙湖外环南路以北；北到东风路以南；（绿城百合、和谐小区、祥和花园、北大花园、紫金苑、古德佳苑、联盟新城、温哥华山庄、双河湾、中油运河上郡、中凯铂宫、顺驰第一大街沁水湾、舒水湾、逸水湾、水月湾）",
+     "east": {
+      "name": "九如路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "中州大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "龙湖外环南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "东风路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "绿城百合",
+      "和谐小区",
+      "祥和花园",
+      "北大花园",
+      "紫金苑",
+      "古德佳苑",
+      "联盟新城",
+      "温哥华山庄",
+      "双河湾",
+      "中油运河上郡",
+      "顺驰第一大街沁水湾",
+      "舒水湾",
+      "逸水湾",
+      "水月湾"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "郑东新区众意路小学 划片范围：东至九如路以西，西至中州大道以东，南到龙湖外环南路以北，北到东风路以南。（绿城百合、和谐小区、祥和花园、北大花园、紫金苑、古德佳苑、联盟新城、温哥华山庄、双河湾、中油运河上郡、中凯铂宫、顺驰第一大街沁水湾、舒水湾、逸水湾、水月湾）",
+   "notes": "聚合站转引学校公示。",
+   "items_2025": [
+    {
+     "type": "mixed",
+     "raw_text": "东至九如路以西，西至中州大道以东，南到龙湖外环南路以北，北到东风路以南。（绿城百合、和谐小区、祥和花园、北大花园、紫金苑、古德佳苑、联盟新城、温哥华山庄、双河湾、中油运河上郡、中凯铂宫、顺驰第一大街沁水湾、舒水湾、逸水湾、水月湾）",
+     "east": {
+      "name": "九如路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "中州大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "龙湖外环南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "东风路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "绿城百合",
+      "和谐小区",
+      "祥和花园",
+      "北大花园",
+      "紫金苑",
+      "古德佳苑",
+      "联盟新城",
+      "温哥华山庄",
+      "双河湾",
+      "中油运河上郡",
+      "中凯铂宫",
+      "顺驰第一大街沁水湾",
+      "舒水湾",
+      "逸水湾",
+      "水月湾"
+     ],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区九年制实验学校",
+   "short_name": "九年制实验学校",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "中兴南路以西；东风南路以东；永平路以南；陇海路以北区域",
+     "east": {
+      "name": "中兴南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东风南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "陇海路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "永平路",
+      "dir": "north"
+     },
+     "exclude": [
+      "卢浮公馆2期6号楼和国龙怡园2期）"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "郑东新区九年制实验学校 划片范围：中兴南路以西，东风南路以东，永平路以南，陇海路以北区域。（不含卢浮公馆2期6号楼和国龙怡园2期）",
+   "notes": "聚合站转引学校公示。",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "中兴南路以西，东风南路以东，永平路以南，陇海路以北区域。（不含卢浮公馆2期6号楼和国龙怡园2期）",
+     "east": {
+      "name": "东风南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "中兴南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "永平路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "陇海路",
+      "dir": "north"
+     },
+     "exclude": [
+      "卢浮公馆2期6号楼",
+      "国龙怡园2期"
+     ],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区锦绣小学",
+   "short_name": "锦绣小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "杨桥大道以西；芦医庙大街以东；金梁大道以南；金龙路以北区域；宁馨苑、大吴嘉苑适龄儿童可持报名材料协调入学",
+     "east": {
+      "name": "杨桥大道",
+      "dir": "east"
+     },
+     "west": {
+      "name": "芦医庙大街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金龙路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金梁大道",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "宁馨苑"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "郑东新区锦绣小学 划片范围：杨桥大道以西，芦医庙大街以东，金梁大道以南，金龙路以北区域。宁馨苑、大吴嘉苑适龄儿童可持报名材料协调入学。",
+   "notes": "聚合站转引学校公示。",
+   "items_2025": [
+    {
+     "type": "mixed",
+     "raw_text": "杨桥大道以西，芦医庙大街以东，金梁大道以南，金龙路以北区域。宁馨苑、大吴嘉苑适龄儿童可持报名材料协调入学。",
+     "east": {
+      "name": "芦医庙大街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "杨桥大道",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金梁大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金龙路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [
+      "宁馨苑",
+      "大吴嘉苑"
+     ],
+     "extra": "宁馨苑、大吴嘉苑为协调入学，非划片内常住范围。"
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区心怡路小学",
+   "short_name": "心怡路小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "东三环以西；东风南路以东；金水东路以南；七里河南路以北区域",
+     "east": {
+      "name": "东三环",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东风南路",
+      "dir": "west"
+     },
+     "south": {
+      "name": "七里河南路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "金水东路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "evidence_quote": "郑州市郑东新区心怡路小学东三环以西，东风南路以东，金水东路以南，七里河南路以北区域。",
+   "notes": "聚合站收录；该范围与2024年本地宝单校页一致，2025年学校原文未上网核验，使用时需复核。",
+   "items_2025": [
+    {
+     "type": "four_side",
+     "raw_text": "东三环以西，东风南路以东，金水东路以南，七里河南路以北区域。",
+     "east": {
+      "name": "东风南路",
+      "dir": "east"
+     },
+     "west": {
+      "name": "东三环",
+      "dir": "west"
+     },
+     "south": {
+      "name": "金水东路",
+      "dir": "south"
+     },
+     "north": {
+      "name": "七里河南路",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区龙华小学",
+   "short_name": "龙华小学",
+   "campus": null,
+   "address": null,
+   "items": [
+    {
+     "type": "four_side",
+     "raw_text": "和风街以西、凤栖街以东、郑开大道以南、贾鲁河以北。",
+     "east": {
+      "name": "凤栖街",
+      "dir": "east"
+     },
+     "west": {
+      "name": "和风街",
+      "dir": "west"
+     },
+     "south": {
+      "name": "郑开大道",
+      "dir": "south"
+     },
+     "north": {
+      "name": "贾鲁河",
+      "dir": "north"
+     },
+     "exclude": [],
+     "units": [],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "url": "https://www.jiaoyubao.cn/news/n206774.html",
+    "publisher": "郑州龙门教育（据学校公示整理）",
+    "title": "2025年郑州市各区部分小学划片范围！",
+    "published": "2025-08-22",
+    "kind": "aggregator"
+   },
+   "evidence_quote": "郑州市郑东新区龙华小学和风街以西、凤栖街以东、郑开大道以南、贾鲁河以北。",
+   "notes": "聚合站收录，学校原文未上网核验。"
+  },
+  {
+   "name": "郑东新区娄庄小学(杨桥娄庄小学)",
+   "short_name": "杨桥娄庄小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "户籍所在地属郑东新区杨桥办事处娄庄村、孙庄村、台肖村及外来务工的适龄儿童",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "孙庄村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "year_2026": true,
+   "alias_names": [
+    "郑东新区杨桥娄庄小学"
+   ]
+  },
+  {
+   "name": "郑东新区豫兴姚湾小学",
+   "short_name": "豫兴姚湾小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "豫兴路办事处辖区内招收：姚湾行政村（姚湾村）、鲁庄村的适龄儿童",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "姚湾行政村",
+      "姚湾村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "year_2026": true
+  },
+  {
+   "name": "郑东新区豫兴赵寨小学",
+   "short_name": "豫兴赵寨小学",
+   "campus": null,
+   "items": [
+    {
+     "type": "units",
+     "raw_text": "豫兴办事处辖区内招收：赵寨村、杨庄村、北周庄村、彦庄村、郭庄村、姚孙村、西徐庄村",
+     "east": null,
+     "west": null,
+     "south": null,
+     "north": null,
+     "exclude": [],
+     "units": [
+      "赵寨村",
+      "杨庄村",
+      "北周庄村",
+      "彦庄村",
+      "郭庄村",
+      "姚孙村",
+      "西徐庄村"
+     ],
+     "extra": ""
+    }
+   ],
+   "source": {
+    "title": "权威！2026郑州多区小学划片范围出炉！",
+    "publisher": "郑州名校说",
+    "url": "",
+    "published": "2026-07-14",
+    "kind": "media",
+    "local_path": "D:\\叠图智能地图\\data\\inbox\\wechat\\权威!2026郑州多区小学划片范围出炉!.txt"
+   },
+   "year_2026": true
+  }
+ ],
+ "unresolved": [
+  {
+   "name": "郑东新区玉溪路第一小学",
+   "reason": "公开网络未检索到2025年招生范围公示原文；本地宝仅有2024年划片页，2025年单校公告未上网。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144356.shtm"
+   }
+  },
+  {
+   "name": "郑东新区圃田中心小学",
+   "reason": "未取得2025年学校公示原文；第三方学区站（多库）收录的对口范围无法核验，未抄录。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/12355"
+   }
+  },
+  {
+   "name": "郑东新区白沙康庄小学",
+   "reason": "未检索到2025年招生范围公示原文；第三方学区站无划片范围内容。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/14"
+   }
+  },
+  {
+   "name": "郑东新区豫兴马杨小学",
+   "reason": "未取得2025年学校公示原文；第三方学区站收录的行政村范围无法核验，未抄录。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/93010"
+   }
+  },
+  {
+   "name": "郑东新区豫兴姚湾小学",
+   "reason": "未取得2025年学校公示原文；第三方学区站收录的行政村范围无法核验，未抄录。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/12076"
+   }
+  },
+  {
+   "name": "郑东新区豫兴后湾小学",
+   "reason": "公开网络未检索到2025年招生范围公示原文或可核验的第三方收录。",
+   "source": {
+    "url": "https://m.zz.bendibao.com/edu/144356.shtm"
+   }
+  },
+  {
+   "name": "郑东新区豫兴赵寨小学",
+   "reason": "未取得2025年学校公示原文；第三方学区站收录的行政村范围无法核验，未抄录。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/12417"
+   }
+  },
+  {
+   "name": "郑东新区杨桥小学",
+   "reason": "未取得2025年学校公示原文；第三方学区站收录范围与杨桥中心小学雷同，无法核验，未抄录。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/12089"
+   }
+  },
+  {
+   "name": "郑东新区娄庄小学（杨桥娄庄小学）",
+   "reason": "未取得2025年学校公示原文；第三方学区站收录的行政村范围无法核验，未抄录。",
+   "source": {
+    "url": "https://xuexiao.chahaoba.com/xuexiao_details/11821"
+   }
+  }
+ ],
+ "coverage": {
+  "public_primary_total": 47,
+  "with_text": 36,
+  "four_side_full": 23,
+  "image_only": 2,
+  "note": "2025年郑东新区公办小学计划招生290个班，官方未公布公办小学学校总数；本库仅收录公开网络可核验到的学校（38所有条目，其中2所仅示意图）。白沙/豫兴/杨桥/圃田等乡镇校多数公告未上网，9所列 unresolved；聚合站（搜狐/教育宝/龙门教育）转引条目未经学校公众号原文复核，已在各条 notes 标注。"
+ },
+ "unresolved_names": []
+}

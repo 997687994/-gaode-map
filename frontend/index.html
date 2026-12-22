@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>郑州小学学区智能地图 · 2026 划片</title>
+<meta name="description" content="郑州六区小学 2026 年划片范围地图：按资料等级（四至/清单估算/无资料）标注，支持按校查看、落点研判与综合排名，数据均标出处。">
+<meta name="theme-color" content="#1D4ED8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231D4ED8'/%3E%3Cpath d='M16 7l8 4.5v9L16 25l-8-4.5v-9z' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/theme.css?v=1.7.0">
+</head>
+<body>
+<div class="app">
+  <header class="topbar">
+    <div class="logo"><i aria-hidden="true"></i>学区智能地图 <span class="logo-sub">郑州 · 小学</span></div>
+    <button class="citybtn" id="cityBtn" aria-haspopup="true" aria-expanded="false">
+      <span class="citybtn-k">城市</span><b id="cityName">—</b><span class="caret" aria-hidden="true">▾</span>
+    </button>
+    <div class="grow"></div>
+    <div class="status" aria-live="polite">
+      <span><i class="dot" id="dotMap"></i><span id="txtMap">地图</span></span>
+      <span><i class="dot" id="dotSearch"></i><span id="txtSearch">检索</span></span>
+      <span><i class="dot" id="dotAi"></i><span id="txtAi">AI</span></span>
+    </div>
+    <button class="btn btn-primary" id="aiBtn" aria-controls="aiDock" aria-expanded="false">AI 研判</button>
+
+    <div class="citypanel" id="cityPanel" hidden>
+      <div class="cp-top"><input id="cityQ" placeholder="输入城市名或拼音首字母，如 郑州 / zz" autocomplete="off"></div>
+      <div class="cp-scroll">
+        <div class="cp-h">热门城市</div>
+        <div class="hot" id="hotBox"></div>
+        <div class="cp-h">全部城市 <span class="ok-dot">·</span> 表示已有划片数据</div>
+        <div class="clist" id="cityList"></div>
+      </div>
+      <div class="cp-foot">有收录数据的城市可查看名单与划片块；其他城市可先检索学校与小区</div>
+    </div>
+  </header>
+
+  <div class="body">
+    <!-- 左栏：条件 / 筛选 / 红绿测试 -->
+    <aside class="left" aria-label="条件与筛选">
+      <div class="lscroll">
+        <div class="searchbox" id="searchbox">
+          <input id="q" placeholder="搜校名，如 伊河路" autocomplete="off" aria-label="搜索学校">
+          <button class="btn btn-primary btn-sm" id="addBtn">＋条件</button>
+          <div class="picker" id="picker" hidden></div>
+        </div>
+        <div class="tip" id="tip">输入校名 → 下拉里点一所加入条件；也可在「按区浏览」里按区找</div>
+        <div class="chips" id="chips"></div>
+
+        <div class="dirblock">
+          <button class="dirhead" id="dirToggle" aria-expanded="false" aria-controls="dirPanel">
+            <b>按区浏览</b><span class="dir-sum" id="dirSummary">—</span><span class="caret" aria-hidden="true">▾</span>
+          </button>
+          <div class="dirpanel" id="dirPanel" hidden>
+            <div class="dirfilters" id="dirFilters">
+              <button data-f="all" class="chip on">全部 <b id="cntAll">—</b></button>
+              <button data-f="official" class="chip">只看四至 <b id="cntOfficial">—</b></button>
+              <button data-f="estimate" class="chip">估算 <b id="cntEstimate">—</b></button>
+              <button data-f="none" class="chip">无资料 <b id="cntNone">—</b></button>
+              <button data-f="pending" class="chip">待核 <b id="cntPending">—</b></button>
+            </div>
+            <input class="dirq" id="dirQ" placeholder="在列表里搜校名" autocomplete="off" aria-label="按区列表内搜索">
+            <div class="dirlist" id="dirList"></div>
+          </div>
+        </div>
+
+        <div class="label"><b>学段</b><span>本轮只做小学</span></div>
+        <div class="checks">
+          <label class="lv-on" data-lv="primary"><span class="cb on-p" id="cbP">✓</span><span>小学</span></label>
+          <label class="lv-off" data-lv="junior" title="初中本轮不做">
+            <span class="cb" id="cbJ">✓</span><span>初中</span>
+            <em class="lv-note">本轮不做（无官方公开边界）</em>
+          </label>
+        </div>
+
+        <div class="label"><b>距离</b><span>默认 2 公里</span></div>
+        <div class="seg" id="seg">
+          <button data-r="500">500m</button><button data-r="1000">1km</button>
+          <button data-r="2000" class="on">2km</button><button data-r="3000">3km</button>
+        </div>
+
+        <div class="label"><b>红绿测试</b><span>几何测试，非入学结论</span></div>
+        <div class="stats" id="testCounts">
+          <div class="stat hit"><b data-count="in">0</b><span>在官方块（绿）</span></div>
+          <div class="stat est"><b data-count="estimate">0</b><span>仅估算内（黄）</span></div>
+          <div class="stat no"><b data-count="out">0</b><span>都不在（红）</span></div>
+          <div class="stat pd"><b data-count="unknown">0</b><span>缺坐标（灰）</span></div>
+        </div>
+        <div class="res-note" id="resNote"></div>
+        <div class="hitlist" id="hits"></div>
+      </div>
+    </aside>
+
+    <!-- 地图 -->
+    <section class="map" id="mapWrap" aria-label="学区地图">
+      <div id="map"></div>
+      <div class="map-veil" id="mapVeil" hidden>
+        <div class="veil-card"><b id="veilTitle">地图未就绪</b><p id="veilText">底图暂不可用，列表与检索功能不受影响。</p></div>
+      </div>
+      <div class="map-empty" id="mapEmpty" hidden>
+        <div class="me-card">
+          <b>还没有选中学校</b>
+          <p>右侧点任意一所小学 → 这里只画该校的划片几何；最多同时展示 5 所，第 6 所将替换最早的一所。</p>
+        </div>
+      </div>
+
+      <div class="mapctl">
+        <div class="ctl-row">
+          <button class="mbtn" id="btn2d" aria-pressed="true">2D 俯视</button>
+          <button class="mbtn" id="btn3d" aria-pressed="false">3D 倾斜</button>
+        </div>
+        <div class="ctl-row">
+          <button class="mbtn" id="btnCity">回到全城</button>
+          <button class="mbtn" id="btnRed" aria-pressed="false">红绿测试</button>
+          <button class="mbtn" id="btnClear">清空已展示</button>
+        </div>
+        <div class="legend" id="legend" aria-label="图例"></div>
+      </div>
+
+      <div class="errorbar" id="errBar" hidden>
+        <span class="err-text" id="errText"></span>
+        <button class="err-retry" id="errRetry">重试</button>
+      </div>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+      <aside class="block-detail" id="blockDetail" hidden aria-label="学校详情">
+        <div class="bd-head">
+          <div><h3 id="bdTitle"></h3><p id="bdSub"></p></div>
+          <button class="bd-close" id="bdClose" aria-label="关闭详情">×</button>
+        </div>
+        <div class="bd-actions" id="bdActions"></div>
+        <div class="bd-banner" id="bdBanner" hidden></div>
+        <div class="bd-body" id="bdBody"></div>
+      </aside>
+    </section>
+
+    <!-- 右栏：全城小学 · 综合排名 -->
+    <aside class="right" id="rightPanel" aria-label="全城小学名单">
+      <div class="right-head">
+        <div class="rtitle">全城小学 · 综合排名<small id="listCount"></small></div>
+        <div class="rseg" id="rightSeg">
+          <button data-mode="rank" class="on">排名</button>
+          <button data-mode="cond">条件 <b id="condBadge">0</b></button>
+        </div>
+        <button class="rcollapse" id="rightCollapse" aria-label="收起名单" title="收起名单" aria-expanded="true">›</button>
+      </div>
+      <div class="rsearch"><input id="rankQ" placeholder="搜校名 / 区名" autocomplete="off" aria-label="搜索名单"></div>
+      <div class="rfilters" id="rankFilters">
+        <button data-lv="all" class="chip on">全部</button>
+        <button data-lv="official" class="chip">四至</button>
+        <button data-lv="estimate" class="chip">估算</button>
+        <button data-lv="none" class="chip">无资料</button>
+        <button data-lv="pending" class="chip">待核</button>
+      </div>
+      <div class="rnote" id="rightNote"></div>
+      <div class="right-list" id="ranklist" tabindex="0"></div>
+      <div class="rf" id="rf">点条目 → 地图只画该校 · 再点分数展开构成</div>
+    </aside>
+    <button class="right-fab" id="rightToggle" aria-label="展开名单">名单</button>
+  </div>
+
+  <footer>
+    <b>数据仅供参考</b>
+    <span id="footNote">按 2026 公示资料几何化，非官方电子边界；无资料学校给估算圆并标注，不构成入学承诺</span>
+    <div class="grow"></div>
+    <span id="footVersion"></span>
+  </footer>
+</div>
+
+<!-- AI 研判：右侧常驻可展开面板（不遮挡地图中心） -->
+<aside class="aidock" id="aiDock" aria-label="AI 研判面板" hidden>
+  <div class="aihead">
+    <div><b>AI 研判</b><span class="ai-mode" id="aiMode">通用</span></div>
+    <button class="bd-close" id="aiClose" aria-label="收起 AI 面板">×</button>
+  </div>
+  <div class="aibody">
+    <div class="ai-input" id="aiInput"></div>
+    <div class="ai-netrow">
+      <label class="swwrap"><span>允许联网检索</span><span class="sw on" id="swNet" role="switch" aria-checked="true" tabindex="0"></span></label>
+      <button class="btn btn-primary btn-sm" id="aiGo">开始研判</button>
+    </div>
+    <div class="ai-notice" id="aiNotice" hidden></div>
+    <div class="ai-sec"><h4>步骤轨迹</h4><div class="ai-steps" id="aiSteps"></div></div>
+    <div class="ai-sec"><h4>结论</h4><div class="ai-summary" id="aiSummary"></div><div class="ai-conf" id="aiConf"></div></div>
+    <div class="ai-sec"><h4>依据（每条带出处）</h4><div class="ai-findings" id="aiFindings"></div><div class="ai-sources" id="aiSources"></div></div>
+    <div class="ai-error" id="aiError" hidden><span id="aiErrorText"></span><button class="err-retry" id="aiRetry">重试</button></div>
+  </div>
+  <div class="aifoot">结论仅基于本地库与联网检索到的公开资料，不构成入学承诺；联网得到的片区一律标“待核”，不自动变绿。</div>
+</aside>
+
+<script type="module" src="assets/app.js?v=1.7.0"></script>
+</body>
+</html>
