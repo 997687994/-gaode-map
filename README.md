@@ -6,6 +6,51 @@
 
 当前版本 `1.7.0`，数据年度 `2026`（以 2025 年公示原文整理，2026 招生季适用）。
 
+## 三步跑起来
+
+前置：Python 3.10+、MySQL 8（前端无构建，不需要 Node）。
+
+**第 1 步 · 建库并导入表结构**
+
+```powershell
+mysql -uroot -p -e "CREATE DATABASE smap_v1 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
+mysql -uroot -p smap_v1 < db/schema.sql
+```
+
+**第 2 步 · 填 3 个高德 Key**（这一步最容易卡住）
+
+```powershell
+Copy-Item backend\.env.example backend\.env     # 复制模板
+notepad backend\.env                            # 用记事本打开，把空值填上
+```
+
+在 `backend\.env` 里填这 5 行（前四行必填，最后一行可选）：
+
+```ini
+MYSQL_DSN=mysql+pymysql://你的数据库用户名:你的密码@127.0.0.1:3306/smap_v1?charset=utf8mb4
+AMAP_WEB_KEY=你申请到的 Web服务 Key
+AMAP_JS_KEY=你申请到的 Web端(JS API) Key
+AMAP_JS_SECRET=与上面 JS Key 成对的安全密钥 jscode
+LLM_API_KEY=可留空，留空则 AI 自动降级为规则结论
+```
+
+三个高德 Key 在 <https://console.amap.com/dev/key/app> 申请：新建应用后添加 Key，服务平台分别选「Web服务」和「Web端(JS API)」；选 JS API 时会同时给出 `安全密钥 jscode`。**逐行对照、报错排查见 [配置指南](docs/配置指南.md)。**
+
+**第 3 步 · 启动**
+
+```powershell
+py -3 -m pip install -r backend\requirements.txt
+.\start.ps1
+```
+
+看到下面这行就成功了，浏览器打开 <http://127.0.0.1:8000/>：
+
+```
+[4/4] 版本 v1.7.0 · 地图=就绪 · AI=就绪  OK
+```
+
+> `地图=未配置` 说明三个高德 Key 没填对，页面会白屏；`AI=降级` 不影响使用，只是结论由规则模板生成。
+
 ## 核心能力
 
 | 能力 | 说明 |
@@ -40,6 +85,17 @@
 
 ![AI 资料补全](docs/screenshots/05-ai-enrich.png)
 
+## 文档
+
+| 文档 | 内容 |
+|---|---|
+| [配置指南](docs/配置指南.md) | 三个 Key 填在哪、怎么申请、怎么验证、报错怎么办 |
+| [使用说明](docs/使用说明.md) | 界面怎么用：找学校、读排名、四态判定、AI 三入口 |
+| [接口契约](memory/02_接口契约.md) | 全部 API 的入参与返回 |
+| [数据字典](memory/01_数据字典.md) | 表结构与字段含义 |
+| [决策记录](memory/04_决策记录.md) | 为什么是四至围合而不是圆形、为什么估算不判绿 |
+| [变更日志](memory/08_变更日志.md) | 从 v1.1 到 v1.7 的逐条改动 |
+
 ## 技术栈
 
 - 后端：FastAPI + SQLAlchemy + PyMySQL，MySQL 8（库名 `smap_v1`）
@@ -55,7 +111,8 @@ backend/            FastAPI 服务（app/services 几何与检索、app/ai 研�
   requirements.txt  依赖
 frontend/           index.html + assets（theme.css / api.js / app.js）
 db/                 schema.sql 建表、迁移脚本、数据快照备份
-scripts/            数据工程：四至围合、清单估算、语料解析、分级落库、OCR 校对、验收脚本
+docs/               配置指南、使用说明、界面截图
+scripts/            数据工程：四至围合、清单估算、语料解析、分级落库、验收脚本
   fetch_osm_roads.py     拉取 OSM 路网缓存（data/osm，未入库，可重建）
   four_side_geo.py       四至文字 → 真实多边形
   estimate_scope.py      清单 → 估算圆
@@ -65,46 +122,22 @@ data/geo/           区界与校点坐标
 data/inbox/wechat/  公众号原文存档
 memory/             需求基线、数据字典、接口契约、决策记录、进度台账、变更日志
 prototype/          早期交互原型（历史基线）
-start.ps1           一键启动（检查端口与依赖 → 起服务 → 打印地址）
+start.ps1           一键启动（检查 Python/依赖/端口/数据库 → 起服务 → 打印地址）
 ```
 
 `data/osm/`（约 10MB 路网缓存）与 `data/reports/`（验收截图）不入库，前者可用 `scripts/fetch_osm_roads.py` 重建。
 
-## 快速开始
+## 常见问题
 
-前置：Python 3.11+、MySQL 8、Node 不需要（前端无构建）。
-
-```powershell
-# 1. 建库并导入表结构
-mysql -uroot -p -e "CREATE DATABASE smap_v1 CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;"
-mysql -uroot -p smap_v1 < db/schema.sql
-
-# 2. 生成配置文件（只有模板入库，填好的 .env 不会进仓库）
-Copy-Item backend\.env.example backend\.env
-
-# 3. 装依赖
-py -3 -m pip install -r backend\requirements.txt
-
-# 4. 启动（项目根）
-.\start.ps1         # 默认 http://127.0.0.1:8000/
-```
-
-### 配置三个 Key
-
-仓库里**只有 `backend/.env.example` 这个空模板**，任何真实 Key 都不在代码里。拉下代码后，把它复制成 `backend/.env`，替换下面三项即可运行：
-
-| 变量 | 必填 | 作用 | 不填的后果 |
-|---|---|---|---|
-| `AMAP_WEB_KEY` | 是 | 后端 POI 检索、地理编码（仅服务端使用，不会下发到浏览器） | 学校检索、校点补全失效 |
-| `AMAP_JS_KEY` | 是 | 前端高德 JS API 加载底图 | 地图白屏 |
-| `AMAP_JS_SECRET` | 是 | 与 JS Key 成对的安全密钥 jscode | 地图报 `INVALID_USER_SCODE` 并白屏 |
-| `LLM_API_KEY` | 否 | AI 研判调用大模型（默认 DeepSeek） | 自动降级为规则结论，功能仍可用 |
-
-申请入口：<https://console.amap.com/dev/key/app>，创建一个应用同时勾选「Web服务」与「Web端(JS API)」，得到 Web 服务 Key、JS Key 和对应的安全密钥；大模型可用任意 OpenAI 兼容接口，改 `LLM_BASE_URL` / `LLM_MODEL` 即可。
-
-`backend/.env` 已在 `.gitignore` 中，`/api/config` 接口只下发 JS Key（画图必须），Web 服务 Key 与大模型 Key 永不出后端。
-
-数据初始化（可选，仓库已带语料与快照）：`db/schema.sql` 建表后，按需跑 `scripts/` 下的导入链路，或直接从 `db/_backup_*.json` 恢复。
+| 现象 | 原因 | 解决 |
+|---|---|---|
+| 地图整块白屏 | 缺 `AMAP_JS_KEY` 或 Key 类型选错 | 确认 Key 是「Web端(JS API)」类型 |
+| 控制台报 `INVALID_USER_SCODE` | 缺 `AMAP_JS_SECRET`，或 Key 与 jscode 不配对 | 同一应用里的 JS Key 必须配自己的 jscode |
+| 搜不到学校、校点补全失败 | 缺 `AMAP_WEB_KEY` | 补「Web服务」类型的 Key |
+| AI 面板显示"已降级为规则结论" | `LLM_API_KEY` 未填或失效 | 填一个 OpenAI 兼容 Key，或直接忽略（功能仍可用） |
+| 启动报"数据库连不上" | `MYSQL_DSN` 用户名/口令/库名不对 | 改 `backend\.env` 第一行；确认 `smap_v1` 已建 |
+| 端口被占用 | 8000 已有服务 | `.\start.ps1 8001` 换端口 |
+| 表结构导入后页面报 500 | 只建了库没导 `schema.sql` | 重新执行第 1 步第二条命令 |
 
 ## 口径说明
 
@@ -116,7 +149,7 @@ py -3 -m pip install -r backend\requirements.txt
 
 ```
 GET  /api/health  /api/config  /api/cities
-GET  /api/schools       全量名单 + 成绩构成（sort=score|name，level 筛选，q 搜索）
+GET  /api/schools       全量名单 + 分数构成（sort=score|name，level 筛选，q 搜索）
 POST /api/blocks/at     落点判定：给定经纬度返回 in/estimate/out/unknown 四态与命中块
 GET  /api/blocks        按视图范围取块；GET /api/blocks/{id}
 GET  /api/source/{id}   出处处方；/raw 读原文
@@ -124,12 +157,14 @@ POST /api/ai/judge      研判（单校 / 多校 / 落点）
 POST /api/ai/enrich     资料补全 → 候选块入待核队列
 ```
 
+启动后 <http://127.0.0.1:8000/docs> 有自动生成的 Swagger 文档，可直接试调。
+
 ## 已知限制
 
 1. 榜单仅覆盖 10 所，其余学校该项计 0 分，综合分区分度主要来自资料与覆盖。
 2. 管城 4 所缺校点坐标，按"宁可缺图、不可错挂"不出几何。
 3. 惠济 6 所仅清单定位点不足，长期停留 D 级。
-4. 无鉴权、无 HTTPS，当前定位是本机单用户工具。
+4. 无鉴权、无 HTTPS，当前定位是本机单用户工具，不要直接暴露到公网。
 5. 仅在 Chrome 桌面（1280/1440/1920）验收，移动端与 Firefox/Safari 未验证。
 
 ## 数据来源与合规
